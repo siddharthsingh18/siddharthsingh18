@@ -173,37 +173,6 @@ RAG Pipelines · FAISS · Qdrant · LLM Evaluation · Prompt Engineering · Lang
 
 ---
 
-## 04. EvalRAG — RAG Strategy Comparison & Evaluation Platform
-
-- Full-stack RAG platform benchmarking 4 retrieval strategies: Classic, Hybrid (BM25 + dense with RRF), Graph and Agentic.
-- LLM-as-judge evaluation (faithfulness, context precision/recall) with regression tracking on a 34-question golden set. **Hybrid had the best MRR: 0.559.**
-- Dockerized, with GitHub Actions CI and 258 pytest tests.
-
-**Technology:** FastAPI · Qdrant · PostgreSQL · Cross-encoder reranking · Anthropic API · Docker
-
-[View Repository](https://github.com/siddharthsingh18/rag_system-main)
-
----
-
-## 05. PalGreen
-
-**Carbon & Water Footprint Calculator**
-
-<sub>SUSTAINABILITY · JAVA APPLICATION DEVELOPMENT</sub>
-
-A sustainability-oriented application for understanding environmental impact.
-
-- Carbon footprint estimation.
-- Water footprint calculation.
-- Category-based environmental insights.
-- Sustainable habit recommendations.
-
-[View PalGreen Repository](https://github.com/siddharthsingh18/palgreen)
-
-**Technology:** Java · Swing · Environmental Data Modeling
-
----
-
 <div align="center">
 
 <a href="https://github.com/siddharthsingh18?tab=repositories">
@@ -230,77 +199,13 @@ A sustainability-oriented application for understanding environmental impact.
 
 <img src="https://capsule-render.vercel.app/api?type=rounded&height=145&color=0:050816,35:111C44,70:312E81,100:00C2FF&text=2000%2B&fontSize=65&fontColor=FFFFFF&fontAlignY=42&desc=CONTRIBUTION%20MILESTONE&descAlignY=76&descSize=15" width="85%" alt="Contribution milestone 2000+"/>
 
-<sub>Manually entered milestone — update this value when your GitHub total changes.</sub>
-
-<br/><br/>
-
-### ALL-TIME GITHUB STATISTICS
-
-<img src="https://github-readme-stats.vercel.app/api?username=siddharthsingh18&show_icons=true&include_all_commits=true&rank_icon=percentile&hide_border=true&bg_color=050816&title_color=00C2FF&icon_color=8B5CF6&text_color=FFFFFF&number_format=long" width="49%" alt="GitHub statistics and all-time commits"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddharthsingh18&layout=donut&langs_count=8&hide_border=true&bg_color=050816&title_color=00C2FF&text_color=FFFFFF" width="49%" alt="Most used programming languages"/>
-
-<br/><br/>
-
-### COMPLETE GITHUB PROFILE METRICS
-
-<!-- Generated automatically by the GitHub Metrics workflow -->
-
-<img src="./metrics.svg" width="100%" alt="Automatically generated GitHub metrics dashboard"/>
-
-<br/><br/>
-
-### CONTRIBUTION STREAK
-
-<img src="https://streak-stats.demolab.com?user=siddharthsingh18&theme=transparent&hide_border=true&background=050816&ring=00C2FF&fire=8B5CF6&currStreakLabel=00F5D4&sideLabels=FFFFFF&dates=94A3B8" width="90%" alt="GitHub contribution streak and longest streak"/>
-
-</div>
-
-### Recent Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=siddharthsingh18&bg_color=050816&color=00C2FF&line=8B5CF6&point=00F5D4&area=true&hide_border=true&custom_title=RECENT%20GITHUB%20ACTIVITY&days=90" width="100%" alt="GitHub activity over the last 90 days"/>
-
-</div>
-
-### What the analytics represent
-
-| Metric | Source |
-|:---|:---|
-| Contribution milestone | Manually entered: 2000+ |
-| All-time commits | GitHub Readme Stats |
-| Repository stars and PRs | GitHub Readme Stats |
-| Programming languages | GitHub Readme Stats |
-| Full-history calendar | GitHub Metrics workflow |
-| Monthly contribution visualization | GitHub Metrics workflow |
-| Achievements | GitHub Metrics workflow |
-| Current and longest streak | Streak Stats |
-| Recent activity | Activity Graph |
-
-<sub>Statistics can be cached and may have different definitions or visibility rules. Public third-party cards do not automatically reveal private repository data. GitHub's own contribution graph covers the previous year, while the Metrics calendar can be configured for the full account history.</sub>
-
----
-
-<!-- ======================== ACHIEVEMENTS ======================== -->
-
-# 06 / GITHUB ACHIEVEMENTS
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=siddharthsingh18&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%" alt="GitHub achievement trophies"/>
-
-<br/><br/>
-
-<img src="./metrics.svg" width="100%" alt="GitHub Metrics achievements and profile details"/>
-
 </div>
 
 ---
 
 <!-- ======================== DSA ======================== -->
 
-# 07 / ALGORITHM LAB
+# 06 / ALGORITHM LAB
 
 <sub>DATA STRUCTURES · ALGORITHMS · COMPETITIVE PROGRAMMING</sub>
 
@@ -338,7 +243,7 @@ A sustainability-oriented application for understanding environmental impact.
 
 ---
 
-# 08 / CERTIFICATIONS
+# 07 / CERTIFICATIONS
 
 16 Coursera certifications in Deep Learning, Agentic AI, Generative AI/LLMs and CS fundamentals from DeepLearning.AI, AWS, IBM, Google and Arm, including:
 
@@ -349,7 +254,7 @@ A sustainability-oriented application for understanding environmental impact.
 
 ---
 
-# 09 / ACHIEVEMENTS & LEADERSHIP
+# 08 / ACHIEVEMENTS & LEADERSHIP
 
 - **Open source:** opened multiple pull requests, including [CI/CD hardening for Exercism](https://github.com/exercism/exercism/pull/6803) and a [mask-detection audio alert for Face-X](https://github.com/akshitagupta15june/Face-X/pull/1910).
 - **Problem solving:** 2000+ GitHub contributions; 700+ LeetCode problems (100-day streak badge), 160+ on CodeChef, DSA rating 1316.
@@ -361,7 +266,7 @@ A sustainability-oriented application for understanding environmental impact.
 
 <!-- ======================== SNAKE ======================== -->
 
-# 10 / CONTRIBUTION ANIMATION
+# 09 / CONTRIBUTION ANIMATION
 
 <div align="center">
 
@@ -385,7 +290,7 @@ A sustainability-oriented application for understanding environmental impact.
 
 <!-- ======================== CONTACT ======================== -->
 
-# 11 / CONNECT WITH ME
+# 10 / CONNECT WITH ME
 
 <div align="center">
 
@@ -414,43 +319,5 @@ A sustainability-oriented application for understanding environmental impact.
 <br/><br/>
 
 <img src="https://img.shields.io/badge/OPEN%20TO-AI%2FML%20%26%20SOFTWARE%20INTERNSHIPS-00F5D4?style=for-the-badge&labelColor=050816" alt="Open to internships"/>
-
-</div>
-
----
-
-<!-- ======================== QUOTE ======================== -->
-
-# 12 / DEVELOPER PHILOSOPHY
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=850&lines=First%2C+solve+the+problem.+Then%2C+write+the+code.;Great+software+starts+with+great+thinking.;Consistency+compounds.;Build+with+purpose.+Improve+with+consistency." alt="Engineering philosophy"/>
-
-<br/><br/>
-
-> **"First, solve the problem. Then, write the code."**
-
-<br/>
-
-**THINK DEEPLY. BUILD INTELLIGENTLY. IMPROVE CONSTANTLY.**
-
-</div>
-
----
-
-<!-- ======================== FOOTER ======================== -->
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:00F5D4,30:00C2FF,65:312E81,100:050816&section=footer"/>
-
-### THANK YOU FOR EXPLORING MY PROFILE.
-
-<sub>Designed with precision · Powered by curiosity · Built with code</sub>
-
-<br/><br/>
-
-**SIDDHARTH** · `siddharthsingh18`
 
 </div>
