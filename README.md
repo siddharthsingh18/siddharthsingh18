@@ -1,4 +1,3 @@
-
 <!--
 ╔══════════════════════════════════════════════════════════════╗
 ║                 SIDDHARTH | DEVELOPER PORTFOLIO              ║
@@ -54,70 +53,39 @@
 
 ---
 
-<!-- ======================== ABOUT ======================== -->
-
 # 01 / ABOUT ME
 
-<div align="center">
+Third-year Computer Science student and former AI/ML intern building RAG, LLM and computer vision systems with Python and FastAPI. 700+ LeetCode problems solved and 2000+ GitHub contributions.
 
-### `whoami`
+**Seeking an AI/ML or Software Engineering internship.**
 
-**Computer Science Engineer | AI/ML Enthusiast | Software Developer**
+- 🎓 **Bennett University, Greater Noida** · B.Tech in Computer Science · Aug 2024 – May 2028 (expected) · CGPA 8.32
 
-</div>
+---
 
-<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation"/>
+# 02 / EXPERIENCE
 
-I enjoy transforming complex problems into practical software solutions.
+### Machine Learning & AI Intern (Paid) · Lois Consultancy
+<sub>Jun 2026 – Jul 2026</sub>
 
-My interests span Artificial Intelligence, Machine Learning, Computer Vision, Data Structures and Algorithms, and full-stack development.
+- Built end-to-end RAG pipelines: document chunking, embeddings, vector database indexing and retrieval, and LLM-based answer generation.
+- Debugged and fixed frontend and backend issues on the consultancy's website and worked on integrating LLM-powered features into it.
 
-- 🎓 B.Tech Computer Science Engineering — AI/ML
-- 🏛️ Bennett University
-- 💻 Building software and intelligent applications
-- 🧠 Exploring machine learning and deep learning
-- ⚙️ Practicing DSA and competitive programming in C++
-- 🔬 Experimenting with RAG, NLP and computer vision
-- 🚀 Interested in engineering projects with real-world applications
+### Technical Team Member · Abyss Studios (game development startup)
+<sub>Oct 2024 – Dec 2024</sub>
 
-<br clear="right"/>
+- Explored game development as a first-year student, contributing to technical tasks and problem-solving at a student-founded startup.
 
-### Developer Terminal
+### Content Creator · Fitness, Badminton & Travel (self-employed)
+<sub>Jan 2026 – Present</sub>
 
-```bash
-┌──(siddharth㉿developer)-[~]
-└─$ ./initialize_profile.sh
-
-[INFO] Initializing developer environment...
-[OK]   Software Engineering
-[OK]   Artificial Intelligence
-[OK]   Machine Learning
-[OK]   Computer Vision
-[OK]   Competitive Programming
-
-[ACTIVE] Learning new technologies
-[ACTIVE] Building practical projects
-[ACTIVE] Solving engineering problems
-
-└─$ echo "Consistency compounds."
-```
-
-### Current Engineering Focus
-
-| Focus | Direction |
-|:---|:---|
-| Artificial Intelligence | Intelligent applications and AI systems |
-| Machine Learning | Predictive models and classification |
-| Deep Learning | Neural networks and model experimentation |
-| Software Engineering | Scalable full-stack applications |
-| DSA | Advanced problem solving with C++ |
-| Research | RAG evaluation and AI security |
+- Reached 800K+ views (July 2026) and secured a brand sponsorship with Vyra (beverages).
 
 ---
 
 <!-- ======================== TECH STACK ======================== -->
 
-# 02 / TECHNOLOGY ECOSYSTEM
+# 03 / TECHNOLOGY ECOSYSTEM
 
 <sub>TOOLS · FRAMEWORKS · LANGUAGES · ENGINEERING</sub>
 
@@ -145,10 +113,14 @@ My interests span Artificial Intelligence, Machine Learning, Computer Vision, Da
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark" alt="AI and machine learning technologies"/>
 </p>
 
+### LLMs & RAG
+
+RAG Pipelines · FAISS · Qdrant · LLM Evaluation · Prompt Engineering · LangChain · LangGraph · Hugging Face · Ollama · OpenAI / Anthropic / Gemini APIs
+
 ### Databases & Data Engineering
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=dark" alt="Database technologies"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite,redis&theme=dark" alt="Database technologies"/>
 </p>
 
 ### Developer Tools & Infrastructure
@@ -157,134 +129,63 @@ My interests span Artificial Intelligence, Machine Learning, Computer Vision, Da
 <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,jupyter&theme=dark" alt="Developer tools"/>
 </p>
 
-### Engineering Toolkit
-
-| Category | Technologies |
-|:---|:---|
-| Programming | C++, Python, Java, JavaScript, TypeScript |
-| Machine Learning | Scikit-learn, TensorFlow, Keras |
-| AI / NLP | NLP, Deep Learning, RAG, Classification |
-| Computer Vision | OpenCV, Image Processing |
-| Frontend | React, Vite, Tailwind CSS |
-| Backend | Node.js, Express, FastAPI, Flask |
-| Databases | MongoDB, MySQL, PostgreSQL |
-| Data Science | NumPy, Pandas, Matplotlib |
-| Tools | Git, Docker, Jupyter, MATLAB |
-
 ---
 
 <!-- ======================== PROJECTS ======================== -->
 
-# 03 / SELECTED ENGINEERING PROJECTS
+# 04 / SELECTED ENGINEERING PROJECTS
 
 <sub>REAL-WORLD PROBLEMS · INTELLIGENT SYSTEMS · SOFTWARE ENGINEERING</sub>
 
-## 01. AI Policy Simplifier
+## 01. LLM Gateway — Semantic Caching & Cost-Aware Model Routing
 
-**Beyond Simplification — Predictive Intelligence**
+- OpenAI-compatible FastAPI gateway with a multi-tenant semantic cache (in-memory/Redis), cost-aware routing, circuit breakers, rate limits and Prometheus/OpenTelemetry observability; 72 tests.
+- In a 3,000-request simulation (10 seeds), caching, routing and a rule-based guard **cut cost 90% vs. an always-large baseline at 95.1% accuracy** (baseline 95.3%) with zero wrong cache hits.
+- Redis HNSW search, TF-IDF/MiniLM embedders, singleflight coalescing, SSE streaming, retries with backoff and PII redaction.
 
-<sub>ARTIFICIAL INTELLIGENCE · NLP · INSURANCE TECHNOLOGY</sub>
+**Technology:** Python · FastAPI · Redis · Prometheus · OpenTelemetry
 
-An AI-powered insurance policy analysis platform designed to make complex policy documents understandable and improve transparency.
-
-**Core capabilities**
-
-- Automated insurance clause classification.
-- TF-IDF and Logistic Regression-based ML model.
-- Claim risk analysis and vulnerability visualization.
-- Rupee Shock Calculator for financial transparency.
-- Multilingual and easy-language explanations.
-- AI-powered policy assistance.
-
-**Technology:** React · Node.js · Express · Python · Scikit-learn · NLP
-
-<sub>Repository: Add your actual project repository URL when ready.</sub>
+[View Repository](https://github.com/siddharthsingh18/Semantic-Cache-Multi-Model-LLM-Routers)
 
 ---
 
-## 02. ARGUS / ACS — Road Accident Detection
+## 02. Real-Time Accident Detection & Vehicle Tracking
 
-**Computer Vision-Based Accident Monitoring**
+- CCTV incident pipeline with dual YOLO models, BoT-SORT tracking, multi-frame confirmation and optional time-to-collision gating, served via FastAPI/WebSockets to a React + TypeScript console.
+- Cut UI re-renders from **76.5 to 2.5 per second** and JS heap from **215 MB to 29 MB** on a 4-feed view; measured **26 FPS** pipeline throughput on Apple GPU (MPS).
+- Homography-based speed/TTC estimation, ONNX runtime, SSRF-hardened RTSP ingestion and SQLite audit logs; 140 backend tests.
 
-<sub>COMPUTER VISION · DISTRIBUTED SYSTEMS · REAL-TIME MONITORING</sub>
+**Technology:** Python · YOLO · FastAPI · WebSockets · React · TypeScript
 
-A road accident detection architecture connecting computer vision processing nodes with a centralized monitoring dashboard.
-
-**Core capabilities**
-
-- Computer vision-based accident detection.
-- ZeroMQ-based communication between processing nodes.
-- FastAPI backend integration.
-- React monitoring dashboard.
-- Alert verification through human-in-the-loop workflows.
-
-**Technology:** Python · OpenCV · FastAPI · React · ZeroMQ
-
-<sub>Repository: Add your actual project repository URL when ready.</sub>
+[View Repository](https://github.com/siddharthsingh18/realtime-accident-detection-tracking)
 
 ---
 
-## 03. EvalRAG
+## 03. IFSI — Prompt-Injection-Robust Phishing Email Detection
 
-**RAG Strategy Comparison & Evaluation Platform**
+- Benchmarked 4 detectors (TF-IDF + Logistic Regression, zero-shot LLM, RAG, two-stage RAG) with Ollama (Qwen2.5 0.5B) and FAISS, using paired McNemar tests.
+- Two-stage inference raised phishing recall under blended injection from **21% to 96%** vs. single-call RAG, though false positives stayed high (72%). The TF-IDF baseline performed best overall (91% recall, 0.25% FPR).
+- MiniLM top-3 retrieval, stratified 80/10/10 splits, bootstrap 95% CIs and Holm–Bonferroni correction; 49 unit tests.
 
-<sub>GENERATIVE AI · RETRIEVAL AUGMENTED GENERATION</sub>
+**Technology:** Python · Ollama · FAISS · MiniLM · Scikit-learn
 
-An evaluation-focused project for comparing Retrieval-Augmented Generation strategies.
-
-- Compare retrieval approaches.
-- Analyze retrieval and generation performance.
-- Explore evaluation methods for AI-powered applications.
-- Investigate improvements to RAG pipelines.
-
-**Technology:** Python · RAG · NLP · Machine Learning
-
-<sub>Repository: Add your actual project repository URL when ready.</sub>
+[View Repository](https://github.com/siddharthsingh18/IFSI-for-phishing-email-detection)
 
 ---
 
-## 04. PhishBench / IFSI
+## 04. EvalRAG — RAG Strategy Comparison & Evaluation Platform
 
-**Prompt-Injection-Robust Phishing Detection**
+- Full-stack RAG platform benchmarking 4 retrieval strategies: Classic, Hybrid (BM25 + dense with RRF), Graph and Agentic.
+- LLM-as-judge evaluation (faithfulness, context precision/recall) with regression tracking on a 34-question golden set. **Hybrid had the best MRR: 0.559.**
+- Dockerized, with GitHub Actions CI and 258 pytest tests.
 
-<sub>AI SECURITY · NLP · MACHINE LEARNING</sub>
+**Technology:** FastAPI · Qdrant · PostgreSQL · Cross-encoder reranking · Anthropic API · Docker
 
-A collaborative project exploring phishing detection and robustness against prompt injection.
-
-- Phishing detection techniques.
-- Prompt-injection-resistant AI workflows.
-- Analysis of suspicious content and patterns.
-- Collaboration with Sanchit Kukreja.
-
-**Technology:** Python · Machine Learning · NLP · AI Security
-
-<sub>Repository: Add your actual project repository URL when ready.</sub>
+[View Repository](https://github.com/siddharthsingh18/rag_system-main)
 
 ---
 
-## 05. AI-Driven Flood Forecasting
-
-**Runoff Prediction for Climate Resilience**
-
-<sub>PREDICTIVE MODELING · ENVIRONMENTAL DATA SCIENCE</sub>
-
-A machine learning project exploring runoff prediction for flood forecasting and climate resilience.
-
-- Rainfall and weather input analysis.
-- Predictive runoff modeling.
-- Flood forecasting insights.
-- Interactive forecasting dashboard.
-
-**Repositories**
-
-- [Runoff Prediction — ML Project](https://github.com/siddharthsingh18/RUNOFF-PREDICTION-DOR-FLOOD-FORECASTING-AI-ML-)
-- [Flood Forecasting Dashboard](https://github.com/siddharthsingh18/v0-runoff-forecasting-dashboard)
-
-**Technology:** Python · Machine Learning · Data Science · React
-
----
-
-## 06. PalGreen
+## 05. PalGreen
 
 **Carbon & Water Footprint Calculator**
 
@@ -315,7 +216,7 @@ A sustainability-oriented application for understanding environmental impact.
 
 <!-- ======================== ANALYTICS ======================== -->
 
-# 04 / GITHUB ANALYTICS
+# 05 / GITHUB ANALYTICS
 
 <sub>DEVELOPER INTELLIGENCE · CONTRIBUTION HISTORY · ENGINEERING ACTIVITY</sub>
 
@@ -323,11 +224,11 @@ A sustainability-oriented application for understanding environmental impact.
 
 ### CONTRIBUTION MILESTONE
 
-<img src="https://img.shields.io/badge/CONTRIBUTIONS-1%2C301-00C2FF?style=for-the-badge&logo=github&logoColor=050816" alt="1301 GitHub contributions"/>
+<img src="https://img.shields.io/badge/CONTRIBUTIONS-2000%2B-00C2FF?style=for-the-badge&logo=github&logoColor=050816" alt="2000+ GitHub contributions"/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=145&color=0:050816,35:111C44,70:312E81,100:00C2FF&text=1%2C301&fontSize=65&fontColor=FFFFFF&fontAlignY=42&desc=CONTRIBUTION%20MILESTONE&descAlignY=76&descSize=15" width="85%" alt="Contribution milestone 1301"/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=145&color=0:050816,35:111C44,70:312E81,100:00C2FF&text=2000%2B&fontSize=65&fontColor=FFFFFF&fontAlignY=42&desc=CONTRIBUTION%20MILESTONE&descAlignY=76&descSize=15" width="85%" alt="Contribution milestone 2000+"/>
 
 <sub>Manually entered milestone — update this value when your GitHub total changes.</sub>
 
@@ -367,7 +268,7 @@ A sustainability-oriented application for understanding environmental impact.
 
 | Metric | Source |
 |:---|:---|
-| Contribution milestone | Manually entered: 1,301 |
+| Contribution milestone | Manually entered: 2000+ |
 | All-time commits | GitHub Readme Stats |
 | Repository stars and PRs | GitHub Readme Stats |
 | Programming languages | GitHub Readme Stats |
@@ -383,7 +284,7 @@ A sustainability-oriented application for understanding environmental impact.
 
 <!-- ======================== ACHIEVEMENTS ======================== -->
 
-# 05 / GITHUB ACHIEVEMENTS
+# 06 / GITHUB ACHIEVEMENTS
 
 <div align="center">
 
@@ -399,7 +300,7 @@ A sustainability-oriented application for understanding environmental impact.
 
 <!-- ======================== DSA ======================== -->
 
-# 06 / ALGORITHM LAB
+# 07 / ALGORITHM LAB
 
 <sub>DATA STRUCTURES · ALGORITHMS · COMPETITIVE PROGRAMMING</sub>
 
@@ -415,12 +316,8 @@ A sustainability-oriented application for understanding environmental impact.
 <img src="https://img.shields.io/badge/LEETCODE-motavirus-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
-<a href="https://www.codechef.com/users/YOUR_CODECHEF_USERNAME">
+<a href="https://www.codechef.com/users/motavirus">
 <img src="https://img.shields.io/badge/CODECHEF-PROFILE-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/user/YOUR_GFG_USERNAME/">
-<img src="https://img.shields.io/badge/GEEKSFORGEEKS-PROFILE-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
 </a>
 
 </div>
@@ -441,9 +338,30 @@ A sustainability-oriented application for understanding environmental impact.
 
 ---
 
+# 08 / CERTIFICATIONS
+
+16 Coursera certifications in Deep Learning, Agentic AI, Generative AI/LLMs and CS fundamentals from DeepLearning.AI, AWS, IBM, Google and Arm, including:
+
+- [Neural Networks and Deep Learning](https://coursera.org/share/491152fb2565d33abb1ebb3dfdcc91e0) · DeepLearning.AI
+- [Agentic AI](https://coursera.org/share/3c476227bd3ec776b247664ae550023b) · DeepLearning.AI
+- [Gen AI Dev: Analyze Requirements & Design GenAI Solutions](https://coursera.org/share/6b41b4a65d9f5aa9d3364c8f99734300) · Amazon Web Services
+- [Develop Generative AI Applications: Get Started](https://coursera.org/share/9ed9f29c164a233260f8a5fe6542da41) · IBM
+
+---
+
+# 09 / ACHIEVEMENTS & LEADERSHIP
+
+- **Open source:** opened multiple pull requests, including [CI/CD hardening for Exercism](https://github.com/exercism/exercism/pull/6803) and a [mask-detection audio alert for Face-X](https://github.com/akshitagupta15june/Face-X/pull/1910).
+- **Problem solving:** 2000+ GitHub contributions; 700+ LeetCode problems (100-day streak badge), 160+ on CodeChef, DSA rating 1316.
+- **Hackathons:** multiple AI/ML-focused and college-level events.
+- **Sports:** university-level badminton medalist and competitive marathon runner with multiple medals.
+- **Leadership:** managed end-to-end technical operations for college club events at Solace Studios.
+
+---
+
 <!-- ======================== SNAKE ======================== -->
 
-# 07 / CONTRIBUTION ANIMATION
+# 10 / CONTRIBUTION ANIMATION
 
 <div align="center">
 
@@ -465,52 +383,9 @@ A sustainability-oriented application for understanding environmental impact.
 
 ---
 
-<!-- ======================== EXPERIENCE ======================== -->
-
-# 08 / EXPERIENCE
-
-### Machine Learning & AI Intern
-
-**Lois Consultancy**
-
-<sub>June – July 2026</sub>
-
-Exploring practical applications of Artificial Intelligence and Machine Learning in a professional environment.
-
-### Collaboration Interests
-
-- Artificial Intelligence and Machine Learning.
-- Retrieval-Augmented Generation.
-- Computer Vision.
-- Full-stack software engineering.
-- Open-source development.
-- Hackathons and technical research.
-
----
-
-<!-- ======================== LEARNING ======================== -->
-
-# 09 / ENGINEERING ROADMAP
-
-<div align="center">
-
-| AREA | ENGINEERING OBJECTIVE |
-|:---:|:---|
-| 🧩 DSA | Advanced C++ problem solving |
-| 🧠 AI / ML | Deep learning and intelligent systems |
-| 🌐 Development | Scalable full-stack engineering |
-| 👁️ Computer Vision | Real-time detection systems |
-| 🔬 Research | RAG evaluation and AI security |
-| 🌍 Open Source | Meaningful community contributions |
-| 🏁 Competitive Programming | Consistency and contests |
-
-</div>
-
----
-
 <!-- ======================== CONTACT ======================== -->
 
-# 10 / CONNECT WITH ME
+# 11 / CONNECT WITH ME
 
 <div align="center">
 
@@ -524,7 +399,7 @@ Exploring practical applications of Artificial Intelligence and Machine Learning
 <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID/">
+<a href="https://www.linkedin.com/in/siddharth-singh-572b84319/">
 <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -532,12 +407,8 @@ Exploring practical applications of Artificial Intelligence and Machine Learning
 <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://www.codechef.com/users/YOUR_CODECHEF_USERNAME">
+<a href="https://www.codechef.com/users/motavirus">
 <img src="https://img.shields.io/badge/CODECHEF-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/user/YOUR_GFG_USERNAME/">
-<img src="https://img.shields.io/badge/GEEKSFORGEEKS-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -550,7 +421,7 @@ Exploring practical applications of Artificial Intelligence and Machine Learning
 
 <!-- ======================== QUOTE ======================== -->
 
-# 11 / DEVELOPER PHILOSOPHY
+# 12 / DEVELOPER PHILOSOPHY
 
 <div align="center">
 
