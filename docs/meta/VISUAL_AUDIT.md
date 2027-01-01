@@ -28,7 +28,7 @@ Major visuals are the SVGs used as navigation, headers, lab cards, project cards
 | `docs/assets/svg/system/ai_systems_lab.svg` | AI Systems Lab card | Keep, paired with the other track cards. |
 | `docs/assets/svg/system/explore_labs_button.svg` | Dedicated labs CTA | Keep. Opens the Algorithm Lab & Credentials page. |
 | `docs/assets/svg/pages/siddharth_core.svg` | Identity/capabilities panel | Keep. Carries Siddharth's build systems, DSA, and education summary. |
-| `docs/assets/svg/system/profile_architecture.svg` | System map | Keep below the core panel to map navigation across docs. |
+| `docs/assets/svg/system/profile_architecture.svg` | System map | Referenced in docs architecture overview to map navigation across docs. |
 | `docs/assets/svg/pages/tech_projects_panel.svg` | Projects route | Keep as navigation in the 3-column ecosystem table. |
 | `docs/assets/svg/pages/ai_domains.svg` | AI domain route | Keep as navigation in the 3-column ecosystem table. |
 | `docs/assets/svg/pages/collaboration_panel.svg` | Collaboration route | Keep near the contact section. |

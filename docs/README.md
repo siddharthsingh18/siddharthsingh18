@@ -2,6 +2,10 @@
 
 This folder contains the deeper profile pages behind Siddharth Singh's main GitHub README.
 
+<p align="center">
+  <img src="./assets/svg/system/profile_architecture.svg" width="92%" alt="Profile architecture map from README to GitHub, Projects, Algorithm Lab, AI Domains, and Collaboration" />
+</p>
+
 ## Main Pages
 
 | Page | Purpose |

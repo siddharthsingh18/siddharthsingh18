@@ -13,11 +13,11 @@ This index tracks the major SVG assets used by Siddharth Singh's profile system 
 | `docs/assets/svg/system/competitive_arena.svg` | CodeChef Competitive Arena card (`motavirus`). |
 | `docs/assets/svg/system/ai_systems_lab.svg` | AI Systems Lab card linking to engineering projects. |
 | `docs/assets/svg/system/explore_labs_button.svg` | README button linking to the Algorithm Lab & Credentials page. |
-| `docs/assets/svg/system/profile_architecture.svg` | README profile architecture map. |
+| `docs/assets/svg/system/profile_architecture.svg` | Docs architecture map (`docs/README.md`). |
 | `docs/assets/svg/system/launch_console.svg` | Collaboration launch-console panel. |
 | `docs/assets/svg/system/labs_constellation.svg` | Main Algorithm Lab page visual. |
 | `docs/assets/svg/system/labs_mission_pipeline.svg` | Engineering & DSA execution pipeline visual. |
-| `docs/assets/svg/system/heartbeat_node.svg` | Footer easter egg node icon. |
+| `docs/assets/svg/system/heartbeat_node.svg` | Local heartbeat node icon asset. |
 
 ## Page Headers And Navigation
 
