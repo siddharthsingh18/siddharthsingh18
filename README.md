@@ -10,19 +10,7 @@
 -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=270&color=0:070B1A,25:0D1328,55:1E2952,80:38BDF8,100:5EEAD4&text=SIDDHARTH&fontSize=72&fontColor=F8FAFC&fontAlignY=36&desc=SOFTWARE%20ENGINEERING%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%7C%20PROBLEM%20SOLVING&descAlignY=57&descSize=14&animation=fadeIn" alt="Siddharth Singh developer profile header" />
-</p>
-
-<h3 align="center">
-  <samp>&gt; Hey There!, I am <b><a target="_blank" href="https://www.linkedin.com/in/siddharth-singh-572b84319/">Siddharth Singh</a></b></samp>
-</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=850&color=5EEAD4&center=true&vCenter=true&width=900&lines=Building+Ideas+Into+Intelligent+Solutions;Engineering+AI-Powered+Applications;Competitive+Programming+%7C+DSA+%7C+C%2B%2B;Machine+Learning+%7C+Deep+Learning+%7C+NLP;Full+Stack+Development+%7C+Computer+Vision;Think.+Build.+Experiment.+Improve." alt="Animated developer introduction" />
-</p>
-
-<p align="center">
-  <samp>「 Third-year CS student &amp; former AI/ML intern building RAG, LLM, and computer vision systems 」</samp>
+  <img src="./assets/hero.svg" width="100%" alt="Siddharth Singh">
 </p>
 
 <p align="center">

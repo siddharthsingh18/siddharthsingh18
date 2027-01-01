@@ -6,6 +6,7 @@ This index tracks the major SVG assets used by Siddharth Singh's profile system 
 
 | Asset | Used for |
 | --- | --- |
+| `assets/hero.svg` | Main landing hero banner with greeting, disciplines, rotating typing lines, neural network, and waves. |
 | `docs/assets/svg/system/start_here_control_surface.svg` | README start-here control surface under the badge row. |
 | `docs/assets/svg/pages/system_access_title.svg` | README system access section title. |
 | `docs/assets/svg/system/portal_main.svg` | Main Siddharth System portal card. |
