@@ -1,97 +1,130 @@
-<svg width="1200" height="480" viewBox="0 0 1200 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">AI Domains Orbit Map</title>
-  <desc id="desc">Central core surrounded by five AI and software domains: LLMs/RAG, Vision, AI Eval, FastAPI, and Full-Stack.</desc>
+<svg viewBox="0 0 500 650" xmlns="http://www.w3.org/2000/svg">
+
   <defs>
-    <radialGradient id="coreGlow" cx="50%" cy="56%" r="48%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
-      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#070B1A" stop-opacity="0"/>
+    <radialGradient id="bg">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#000000"/>
     </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#25304F" stroke-opacity="0.35"/>
-    </pattern>
+
+    <radialGradient id="core">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="30%" stop-color="#67e8f9"/>
+      <stop offset="65%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+
+    <linearGradient id="link">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+
+    <filter id="bigGlow">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+
+    <filter id="warp">
+      <feTurbulence baseFrequency="0.01" numOctaves="2" seed="3">
+        <animate attributeName="baseFrequency"
+          values="0.01;0.015;0.01"
+          dur="10s"
+          repeatCount="indefinite"/>
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" scale="8"/>
+    </filter>
+
     <style>
-      .eyebrow { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 3px; fill: #5EEAD4; }
-      .title { font: 800 32px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
-      .sub { font: 500 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
-      .coreLabel { font: 800 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
-      .coreSub { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2px; fill: #5EEAD4; }
-      .nodeLabel { font: 700 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
-      .nodeSub { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; }
-
-      .ring-orbit { animation: slowSpin 10s linear infinite; transform-origin: 600px 294px; }
-      .link-pulse { stroke-dasharray: 12 10; animation: dashFlow 6s linear infinite; }
-      .core-pulse { animation: coreBreath 5s ease-in-out infinite; }
-
-      @keyframes slowSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-      @keyframes dashFlow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -44; } }
-      @keyframes coreBreath { 0%, 100% { stroke-opacity: 0.55; } 50% { stroke-opacity: 1; } }
-
-      @media (prefers-reduced-motion: reduce) {
-        * { animation: none !important; transition: none !important; }
-        .link-pulse { stroke-dasharray: none !important; stroke-opacity: 0.6 !important; }
-      }
+      .label { font: 600 12px 'Segoe UI'; fill:#e2e8f0; }
+      .title { font:700 26px 'Segoe UI'; fill:#e2e8f0; letter-spacing:2px;}
     </style>
+
   </defs>
 
-  <rect width="1200" height="480" rx="16" fill="#070B1A"/>
-  <rect width="1200" height="480" rx="16" fill="url(#grid)"/>
-  <rect width="1200" height="480" rx="16" fill="url(#coreGlow)"/>
-  <rect x="1" y="1" width="1198" height="478" rx="16" fill="none" stroke="#25304F" stroke-width="1.5"/>
+  <rect width="500" height="650" fill="url(#bg)"/>
 
-  <g transform="translate(48 40)">
-    <text x="0" y="0" class="eyebrow">AI &amp; ENGINEERING DOMAINS</text>
-    <text x="0" y="34" class="title">CORE TECHNICAL SYSTEM</text>
-    <text x="0" y="60" class="sub">Five specializations behind applied AI &amp; software systems.</text>
+  <g filter="url(#bigGlow)" opacity="0.5">
+    <circle cx="250" cy="320" r="200" fill="#22d3ee" opacity="0.05">
+      <animate attributeName="r" values="180;220;180" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="250" cy="320" r="150" fill="#8b5cf6" opacity="0.06">
+      <animate attributeName="r" values="130;170;130" dur="6s" repeatCount="indefinite"/>
+    </circle>
   </g>
 
-  <!-- Subtle orbit rings -->
-  <ellipse cx="600" cy="294" rx="330" ry="138" fill="none" stroke="#25304F" stroke-width="1.5" stroke-dasharray="8 10" class="ring-orbit"/>
+  <g transform="translate(250 320)" filter="url(#warp)">
+    <ellipse rx="200" ry="120" fill="none" stroke="#22d3ee" stroke-opacity="0.2" stroke-dasharray="6 18">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
+    </ellipse>
 
-  <!-- Radial connections from core (600, 294) to 5 upright nodes -->
-  <g stroke="#38BDF8" stroke-width="2" class="link-pulse">
-    <line x1="600" y1="224" x2="600" y2="178"/>
-    <line x1="670" y1="272" x2="835" y2="218"/>
-    <line x1="646" y1="348" x2="765" y2="396"/>
-    <line x1="554" y1="348" x2="435" y2="396"/>
-    <line x1="530" y1="272" x2="365" y2="218"/>
+    <ellipse rx="120" ry="210" fill="none" stroke="#8b5cf6" stroke-opacity="0.2" stroke-dasharray="4 20">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <g stroke="url(#link)" stroke-width="2.2" stroke-linecap="round">
+      <line x1="-40" y1="-60" x2="0" y2="0"/>
+      <line x1="0" y1="0" x2="80" y2="-40"/>
+      <line x1="0" y1="0" x2="100" y2="90"/>
+      <line x1="0" y1="0" x2="-90" y2="110"/>
+      <line x1="0" y1="0" x2="-120" y2="-70"/>
+    </g>
+
+    <circle r="3" fill="#ffffff">
+      <animateMotion dur="2.4s" repeatCount="indefinite"
+        path="M0,0 C0,-80 0,-140 0,-200"/>
+    </circle>
+
+    <circle r="3" fill="#67e8f9">
+      <animateMotion dur="3s" repeatCount="indefinite"
+        path="M0,0 C60,-20 100,-40 140,-70"/>
+    </circle>
+
+    <circle r="3" fill="#c4b5fd">
+      <animateMotion dur="2.8s" repeatCount="indefinite"
+        path="M0,0 C80,50 120,80 160,120"/>
+    </circle>
+
+    <g filter="url(#glow)">
+      <circle r="80" fill="url(#core)">
+        <animate attributeName="r" values="70;95;70" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="30" fill="#ffffff"/>
+    </g>
+
+    <g filter="url(#glow)">
+      <circle cx="0" cy="-200" r="16" fill="#67e8f9"/>
+      <circle cx="140" cy="-70" r="14" fill="#8b5cf6"/>
+      <circle cx="160" cy="120" r="14" fill="#8b5cf6"/>
+      <circle cx="0" cy="210" r="16" fill="#67e8f9"/>
+      <circle cx="-140" cy="120" r="14" fill="#8b5cf6"/>
+      <circle cx="-120" cy="-70" r="14" fill="#8b5cf6"/>
+    </g>
   </g>
 
-  <!-- Central Core -->
-  <g transform="translate(600 294)">
-    <circle r="74" fill="#0D1328" stroke="#5EEAD4" stroke-width="2" class="core-pulse"/>
-    <text x="0" y="-6" text-anchor="middle" class="coreSub">SYSTEM CORE</text>
-    <text x="0" y="20" text-anchor="middle" class="coreLabel">AI &amp; SWE</text>
+  <g opacity="0.6" filter="url(#glow)">
+    <circle cx="80" cy="200" r="2">
+      <animate attributeName="opacity" values="0.1;1;0.1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="420" cy="240" r="2.5" fill="#67e8f9">
+      <animate attributeName="opacity" values="0.1;1;0.1" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="400" cy="580" r="2" fill="#c4b5fd">
+      <animate attributeName="opacity" values="0.1;1;0.1" dur="4s" repeatCount="indefinite"/>
+    </circle>
   </g>
 
-  <!-- 5 Upright Nodes (labels >= 24px) -->
-  <g transform="translate(490 116)">
-    <rect width="220" height="62" rx="16" fill="#0D1328" stroke="#5EEAD4" stroke-width="1.5"/>
-    <text x="110" y="34" text-anchor="middle" class="nodeLabel">LLMs / RAG</text>
-    <text x="110" y="52" text-anchor="middle" class="nodeSub">FAISS • Qdrant • Routing</text>
-  </g>
+  <text x="250" y="80" text-anchor="middle" class="label">LLMs / RAG</text>
+  <text x="430" y="245" text-anchor="middle" class="label">Vision</text>
+  <text x="425" y="505" text-anchor="middle" class="label">FastAPI</text>
+  <text x="250" y="620" text-anchor="middle" class="label">C++ / DSA</text>
+  <text x="72" y="505" text-anchor="middle" class="label">Full-Stack</text>
+  <text x="72" y="245" text-anchor="middle" class="label">AI Eval</text>
 
-  <g transform="translate(835 178)">
-    <rect width="220" height="68" rx="16" fill="#0D1328" stroke="#38BDF8" stroke-width="1.5"/>
-    <text x="110" y="36" text-anchor="middle" class="nodeLabel">Vision</text>
-    <text x="110" y="56" text-anchor="middle" class="nodeSub">YOLO • BoT-SORT • ONNX</text>
-  </g>
+  <text x="250" y="45" text-anchor="middle" class="title">
+    AI DOMAINS
+  </text>
 
-  <g transform="translate(765 376)">
-    <rect width="220" height="68" rx="16" fill="#0D1328" stroke="#8B5CF6" stroke-width="1.5"/>
-    <text x="110" y="36" text-anchor="middle" class="nodeLabel">AI Eval</text>
-    <text x="110" y="56" text-anchor="middle" class="nodeSub">McNemar • CIs • Guards</text>
-  </g>
-
-  <g transform="translate(215 376)">
-    <rect width="220" height="68" rx="16" fill="#0D1328" stroke="#38BDF8" stroke-width="1.5"/>
-    <text x="110" y="36" text-anchor="middle" class="nodeLabel">FastAPI</text>
-    <text x="110" y="56" text-anchor="middle" class="nodeSub">WebSockets • Redis • OTel</text>
-  </g>
-
-  <g transform="translate(145 178)">
-    <rect width="220" height="68" rx="16" fill="#0D1328" stroke="#5EEAD4" stroke-width="1.5"/>
-    <text x="110" y="36" text-anchor="middle" class="nodeLabel">Full-Stack</text>
-    <text x="110" y="56" text-anchor="middle" class="nodeSub">React • TypeScript • SQL</text>
-  </g>
 </svg>

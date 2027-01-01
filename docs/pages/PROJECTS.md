@@ -38,28 +38,34 @@
 
 <h2 align="center">🧪 Project &amp; Open-Source Highlights</h2>
 
+<!-- Row 1 -->
 <p align="center">
-  <a href="https://github.com/siddharthsingh18/Semantic-Cache-Multi-Model-LLM-Routers"><img src="../assets/svg/projects/llm_gateway.svg" width="94%" alt="LLM Gateway semantic caching and cost-aware routing animated card" /></a>
+  <a href="https://github.com/siddharthsingh18/Semantic-Cache-Multi-Model-LLM-Routers">
+    <img src="../assets/svg/projects/llm_gateway.svg" width="45%" alt="LLM Gateway semantic caching and cost-aware routing project card" />
+  </a>
+  <a href="https://github.com/siddharthsingh18/realtime-accident-detection-tracking">
+    <img src="../assets/svg/projects/accident_detection.svg" width="45%" alt="Real-Time Accident Detection and Vehicle Tracking project card" />
+  </a>
 </p>
 
+<!-- Row 2 -->
 <p align="center">
-  <a href="https://github.com/siddharthsingh18/realtime-accident-detection-tracking"><img src="../assets/svg/projects/accident_detection.svg" width="94%" alt="Real-Time Accident Detection and Vehicle Tracking animated card" /></a>
+  <a href="https://github.com/siddharthsingh18/IFSI-for-phishing-email-detection">
+    <img src="../assets/svg/projects/ifsi_phishing.svg" width="45%" alt="IFSI prompt-injection-robust phishing email detection project card" />
+  </a>
+  <a href="./LABS.md">
+    <img src="../assets/svg/projects/algorithm_dsa.svg" width="45%" alt="Algorithm Lab and competitive programming card" />
+  </a>
 </p>
 
+<!-- Row 3 -->
 <p align="center">
-  <a href="https://github.com/siddharthsingh18/IFSI-for-phishing-email-detection"><img src="../assets/svg/projects/ifsi_phishing.svg" width="94%" alt="IFSI prompt-injection-robust phishing email detection animated card" /></a>
-</p>
-
-<p align="center">
-  <a href="./LABS.md"><img src="../assets/svg/projects/algorithm_dsa.svg" width="94%" alt="Algorithm Lab and competitive programming card" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/exercism/exercism/pull/6803"><img src="../assets/svg/projects/oss_exercism.svg" width="94%" alt="Exercism CI/CD hardening pull request card" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/akshitagupta15june/Face-X/pull/1910"><img src="../assets/svg/projects/oss_facex.svg" width="94%" alt="Face-X mask-detection audio alert pull request card" /></a>
+  <a href="https://github.com/exercism/exercism/pull/6803">
+    <img src="../assets/svg/projects/oss_exercism.svg" width="45%" alt="Exercism CI/CD hardening pull request card" />
+  </a>
+  <a href="https://github.com/akshitagupta15june/Face-X/pull/1910">
+    <img src="../assets/svg/projects/oss_facex.svg" width="45%" alt="Face-X mask-detection audio alert pull request card" />
+  </a>
 </p>
 
 ## Project Index

@@ -1,128 +1,104 @@
-<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Siddharth AI OS Control Surface</title>
-  <desc id="desc">Hero control surface with boot log, open to internships status, and primary profile routes.</desc>
+<svg width="1100" height="320" viewBox="0 0 1100 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Start Here Control Surface</title>
+  <desc id="desc">A README control surface with primary routes to projects, algorithm lab, and collaboration page for Siddharth Singh.</desc>
   <defs>
-    <linearGradient id="accentFlow" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#5EEAD4"/>
-      <stop offset="50%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#8B5CF6"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1100" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="48%" stop-color="#07111f"/>
+      <stop offset="100%" stop-color="#0b1024"/>
     </linearGradient>
-    <radialGradient id="ambientGlow" cx="25%" cy="35%" r="60%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#070B1A" stop-opacity="0"/>
+    <linearGradient id="edge" x1="0" y1="0" x2="1100" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.76"/>
+      <stop offset="75%" stop-color="#22c55e" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-120 0;120 0;-120 0" dur="18s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="route" x1="100" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="48%" r="72%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.2"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#25304F" stroke-opacity="0.35" stroke-width="1"/>
+    <filter id="glow" x="-30%" y="-45%" width="160%" height="190%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#38bdf8" stroke-opacity="0.035"/>
+      <circle cx="6" cy="7" r="1" fill="#67e8f9" opacity="0.12"/>
     </pattern>
     <style>
-      .eyebrow { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 3px; fill: #5EEAD4; }
-      .heroTitle { font: 800 38px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
-      .heroSub { font: 500 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
-      .statusText { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #F8FAFC; }
-      .bootLine { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; }
-      .bootOk { font: 700 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #5EEAD4; }
-      .cardMeta { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2px; fill: #38BDF8; }
-      .cardTitle { font: 700 20px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
-      .cardDesc { font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
-
-      .boot-1 { opacity: 1; }
-      .boot-2 { opacity: 0.45; animation: fadeStay 0.6s ease-out 0.15s forwards; }
-      .boot-3 { opacity: 0.45; animation: fadeStay 0.6s ease-out 0.55s forwards; }
-      .hero-fade { opacity: 1; }
-      .status-dot { animation: statusPulse 4s ease-in-out infinite; }
-      .cursor { animation: cursorBlink 1.2s steps(2, start) infinite; }
-      .particle-a { animation: driftA 8s ease-in-out infinite; }
-      .particle-b { animation: driftB 9.5s ease-in-out infinite; }
-      .route-signal { stroke-dasharray: 48 36; animation: flowDash 7s linear infinite; }
-
-      @keyframes fadeStay { from { opacity: 0.35; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
-      @keyframes gentleFade { from { opacity: 0.55; } to { opacity: 1; } }
-      @keyframes statusPulse { 0%, 100% { opacity: 0.65; r: 4.5px; } 50% { opacity: 1; r: 6px; } }
-      @keyframes cursorBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-      @keyframes driftA { 0%, 100% { transform: translate(0px, 0px); opacity: 0.25; } 50% { transform: translate(12px, -8px); opacity: 0.55; } }
-      @keyframes driftB { 0%, 100% { transform: translate(0px, 0px); opacity: 0.2; } 50% { transform: translate(-10px, 9px); opacity: 0.5; } }
-      @keyframes flowDash { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -168; } }
-
-      @media (prefers-reduced-motion: reduce) {
-        * { animation: none !important; transition: none !important; }
-        .boot-1, .boot-2, .boot-3, .hero-fade { opacity: 1 !important; transform: none !important; }
-        .status-dot { opacity: 1 !important; }
-        .cursor { opacity: 1 !important; }
-      }
+      .eyebrow{font:800 12px 'Segoe UI',Arial,sans-serif;letter-spacing:4px;fill:#67e8f9}
+      .titleText{font:900 42px 'Segoe UI',Arial,sans-serif;fill:#f8fafc;letter-spacing:0}
+      .subtitle{font:650 15px 'Segoe UI',Arial,sans-serif;fill:#94a3b8}
+      .buttonTitle{font:900 19px 'Segoe UI',Arial,sans-serif;fill:#f8fafc}
+      .buttonMeta{font:800 9px 'Segoe UI',Arial,sans-serif;letter-spacing:2.4px;fill:#67e8f9}
+      .buttonText{font:650 11px 'Segoe UI',Arial,sans-serif;fill:#cbd5e1}
+      .terminal{font:800 12px 'Cascadia Mono',Consolas,monospace;fill:#bbf7d0}
     </style>
   </defs>
 
-  <rect width="1200" height="320" rx="16" fill="#070B1A"/>
-  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
-  <rect width="1200" height="320" rx="16" fill="url(#ambientGlow)"/>
-  <rect x="1" y="1" width="1198" height="318" rx="16" fill="none" stroke="#25304F" stroke-width="1.5"/>
+  <rect width="1100" height="320" rx="28" fill="url(#bg)"/>
+  <rect width="1100" height="320" rx="28" fill="url(#grid)"/>
+  <rect x="16" y="16" width="1068" height="288" rx="24" fill="none" stroke="url(#edge)" stroke-width="2" stroke-opacity="0.72" stroke-dasharray="410 145" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" from="0" to="-555" dur="26s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="32" y="32" width="1036" height="256" rx="18" fill="url(#coreGlow)" opacity="0.9">
+    <animate attributeName="opacity" values="0.72;0.92;0.72" dur="12s" repeatCount="indefinite"/>
+  </rect>
 
-  <!-- faint neural particles -->
-  <g fill="#5EEAD4">
-    <circle cx="140" cy="48" r="2" class="particle-a"/>
-    <circle cx="480" cy="64" r="2.2" fill="#8B5CF6" class="particle-b"/>
-    <circle cx="660" cy="140" r="1.8" fill="#38BDF8" class="particle-a"/>
-    <circle cx="1110" cy="170" r="2" class="particle-b"/>
+  <g transform="translate(70 62)">
+    <text x="0" y="0" class="eyebrow">START HERE</text>
+    <text x="0" y="48" class="titleText">README CONTROL SURFACE</text>
+    <text x="0" y="80" class="subtitle">First route into the profile system: engineering projects, algorithm lab, and internship fit.</text>
   </g>
 
-  <!-- hero left -->
-  <g transform="translate(48 46)" class="hero-fade">
-    <text x="0" y="0" class="eyebrow">AI OPERATING SYSTEM // README</text>
-    <text x="0" y="46" class="heroTitle">SIDDHARTH SINGH</text>
-    <text x="0" y="76" class="heroSub">Third-year CS student building RAG, LLM gateways, computer vision &amp; full-stack apps.</text>
-
-    <g transform="translate(0 96)">
-      <rect width="290" height="32" rx="16" fill="#0D1328" stroke="#25304F" stroke-width="1.5"/>
-      <circle cx="18" cy="16" r="5" fill="#5EEAD4" class="status-dot"/>
-      <text x="34" y="21" class="statusText">Open to AI/ML &amp; SWE internships</text>
-    </g>
+  <g transform="translate(746 54)">
+    <rect x="0" y="0" width="282" height="76" rx="18" fill="#020617" fill-opacity="0.62" stroke="#1e3a8a" stroke-opacity="0.72"/>
+    <text x="22" y="30" class="terminal">&gt; SIDDHARTH SYSTEM</text>
+    <text x="22" y="54" class="terminal">&gt; ROUTES: 03 ACTIVE</text>
   </g>
 
-  <!-- boot log right -->
-  <g transform="translate(768 36)">
-    <rect width="384" height="122" rx="16" fill="#0D1328" stroke="#25304F" stroke-width="1.5"/>
-    <text x="20" y="28" class="eyebrow">SYSTEM BOOT</text>
+  <path d="M126 210H974" stroke="url(#route)" stroke-width="3" stroke-linecap="round" stroke-dasharray="42 24" opacity="0.68" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" from="0" to="-132" dur="20s" repeatCount="indefinite"/>
+  </path>
 
-    <g class="boot-1">
-      <text x="20" y="54" class="bootLine">&gt; loading models</text>
-      <text x="328" y="54" class="bootOk">[OK]</text>
-    </g>
-    <g class="boot-2">
-      <text x="20" y="78" class="bootLine">&gt; indexing knowledge</text>
-      <text x="328" y="78" class="bootOk">[OK]</text>
-    </g>
-    <g class="boot-3">
-      <text x="20" y="102" class="bootOk">&gt; system online</text>
-      <rect x="148" y="90" width="8" height="14" rx="1.5" fill="#5EEAD4" class="cursor"/>
-    </g>
+  <g transform="translate(86 178)">
+    <rect x="0" y="0" width="286" height="86" rx="18" fill="#020817" fill-opacity="0.86" stroke="#22d3ee" stroke-width="1.6"/>
+    <circle cx="34" cy="43" r="13" fill="#22d3ee" opacity="0.95" filter="url(#glow)">
+      <animate attributeName="r" values="12;14;12" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <text x="64" y="31" class="buttonMeta">ENGINEERING WORK</text>
+    <text x="64" y="56" class="buttonTitle">Projects</text>
+    <text x="156" y="56" class="buttonText">LLM &amp; vision</text>
   </g>
 
-  <!-- route spine -->
-  <path d="M120 236H1080" stroke="url(#accentFlow)" stroke-width="2" stroke-opacity="0.45" class="route-signal"/>
-
-  <!-- 3 quick route panels -->
-  <g transform="translate(48 196)">
-    <rect width="348" height="88" rx="16" fill="#0D1328" stroke="#38BDF8" stroke-width="1.5"/>
-    <circle cx="28" cy="44" r="7" fill="#38BDF8"/>
-    <text x="50" y="34" class="cardMeta">01 / ENGINEERING</text>
-    <text x="50" y="60" class="cardTitle">Projects</text>
-    <text x="150" y="60" class="cardDesc">LLM Gateway, YOLO, IFSI</text>
+  <g transform="translate(407 178)">
+    <rect x="0" y="0" width="286" height="86" rx="18" fill="#020817" fill-opacity="0.86" stroke="#a78bfa" stroke-width="1.6"/>
+    <circle cx="34" cy="43" r="13" fill="#a78bfa" opacity="0.95" filter="url(#glow)">
+      <animate attributeName="r" values="12;14;12" dur="10s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="64" y="31" class="buttonMeta">DSA &amp; CREDENTIALS</text>
+    <text x="64" y="56" class="buttonTitle">Algo Lab</text>
+    <text x="164" y="56" class="buttonText">700+ LeetCode</text>
   </g>
 
-  <g transform="translate(426 196)">
-    <rect width="348" height="88" rx="16" fill="#0D1328" stroke="#8B5CF6" stroke-width="1.5"/>
-    <circle cx="28" cy="44" r="7" fill="#8B5CF6"/>
-    <text x="50" y="34" class="cardMeta">02 / DSA &amp; CERTS</text>
-    <text x="50" y="60" class="cardTitle">Algo Lab</text>
-    <text x="154" y="60" class="cardDesc">700+ LeetCode · CodeChef</text>
-  </g>
-
-  <g transform="translate(804 196)">
-    <rect width="348" height="88" rx="16" fill="#0D1328" stroke="#5EEAD4" stroke-width="1.5"/>
-    <circle cx="28" cy="44" r="7" fill="#5EEAD4"/>
-    <text x="50" y="34" class="cardMeta">03 / INTERNSHIPS</text>
-    <text x="50" y="60" class="cardTitle">Collaboration</text>
-    <text x="196" y="60" class="cardDesc">fit &amp; contact</text>
+  <g transform="translate(728 178)">
+    <rect x="0" y="0" width="286" height="86" rx="18" fill="#020817" fill-opacity="0.86" stroke="#22c55e" stroke-width="1.6"/>
+    <circle cx="34" cy="43" r="13" fill="#22c55e" opacity="0.95" filter="url(#glow)">
+      <animate attributeName="r" values="12;14;12" dur="11s" begin="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="64" y="31" class="buttonMeta">CONTACT VECTOR</text>
+    <text x="64" y="56" class="buttonTitle">Collaboration</text>
+    <text x="214" y="56" class="buttonText">intern</text>
   </g>
 </svg>

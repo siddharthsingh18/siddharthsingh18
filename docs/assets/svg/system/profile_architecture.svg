@@ -1,124 +1,156 @@
-<svg width="1200" height="540" viewBox="0 0 1200 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Profile Architecture Route Map</title>
-  <desc id="desc">Sequential AI system pipeline showing how data, retrieval, models, APIs, and products connect across Siddharth Singh's profile.</desc>
+<svg width="1400" height="680" viewBox="0 0 1400 680" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Profile Architecture</title>
+  <desc id="desc">A system map showing Siddharth Singh's profile path from README to GitHub, Projects, Algorithm Lab, AI Domains, and Collaboration.</desc>
   <defs>
-    <linearGradient id="routeLine" x1="120" y1="0" x2="1080" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#5EEAD4"/>
-      <stop offset="35%" stop-color="#38BDF8"/>
-      <stop offset="70%" stop-color="#8B5CF6"/>
-      <stop offset="100%" stop-color="#5EEAD4"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1400" y2="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="46%" stop-color="#07111f"/>
+      <stop offset="100%" stop-color="#0b1024"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#25304F" stroke-opacity="0.35" stroke-width="1"/>
+
+    <linearGradient id="frameLine" x1="0" y1="0" x2="1400" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="23%" stop-color="#22d3ee" stop-opacity="0.82"/>
+      <stop offset="52%" stop-color="#a78bfa" stop-opacity="0.72"/>
+      <stop offset="78%" stop-color="#22c55e" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-160 0;160 0;-160 0" dur="14s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="routeLine" x1="150" y1="0" x2="1250" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="24%" stop-color="#38bdf8"/>
+      <stop offset="44%" stop-color="#a78bfa"/>
+      <stop offset="63%" stop-color="#34d399"/>
+      <stop offset="82%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.17"/>
+      <stop offset="52%" stop-color="#8b5cf6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="mesh" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#38bdf8" stroke-opacity="0.035"/>
+      <circle cx="6" cy="7" r="1" fill="#67e8f9" opacity="0.12"/>
     </pattern>
+
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="panelShadow" x="-18%" y="-22%" width="136%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#020617" flood-opacity="0.58"/>
+    </filter>
+
     <style>
-      .eyebrow { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 3px; fill: #5EEAD4; }
-      .titleText { font: 800 34px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
-      .subtitle { font: 500 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
-      .nodeMeta { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.8px; fill: #38BDF8; }
-      .nodeTitle { font: 700 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
-      .nodeText { font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
-      .terminal { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #5EEAD4; }
-
-      .pulse-line { stroke-dasharray: 90 920; animation: travelPulse 8s linear infinite; }
-      .node-1 { animation: nodeGlow 8s ease-in-out 0s infinite; }
-      .node-2 { animation: nodeGlow 8s ease-in-out 1.3s infinite; }
-      .node-3 { animation: nodeGlow 8s ease-in-out 2.6s infinite; }
-      .node-4 { animation: nodeGlow 8s ease-in-out 3.9s infinite; }
-      .node-5 { animation: nodeGlow 8s ease-in-out 5.2s infinite; }
-      .node-6 { animation: nodeGlow 8s ease-in-out 6.5s infinite; }
-
-      @keyframes travelPulse { from { stroke-dashoffset: 1010; } to { stroke-dashoffset: 0; } }
-      @keyframes nodeGlow {
-        0%, 100% { stroke-opacity: 0.45; }
-        12%, 24% { stroke-opacity: 1; }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        * { animation: none !important; transition: none !important; }
-        .pulse-line { stroke-dasharray: none !important; stroke-opacity: 0.45 !important; }
-        .node-1, .node-2, .node-3, .node-4, .node-5, .node-6 { stroke-opacity: 0.85 !important; }
-      }
+      .eyebrow{font:800 12px 'Segoe UI',Arial,sans-serif;letter-spacing:4px;fill:#67e8f9}
+      .titleText{font:900 38px 'Segoe UI',Arial,sans-serif;fill:#f8fafc}
+      .subtitle{font:600 15px 'Segoe UI',Arial,sans-serif;fill:#94a3b8}
+      .nodeTitle{font:900 19px 'Segoe UI',Arial,sans-serif;fill:#f8fafc}
+      .nodeMeta{font:800 10px 'Segoe UI',Arial,sans-serif;letter-spacing:2.2px;fill:#93c5fd}
+      .nodeText{font:650 12px 'Segoe UI',Arial,sans-serif;fill:#cbd5e1}
+      .terminal{font:800 13px 'Cascadia Mono',Consolas,monospace;fill:#bbf7d0}
+      .tiny{font:800 10px 'Segoe UI',Arial,sans-serif;letter-spacing:2px;fill:#64748b}
     </style>
   </defs>
 
-  <rect width="1200" height="540" rx="16" fill="#070B1A"/>
-  <rect width="1200" height="540" rx="16" fill="url(#grid)"/>
-  <rect x="1" y="1" width="1198" height="538" rx="16" fill="none" stroke="#25304F" stroke-width="1.5"/>
+  <rect width="1400" height="680" rx="30" fill="url(#bg)"/>
+  <rect width="1400" height="680" rx="30" fill="url(#mesh)"/>
+  <circle cx="700" cy="390" r="300" fill="url(#coreGlow)">
+    <animate attributeName="r" values="286;316;286" dur="12s" repeatCount="indefinite"/>
+  </circle>
 
-  <g transform="translate(48 48)">
-    <text x="0" y="0" class="eyebrow">PROFILE ARCHITECTURE // SYSTEM ROUTE MAP</text>
-    <text x="0" y="42" class="titleText">DATA → RETRIEVAL → MODEL → API → PRODUCT</text>
-    <text x="0" y="72" class="subtitle">How every route in this profile connects repositories, algorithms, AI domains, and internships.</text>
+  <rect x="20" y="20" width="1360" height="640" rx="26" fill="none" stroke="url(#frameLine)" stroke-width="2.2" stroke-opacity="0.66" stroke-dasharray="520 150" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" from="0" to="-670" dur="24s" repeatCount="indefinite"/>
+  </rect>
+
+  <g transform="translate(56 54)">
+    <text x="0" y="0" class="eyebrow">PROFILE ARCHITECTURE</text>
+    <text x="0" y="48" class="titleText">SYSTEM ROUTE MAP</text>
+    <text x="0" y="78" class="subtitle">A compact route map from first impression to repositories, engineering depth, DSA lab, AI domains, and internships.</text>
   </g>
 
-  <g transform="translate(868 40)">
-    <rect width="284" height="58" rx="16" fill="#0D1328" stroke="#25304F" stroke-width="1.5"/>
-    <text x="20" y="26" class="terminal">&gt; route.siddharth --active</text>
-    <text x="20" y="45" class="nodeMeta">6 NODES CONNECTED</text>
+  <g transform="translate(1024 50)">
+    <rect width="320" height="64" rx="18" fill="rgba(2,6,23,0.74)" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="24" y="26" class="terminal">&gt; route.siddharth --public</text>
+    <text x="24" y="48" class="tiny">DISCOVERY / DEPTH / CONTACT</text>
   </g>
 
-  <!-- Base route path and traveling pulse -->
-  <path d="M126 300 C 200 220, 240 220, 314 236 C 388 252, 428 280, 502 300 C 576 320, 616 372, 690 372 C 764 372, 804 320, 878 300 C 952 280, 992 248, 1066 236" fill="none" stroke="#25304F" stroke-width="4" stroke-linecap="round"/>
-  <path d="M126 300 C 200 220, 240 220, 314 236 C 388 252, 428 280, 502 300 C 576 320, 616 372, 690 372 C 764 372, 804 320, 878 300 C 952 280, 992 248, 1066 236" fill="none" stroke="url(#routeLine)" stroke-width="4" stroke-linecap="round" class="pulse-line"/>
+  <path d="M150 389 C 240 280, 290 280, 370 303 C 450 326, 500 350, 590 389 C 680 430, 720 509, 810 509 C 900 509, 950 435, 1030 389 C 1100 348, 1170 295, 1250 303" fill="none" stroke="#1e293b" stroke-width="22" stroke-linecap="round" opacity="0.88"/>
+  <path d="M150 389 C 240 280, 290 280, 370 303 C 450 326, 500 350, 590 389 C 680 430, 720 509, 810 509 C 900 509, 950 435, 1030 389 C 1100 348, 1170 295, 1250 303" fill="none" stroke="url(#routeLine)" stroke-width="7" stroke-linecap="round" opacity="0.88"/>
+  <path d="M150 389 C 240 280, 290 280, 370 303 C 450 326, 500 350, 590 389 C 680 430, 720 509, 810 509 C 900 509, 950 435, 1030 389 C 1100 348, 1170 295, 1250 303" fill="none" stroke="#e0f2fe" stroke-width="3" stroke-linecap="round" stroke-dasharray="30 34" opacity="0.74" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" from="0" to="-256" dur="16s" repeatCount="indefinite"/>
+  </path>
 
-  <!-- 6 evenly spaced non-overlapping nodes (width 166, gap 22) -->
-  <g transform="translate(46 234)">
-    <rect width="166" height="132" rx="16" fill="#0D1328" stroke="#5EEAD4" stroke-width="1.5" class="node-1"/>
-    <text x="18" y="30" class="nodeMeta">01 / ENTRY</text>
-    <text x="18" y="60" class="nodeTitle">README</text>
-    <text x="18" y="88" class="nodeText">Profile overview</text>
-    <text x="18" y="108" class="nodeText">&amp; tech stack</text>
-    <circle cx="144" cy="108" r="7" fill="#5EEAD4"/>
+  <g filter="url(#panelShadow)">
+    <g transform="translate(55 314)">
+      <path d="M18 0H164L190 26V124L164 150H0V18Z" fill="rgba(2,6,23,0.88)" stroke="#22d3ee" stroke-width="2"/>
+      <text x="22" y="34" class="nodeMeta">ENTRY</text>
+      <text x="22" y="68" class="nodeTitle">README</text>
+      <text x="22" y="100" class="nodeText">Profile overview</text>
+      <text x="22" y="120" class="nodeText">and quick links</text>
+      <circle cx="154" cy="116" r="13" fill="#22d3ee" filter="url(#glow)">
+        <animate attributeName="r" values="12;14;12" dur="8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <g transform="translate(275 228)">
+      <path d="M18 0H164L190 26V124L164 150H0V18Z" fill="rgba(2,6,23,0.86)" stroke="#38bdf8" stroke-width="2"/>
+      <text x="22" y="34" class="nodeMeta">REPOS</text>
+      <text x="22" y="68" class="nodeTitle">GitHub</text>
+      <text x="22" y="100" class="nodeText">18+ public repos</text>
+      <text x="22" y="120" class="nodeText">and open source</text>
+      <circle cx="154" cy="116" r="12" fill="#38bdf8" opacity="0.86"/>
+    </g>
+
+    <g transform="translate(495 314)">
+      <path d="M18 0H164L190 26V124L164 150H0V18Z" fill="rgba(2,6,23,0.86)" stroke="#a78bfa" stroke-width="2"/>
+      <text x="22" y="34" class="nodeMeta">INDEX</text>
+      <text x="22" y="68" class="nodeTitle">Projects</text>
+      <text x="22" y="100" class="nodeText">LLM Gateway,</text>
+      <text x="22" y="120" class="nodeText">YOLO &amp; IFSI RAG</text>
+      <circle cx="154" cy="116" r="12" fill="#a78bfa" opacity="0.86"/>
+    </g>
+
+    <g transform="translate(715 434)">
+      <path d="M18 0H164L190 26V124L164 150H0V18Z" fill="rgba(2,6,23,0.86)" stroke="#34d399" stroke-width="2"/>
+      <text x="22" y="34" class="nodeMeta">DSA &amp; CERTS</text>
+      <text x="22" y="68" class="nodeTitle">Algo Lab</text>
+      <text x="22" y="100" class="nodeText">700+ LeetCode,</text>
+      <text x="22" y="120" class="nodeText">CodeChef &amp; certs</text>
+      <circle cx="154" cy="116" r="12" fill="#34d399" opacity="0.86"/>
+    </g>
+
+    <g transform="translate(935 314)">
+      <path d="M18 0H164L190 26V124L164 150H0V18Z" fill="rgba(2,6,23,0.86)" stroke="#f59e0b" stroke-width="2"/>
+      <text x="22" y="34" class="nodeMeta">TECHNICAL CORE</text>
+      <text x="22" y="68" class="nodeTitle">AI Domains</text>
+      <text x="22" y="100" class="nodeText">LLMs &amp; RAG, CV,</text>
+      <text x="22" y="120" class="nodeText">FastAPI, full-stack</text>
+      <circle cx="154" cy="116" r="12" fill="#f59e0b" opacity="0.86"/>
+    </g>
+
+    <g transform="translate(1155 228)">
+      <path d="M18 0H164L190 26V124L164 150H0V18Z" fill="rgba(2,6,23,0.88)" stroke="#fb7185" stroke-width="2"/>
+      <text x="22" y="34" class="nodeMeta">HANDSHAKE</text>
+      <text x="22" y="68" class="nodeTitle">Collaboration</text>
+      <text x="22" y="100" class="nodeText">AI/ML &amp; SWE</text>
+      <text x="22" y="120" class="nodeText">internships</text>
+      <circle cx="154" cy="116" r="13" fill="#fb7185" filter="url(#glow)">
+        <animate attributeName="r" values="12;14;12" dur="9s" repeatCount="indefinite"/>
+      </circle>
+    </g>
   </g>
 
-  <g transform="translate(234 170)">
-    <rect width="166" height="132" rx="16" fill="#0D1328" stroke="#38BDF8" stroke-width="1.5" class="node-2"/>
-    <text x="18" y="30" class="nodeMeta">02 / DATA</text>
-    <text x="18" y="60" class="nodeTitle">GitHub</text>
-    <text x="18" y="88" class="nodeText">18+ public repos</text>
-    <text x="18" y="108" class="nodeText">&amp; open source</text>
-    <circle cx="144" cy="108" r="7" fill="#38BDF8"/>
-  </g>
-
-  <g transform="translate(422 234)">
-    <rect width="166" height="132" rx="16" fill="#0D1328" stroke="#8B5CF6" stroke-width="1.5" class="node-3"/>
-    <text x="18" y="30" class="nodeMeta">03 / BUILD</text>
-    <text x="18" y="60" class="nodeTitle">Projects</text>
-    <text x="18" y="88" class="nodeText">LLM Gateway,</text>
-    <text x="18" y="108" class="nodeText">YOLO &amp; IFSI RAG</text>
-    <circle cx="144" cy="108" r="7" fill="#8B5CF6"/>
-  </g>
-
-  <g transform="translate(610 306)">
-    <rect width="166" height="132" rx="16" fill="#0D1328" stroke="#5EEAD4" stroke-width="1.5" class="node-4"/>
-    <text x="18" y="30" class="nodeMeta">04 / LOGIC</text>
-    <text x="18" y="60" class="nodeTitle">Algo Lab</text>
-    <text x="18" y="88" class="nodeText">700+ LeetCode,</text>
-    <text x="18" y="108" class="nodeText">CodeChef &amp; certs</text>
-    <circle cx="144" cy="108" r="7" fill="#5EEAD4"/>
-  </g>
-
-  <g transform="translate(798 234)">
-    <rect width="166" height="132" rx="16" fill="#0D1328" stroke="#38BDF8" stroke-width="1.5" class="node-5"/>
-    <text x="18" y="30" class="nodeMeta">05 / CORE</text>
-    <text x="18" y="60" class="nodeTitle">AI Domains</text>
-    <text x="18" y="88" class="nodeText">LLMs, Vision,</text>
-    <text x="18" y="108" class="nodeText">FastAPI &amp; UI</text>
-    <circle cx="144" cy="108" r="7" fill="#38BDF8"/>
-  </g>
-
-  <g transform="translate(986 170)">
-    <rect width="166" height="132" rx="16" fill="#0D1328" stroke="#8B5CF6" stroke-width="1.5" class="node-6"/>
-    <text x="18" y="30" class="nodeMeta">06 / SHIP</text>
-    <text x="18" y="60" class="nodeTitle">Collaboration</text>
-    <text x="18" y="88" class="nodeText">AI/ML &amp; SWE</text>
-    <text x="18" y="108" class="nodeText">internships</text>
-    <circle cx="144" cy="108" r="7" fill="#8B5CF6"/>
-  </g>
-
-  <g transform="translate(46 472)">
-    <rect width="1108" height="40" rx="16" fill="#0D1328" stroke="#25304F" stroke-width="1.5"/>
-    <text x="24" y="25" class="terminal">&gt; README -&gt; GitHub -&gt; Projects -&gt; Algo Lab -&gt; AI Domains -&gt; Collaboration</text>
+  <g transform="translate(96 610)">
+    <rect width="1208" height="34" rx="17" fill="rgba(2,6,23,0.74)" stroke="#1e293b" stroke-width="1"/>
+    <text x="28" y="22" class="terminal">&gt; README -&gt; GitHub -&gt; Projects -&gt; Algo Lab -&gt; AI Domains -&gt; Collaboration</text>
   </g>
 </svg>

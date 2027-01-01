@@ -1,106 +1,18 @@
-<svg width="1200" height="220" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">IFSI — Prompt-Injection-Robust Phishing Email Detection</title>
-  <desc id="desc">Animated RAG pipeline showing query entering vector search, top matches lighting up, and safe answer evaluation.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90" width="100%" height="90">
   <defs>
-    <style>
-      .eyebrow { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2.5px; fill: #8B5CF6; }
-      .title { font: 800 26px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
-      .desc { font: 500 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
-      .tag { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #F8FAFC; }
-      .nodeLbl { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #F8FAFC; }
-
-      .match-1 { animation: highlightMatch 6s ease-in-out infinite; }
-      .match-2 { animation: highlightMatch 6s ease-in-out 0.35s infinite; }
-      .query-dot { animation: queryTravel 6s ease-in-out infinite; }
-      .ans-glow { animation: ansHighlight 6s ease-in-out infinite; }
-
-      @keyframes queryTravel {
-        0% { transform: translate(742px, 118px); opacity: 0; }
-        14% { transform: translate(742px, 118px); opacity: 1; }
-        42% { transform: translate(848px, 118px); opacity: 1; }
-        78% { transform: translate(1096px, 118px); opacity: 1; }
-        100% { transform: translate(1096px, 118px); opacity: 0; }
-      }
-      @keyframes highlightMatch {
-        0%, 28%, 100% { stroke: #25304F; fill: #0D1328; }
-        45%, 78% { stroke: #5EEAD4; fill: #132A3A; }
-      }
-      @keyframes ansHighlight {
-        0%, 60%, 100% { stroke: #25304F; }
-        72%, 92% { stroke: #5EEAD4; }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        * { animation: none !important; transition: none !important; }
-        .match-1, .match-2 { stroke: #5EEAD4 !important; fill: #132A3A !important; }
-        .ans-glow { stroke: #5EEAD4 !important; }
-        .query-dot { transform: translate(848px, 118px) !important; opacity: 1 !important; }
-      }
-    </style>
+    <linearGradient id="g3" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="50%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
   </defs>
-
-  <rect width="1200" height="220" rx="16" fill="#070B1A"/>
-  <rect x="1" y="1" width="1198" height="218" rx="16" fill="#0D1328" stroke="#5EEAD4" stroke-width="1.5"/>
-
-  <g transform="translate(32 34)">
-    <text x="0" y="0" class="eyebrow">03 / AI SECURITY &amp; EVALS • 2026</text>
-    <text x="0" y="34" class="title">IFSI — Phishing Email Detection</text>
-    <text x="0" y="68" class="desc">Two-stage RAG with Ollama &amp; FAISS raised recall under blended</text>
-    <text x="0" y="90" class="desc">prompt injection from 21% to 96% with McNemar tests (49 tests).</text>
-
-    <g transform="translate(0 116)">
-      <rect width="84" height="30" rx="15" fill="#070B1A" stroke="#25304F" stroke-width="1.5"/>
-      <text x="42" y="19" text-anchor="middle" class="tag">Ollama</text>
-    </g>
-    <g transform="translate(96 116)">
-      <rect width="78" height="30" rx="15" fill="#070B1A" stroke="#25304F" stroke-width="1.5"/>
-      <text x="39" y="19" text-anchor="middle" class="tag">FAISS</text>
-    </g>
-    <g transform="translate(186 116)">
-      <rect width="88" height="30" rx="15" fill="#070B1A" stroke="#25304F" stroke-width="1.5"/>
-      <text x="44" y="19" text-anchor="middle" class="tag">MiniLM</text>
-    </g>
-    <g transform="translate(286 116)">
-      <rect width="124" height="30" rx="15" fill="#070B1A" stroke="#25304F" stroke-width="1.5"/>
-      <text x="62" y="19" text-anchor="middle" class="tag">Scikit-learn</text>
-    </g>
-  </g>
-
-  <!-- Right RAG Retrieval Flow -->
-  <rect x="692" y="22" width="476" height="176" rx="16" fill="#070B1A" stroke="#25304F" stroke-width="1.5"/>
-  <text x="714" y="46" class="eyebrow">TWO-STAGE RAG PIPELINE</text>
-
-  <line x1="774" y1="118" x2="814" y2="118" stroke="#38BDF8" stroke-width="1.5"/>
-  <line x1="884" y1="118" x2="922" y2="118" stroke="#5EEAD4" stroke-width="1.5"/>
-  <line x1="1024" y1="118" x2="1058" y2="118" stroke="#8B5CF6" stroke-width="1.5"/>
-
-  <g transform="translate(710 96)">
-    <rect width="66" height="44" rx="12" fill="#0D1328" stroke="#38BDF8" stroke-width="1.5"/>
-    <text x="33" y="26" text-anchor="middle" class="nodeLbl">QUERY</text>
-  </g>
-  <g transform="translate(814 96)">
-    <rect width="72" height="44" rx="12" fill="#0D1328" stroke="#8B5CF6" stroke-width="1.5"/>
-    <text x="36" y="26" text-anchor="middle" class="nodeLbl">FAISS</text>
-  </g>
-
-  <!-- Top-3 candidate matches (top 2 light up) -->
-  <g transform="translate(922 68)">
-    <rect width="102" height="28" rx="8" fill="#0D1328" stroke="#25304F" stroke-width="1.5" class="match-1"/>
-    <text x="51" y="18" text-anchor="middle" class="nodeLbl">MATCH #1</text>
-  </g>
-  <g transform="translate(922 104)">
-    <rect width="102" height="28" rx="8" fill="#0D1328" stroke="#25304F" stroke-width="1.5" class="match-2"/>
-    <text x="51" y="18" text-anchor="middle" class="nodeLbl">MATCH #2</text>
-  </g>
-  <g transform="translate(922 140)">
-    <rect width="102" height="28" rx="8" fill="#0D1328" stroke="#25304F" stroke-width="1.5"/>
-    <text x="51" y="18" text-anchor="middle" class="nodeLbl" fill="#94A3B8">MATCH #3</text>
-  </g>
-
-  <g transform="translate(1058 96)">
-    <rect width="88" height="44" rx="12" fill="#0D1328" stroke-width="1.5" class="ans-glow"/>
-    <text x="44" y="26" text-anchor="middle" class="nodeLbl">ANSWER</text>
-  </g>
-
-  <circle cx="0" cy="0" r="5" fill="#5EEAD4" class="query-dot"/>
+  <rect x="1" y="1" width="898" height="88" rx="14" fill="#020617" stroke="url(#g3)" stroke-width="2" stroke-opacity="0.72" stroke-dasharray="420 96" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" from="0" to="-516" dur="18s" repeatCount="indefinite"/>
+  </rect>
+  <text x="20" y="32" fill="#e2e8f0" font-size="20" font-family="monospace">🛡️ IFSI Phishing Guard</text>
+  <text x="20" y="55" fill="#94a3b8" font-size="14" font-family="monospace">Two-stage RAG • FAISS + Ollama • McNemar evals</text>
+  <circle cx="790" cy="30" r="6" fill="#f43f5e"/>
+  <text x="805" y="35" fill="#94a3b8" font-size="13" font-family="monospace">ML+RAG</text>
+  <text x="790" y="60" fill="#facc15" font-size="14" font-family="monospace">★</text>
+  <text x="805" y="60" fill="#94a3b8" font-size="13" font-family="monospace">49 tests</text>
 </svg>

@@ -1,48 +1,21 @@
-<svg width="1200" height="420" viewBox="0 0 1200 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Algorithm Lab LeetCode Card</title>
-  <desc id="desc">LeetCode motavirus statistics showing 700+ solved problems and a 100-day streak with a progress ring.</desc>
+<svg width="760" height="250" viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <style>
-      .meta { font: 700 22px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 3px; fill: #5EEAD4; }
-      .title { font: 800 62px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
-      .desc { font: 500 30px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
-      .ringVal { font: 800 54px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
-      .ringSub { font: 700 20px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; }
-      .tag { font: 700 22px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #F8FAFC; }
-      .ring-draw {
-        stroke-dasharray: 691;
-        stroke-dashoffset: 520;
-        animation: drawOnce 1.6s ease-out forwards;
-      }
-      @keyframes drawOnce { to { stroke-dashoffset: 110; } }
-      @media (prefers-reduced-motion: reduce) {
-        * { animation: none !important; transition: none !important; }
-        .ring-draw { stroke-dashoffset: 110 !important; }
-      }
-    </style>
+    <linearGradient id="bg" x1="0" y1="0" x2="760" y2="250"><stop offset="0%" stop-color="#020617"/><stop offset="100%" stop-color="#12112c"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="760" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#22d3ee"/><stop offset="55%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#ec4899"/><animateTransform attributeName="gradientTransform" type="translate" values="-120 0;120 0;-120 0" dur="14s" repeatCount="indefinite"/></linearGradient>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>.meta{font:800 13px 'Segoe UI',Arial,sans-serif;letter-spacing:4px;fill:#67e8f9}.title{font:900 38px 'Segoe UI',Arial,sans-serif;fill:#f8fafc}.desc{font:600 18px 'Segoe UI',Arial,sans-serif;fill:#94a3b8}.tag{font:800 12px 'Segoe UI',Arial,sans-serif;letter-spacing:2px;fill:#dbeafe}</style>
   </defs>
-
-  <rect width="1200" height="420" rx="16" fill="#070B1A"/>
-  <rect x="2" y="2" width="1196" height="416" rx="16" fill="#0D1328" stroke="#38BDF8" stroke-width="2"/>
-
-  <!-- Draw-once progress ring -->
-  <g transform="translate(190 210)">
-    <circle r="110" fill="none" stroke="#25304F" stroke-width="18"/>
-    <circle r="110" fill="none" stroke="#38BDF8" stroke-width="18" stroke-linecap="round" transform="rotate(-90)" class="ring-draw"/>
-    <text x="0" y="10" text-anchor="middle" class="ringVal">700+</text>
-    <text x="0" y="44" text-anchor="middle" class="ringSub">SOLVED</text>
+  <rect width="760" height="250" rx="24" fill="url(#bg)"/>
+  <rect x="6" y="6" width="748" height="238" rx="20" fill="none" stroke="url(#edge)" stroke-width="2" stroke-opacity="0.7" stroke-dasharray="340 86" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-426" dur="16s" repeatCount="indefinite"/></rect>
+  <g transform="translate(78 72)" filter="url(#glow)">
+    <path d="M0 42C42-20 112-20 154 42C112 104 42 104 0 42Z" fill="none" stroke="#22d3ee" stroke-width="3"/>
+    <circle cx="77" cy="42" r="28" fill="none" stroke="#8b5cf6" stroke-width="3"/>
+    <circle cx="77" cy="42" r="7" fill="#22d3ee"><animate attributeName="r" values="6.5;8.5;6.5" dur="8s" repeatCount="indefinite"/></circle>
+    <path d="M26 42H54M100 42H128M77 14V-8M77 92V70" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
   </g>
-
-  <text x="360" y="108" class="meta">LEETCODE • MOTAVIRUS</text>
-  <text x="360" y="190" class="title">ALGORITHM LAB</text>
-  <text x="360" y="246" class="desc">700+ solved • 100-day streak badge.</text>
-
-  <g transform="translate(360 300)">
-    <rect width="210" height="54" rx="16" fill="#070B1A" stroke="#25304F" stroke-width="2"/>
-    <text x="105" y="35" text-anchor="middle" class="tag">C++ / DSA</text>
-  </g>
-  <g transform="translate(596 300)">
-    <rect width="220" height="54" rx="16" fill="#070B1A" stroke="#25304F" stroke-width="2"/>
-    <text x="110" y="35" text-anchor="middle" class="tag">100D STREAK</text>
-  </g>
+  <text x="275" y="74" class="meta">LEETCODE • MOTAVIRUS</text>
+  <text x="275" y="124" class="title">ALGORITHM LAB</text>
+  <text x="275" y="160" class="desc">700+ problems solved &amp; 100-day streak.</text>
+  <g transform="translate(275 190)"><rect width="110" height="26" rx="13" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".45"/><text x="55" y="18" text-anchor="middle" class="tag">C++ / DSA</text></g>
+  <g transform="translate(398 190)"><rect width="118" height="26" rx="13" fill="#0f172a" stroke="#8b5cf6" stroke-opacity=".45"/><text x="59" y="18" text-anchor="middle" class="tag">LEETCODE</text></g>
 </svg>
