@@ -1,83 +1,66 @@
-<svg width="1200" height="330" viewBox="0 0 1200 330" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Siddharth Main System Portal</title>
+  <desc id="desc">Primary portal card linking to Siddharth Singh's repositories and system modules.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#020617"/>
-      <stop offset="48%" stop-color="#07111f"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="edgeFlow" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
     </linearGradient>
-    <linearGradient id="flow" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="38%" stop-color="#3b82f6"/>
-      <stop offset="68%" stop-color="#8b5cf6"/>
-      <stop offset="100%" stop-color="#22d3ee"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-180 0;180 0;-180 0" dur="14s" repeatCount="indefinite"/>
-    </linearGradient>
-    <radialGradient id="core" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.35"/>
-      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070B1A" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#38bdf8" stroke-opacity="0.07">
-        <animateTransform attributeName="transform" type="translate" values="0 0;36 36;0 0" dur="22s" repeatCount="indefinite"/>
-      </path>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#25304F" stroke-opacity="0.35" stroke-width="1"/>
     </pattern>
-    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
     <style>
-      .kicker { font: 800 15px 'Segoe UI', Arial, sans-serif; letter-spacing: 5px; fill: #67e8f9; }
-      .title { font: 900 54px 'Segoe UI', Arial, sans-serif; letter-spacing: 2px; fill: #f8fafc; }
-      .desc { font: 600 21px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
-      .chip { font: 800 15px 'Segoe UI', Arial, sans-serif; letter-spacing: 2px; fill: #dbeafe; }
+      .kicker { font: 700 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 4px; fill: #5EEAD4; }
+      .title { font: 800 48px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; letter-spacing: 1px; fill: #F8FAFC; }
+      .desc { font: 500 19px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
+      .chip { font: 700 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.5px; fill: #F8FAFC; }
+      .orbit { animation: slowSpin 10s linear infinite; transform-origin: 600px 70px; }
+      .line-pulse { stroke-dasharray: 64 28; animation: lineSlide 8s linear infinite; }
+      @keyframes slowSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes lineSlide { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -184; } }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; transition: none !important; }
+      }
     </style>
   </defs>
 
-  <rect width="1200" height="330" rx="30" fill="url(#bg)"/>
-  <rect width="1200" height="330" rx="30" fill="url(#grid)"/>
-  <circle cx="600" cy="165" r="240" fill="url(#core)">
-    <animate attributeName="r" values="228;252;228" dur="11s" repeatCount="indefinite"/>
-  </circle>
-  <rect x="8" y="8" width="1184" height="314" rx="26" fill="none" stroke="url(#flow)" stroke-width="2" stroke-opacity="0.72" stroke-dasharray="520 96" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" from="0" to="-616" dur="18s" repeatCount="indefinite"/>
-  </rect>
+  <rect width="1200" height="300" rx="16" fill="#070B1A"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <circle cx="600" cy="150" r="240" fill="url(#coreGlow)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="none" stroke="url(#edgeFlow)" stroke-width="1.5" stroke-opacity="0.75"/>
 
-  <g filter="url(#glow)">
-    <path d="M110 72H390" stroke="url(#flow)" stroke-width="3" stroke-linecap="round"/>
-    <path d="M810 72H1090" stroke="url(#flow)" stroke-width="3" stroke-linecap="round"/>
-    <path d="M120 258H468" stroke="url(#flow)" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
-    <path d="M732 258H1080" stroke="url(#flow)" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+  <path d="M100 70H450" stroke="url(#edgeFlow)" stroke-width="1.5" class="line-pulse"/>
+  <path d="M750 70H1100" stroke="url(#edgeFlow)" stroke-width="1.5" class="line-pulse"/>
+
+  <g class="orbit">
+    <circle cx="600" cy="70" r="22" fill="#0D1328" stroke="#5EEAD4" stroke-width="1.5" stroke-dasharray="14 6"/>
+    <circle cx="600" cy="70" r="8" fill="#38BDF8"/>
   </g>
 
-  <g transform="translate(600 84)" filter="url(#glow)">
-    <circle r="27" fill="none" stroke="#22d3ee" stroke-width="3"/>
-    <circle r="12" fill="#22d3ee"/>
-    <path d="M-46 0H-28M28 0H46M0 -46V-28M0 28V46" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
-    <animateTransform attributeName="transform" type="rotate" from="0 600 84" to="360 600 84" dur="18s" repeatCount="indefinite"/>
-  </g>
+  <text x="600" y="116" text-anchor="middle" class="kicker">PRIMARY REPOSITORY PORTAL</text>
+  <text x="600" y="172" text-anchor="middle" class="title">SIDDHARTH MAIN SYSTEM</text>
+  <text x="600" y="210" text-anchor="middle" class="desc">RAG Pipelines • LLM Routing • Real-Time Computer Vision • Competitive DSA</text>
 
-  <text x="600" y="90" text-anchor="middle" class="kicker">PRIMARY SYSTEM PORTAL</text>
-  <text x="600" y="170" text-anchor="middle" class="title">SIDDHARTH MAIN SYSTEM</text>
-  <text x="600" y="220" text-anchor="middle" class="desc">Projects | Algorithm Lab | AI Domains | Experience | Collaboration</text>
-
-  <g transform="translate(295 282)">
-    <rect width="130" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.45"/>
-    <text x="65" y="19" text-anchor="middle" class="chip">PROJECTS</text>
+  <g transform="translate(274 238)">
+    <rect width="144" height="34" rx="16" fill="#0D1328" stroke="#25304F" stroke-width="1.5"/>
+    <text x="72" y="22" text-anchor="middle" class="chip">PROJECTS</text>
   </g>
-  <g transform="translate(445 282)">
-    <rect width="135" height="28" rx="14" fill="#0f172a" stroke="#8b5cf6" stroke-opacity="0.45"/>
-    <text x="67" y="19" text-anchor="middle" class="chip">ALGO LAB</text>
+  <g transform="translate(438 238)">
+    <rect width="144" height="34" rx="16" fill="#0D1328" stroke="#25304F" stroke-width="1.5"/>
+    <text x="72" y="22" text-anchor="middle" class="chip">ALGO LAB</text>
   </g>
-  <g transform="translate(600 282)">
-    <rect width="150" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.45"/>
-    <text x="75" y="19" text-anchor="middle" class="chip">AI DOMAINS</text>
+  <g transform="translate(602 238)">
+    <rect width="156" height="34" rx="16" fill="#0D1328" stroke="#25304F" stroke-width="1.5"/>
+    <text x="78" y="22" text-anchor="middle" class="chip">AI DOMAINS</text>
   </g>
-  <g transform="translate(770 282)">
-    <rect width="135" height="28" rx="14" fill="#0f172a" stroke="#8b5cf6" stroke-opacity="0.45"/>
-    <text x="67" y="19" text-anchor="middle" class="chip">ABOUT ME</text>
+  <g transform="translate(778 238)">
+    <rect width="148" height="34" rx="16" fill="#0D1328" stroke="#25304F" stroke-width="1.5"/>
+    <text x="74" y="22" text-anchor="middle" class="chip">REPOSITORIES</text>
   </g>
 </svg>

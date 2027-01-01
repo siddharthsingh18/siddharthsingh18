@@ -1,112 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 650" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="100%" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Collaboration Terminal Card</title>
+  <desc id="desc">Collaboration entry card displaying terminal command collaboration.open() with blinking cursor.</desc>
   <defs>
-    <radialGradient id="bg" cx="50%" cy="50%" r="75%">
-      <stop offset="0%" stop-color="#0b1220"/>
-      <stop offset="100%" stop-color="#020617"/>
-    </radialGradient>
-
-    <radialGradient id="energy">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="40%" stop-color="#67e8f9"/>
-      <stop offset="100%" stop-color="#8b5cf6"/>
-    </radialGradient>
-
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="10"/>
-    </filter>
-
     <style>
-      .title { font:700 36px 'Segoe UI'; fill:#f8fafc; letter-spacing:2px; }
-      .subtitle { font:500 16px 'Segoe UI'; fill:#94a3b8; }
-      .cta { font:600 14px 'Segoe UI'; fill:#22d3ee; letter-spacing:2px; }
+      .eyebrow { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 3px; fill: #5EEAD4; }
+      .title { font: 800 32px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
+      .sub { font: 500 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
+      .term { font: 700 18px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #5EEAD4; }
+      .cta { font: 700 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2px; fill: #38BDF8; }
+      .cursor { animation: blink 1.2s steps(2, start) infinite; }
+      .pulse { animation: nodePulse 5s ease-in-out infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes nodePulse { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; transition: none !important; }
+        .cursor, .pulse { opacity: 1 !important; }
+      }
     </style>
   </defs>
 
-  <rect width="500" height="650" fill="url(#bg)"/>
+  <rect width="600" height="320" rx="16" fill="#070B1A"/>
+  <rect x="1" y="1" width="598" height="318" rx="16" fill="#0D1328" stroke="#25304F" stroke-width="1.5"/>
 
-  <!-- energy sources -->
-  <circle cx="120" cy="260" r="30" fill="#22d3ee" opacity="0.7" filter="url(#glow)">
-    <animate attributeName="r" values="28;34;28" dur="3s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.6;0.9;0.6" dur="3s" repeatCount="indefinite"/>
-  </circle>
-
-  <circle cx="380" cy="260" r="30" fill="#8b5cf6" opacity="0.7" filter="url(#glow)">
-    <animate attributeName="r" values="28;34;28" dur="3s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.6;0.9;0.6" dur="3s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- flowing energy paths -->
-  <path d="M120 260 Q250 180 250 260"
-        stroke="#22d3ee"
-        stroke-opacity="0.4"
-        stroke-width="2"
-        stroke-dasharray="6 10"
-        fill="none">
-    <animate attributeName="stroke-dashoffset"
-             values="0;60"
-             dur="2.5s"
-             repeatCount="indefinite"/>
-  </path>
-
-  <path d="M380 260 Q250 340 250 260"
-        stroke="#8b5cf6"
-        stroke-opacity="0.4"
-        stroke-width="2"
-        stroke-dasharray="6 10"
-        fill="none">
-    <animate attributeName="stroke-dashoffset"
-             values="0;60"
-             dur="2.5s"
-             repeatCount="indefinite"/>
-  </path>
-
-  <!-- forming core -->
-  <g transform="translate(250,260)">
-    <circle r="70" fill="url(#energy)" opacity="0.25" filter="url(#glow)">
-      <animate attributeName="r" values="60;85;60" dur="4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.2;0.35;0.2" dur="4s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- rotating rings -->
-    <g>
-      <circle r="90"
-              fill="none"
-              stroke="#67e8f9"
-              stroke-opacity="0.25"
-              stroke-dasharray="40 20"/>
-      <animateTransform attributeName="transform"
-                        type="rotate"
-                        from="0"
-                        to="360"
-                        dur="12s"
-                        repeatCount="indefinite"/>
-    </g>
-
-    <g>
-      <circle r="110"
-              fill="none"
-              stroke="#8b5cf6"
-              stroke-opacity="0.2"
-              stroke-dasharray="60 30"/>
-      <animateTransform attributeName="transform"
-                        type="rotate"
-                        from="360"
-                        to="0"
-                        dur="18s"
-                        repeatCount="indefinite"/>
-    </g>
+  <g transform="translate(36 42)">
+    <circle cx="8" cy="-4" r="6" fill="#5EEAD4" class="pulse"/>
+    <text x="26" y="0" class="eyebrow">CONTACT VECTOR</text>
+    <text x="0" y="46" class="title">COLLABORATION</text>
+    <text x="0" y="76" class="sub">AI/ML &amp; Software Engineering Internships</text>
   </g>
 
-  <!-- text -->
-  <text x="250" y="430" text-anchor="middle" class="title">
-    COLLABORATION
-  </text>
+  <g transform="translate(36 154)">
+    <rect width="528" height="72" rx="16" fill="#070B1A" stroke="#25304F" stroke-width="1.5"/>
+    <text x="24" y="43" class="term">&gt; collaboration.open()</text>
+    <rect x="274" y="26" width="10" height="22" rx="2" fill="#5EEAD4" class="cursor"/>
+  </g>
 
-  <text x="250" y="470" text-anchor="middle" class="subtitle">
-    convergence • shared systems • building together
-  </text>
-
-  <text x="250" y="520" text-anchor="middle" class="cta">
-    CONNECT →
-  </text>
+  <text x="300" y="274" text-anchor="middle" class="cta">CONNECT →</text>
 </svg>

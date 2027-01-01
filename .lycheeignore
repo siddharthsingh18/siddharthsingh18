@@ -1,0 +1,6 @@
+# GitHub handles mailto links as contact actions, and external mail validation
+# can produce noisy results unrelated to the repository content.
+^mailto:
+
+# LinkedIn returns HTTP 999 to automated requests from CI runners.
+^https://www\.linkedin\.com/

@@ -1,65 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 650" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="100%" height="180" role="img" aria-labelledby="title desc">
+  <title id="title">Projects Index Navigation Panel</title>
+  <desc id="desc">Navigation panel linking to LLM Gateway, Accident Detection, and IFSI Phishing Guard projects.</desc>
   <defs>
-    <radialGradient id="bg" cx="50%" cy="50%" r="75%">
-      <stop offset="0%" stop-color="#0b1220"/>
-      <stop offset="100%" stop-color="#020617"/>
-    </radialGradient>
-
-    <radialGradient id="coreGrad" cx="50%" cy="45%" r="60%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="30%" stop-color="#67e8f9"/>
-      <stop offset="65%" stop-color="#8b5cf6"/>
-      <stop offset="100%" stop-color="#020617"/>
-    </radialGradient>
-
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-
     <style>
-      .title {
-        font: 700 36px 'Segoe UI', Arial;
-        fill: #f8fafc;
-        letter-spacing: 2px;
-      }
-      .subtitle {
-        font: 500 16px 'Segoe UI', Arial;
-        fill: #94a3b8;
-      }
-      .cta {
-        font: 600 14px 'Segoe UI', Arial;
-        fill: #22d3ee;
-        letter-spacing: 2px;
+      .eyebrow { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 3px; fill: #5EEAD4; }
+      .title { font: 800 32px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
+      .sub { font: 500 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
+      .cta { font: 700 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #38BDF8; }
+      .chip { font: 700 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #F8FAFC; }
+      .dot { animation: pulse 4.5s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; transition: none !important; }
+        .dot { opacity: 1 !important; }
       }
     </style>
   </defs>
 
-  <!-- full background -->
-  <rect width="500" height="650" fill="url(#bg)"/>
+  <rect width="1200" height="180" rx="16" fill="#070B1A"/>
+  <rect x="1" y="1" width="1198" height="178" rx="16" fill="#0D1328" stroke="#25304F" stroke-width="1.5"/>
 
-  <!-- core -->
-  <g transform="translate(250,260)">
-    <circle r="110" fill="url(#coreGrad)" filter="url(#glow)">
-      <animate attributeName="r" values="105;125;105" dur="4s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="45" fill="#ffffff" opacity="0.95"/>
+  <circle cx="52" cy="52" r="8" fill="#38BDF8" class="dot"/>
+  <text x="74" y="56" class="eyebrow">SELECTED ENGINEERING WORK</text>
+  <text x="44" y="102" class="title">PROJECTS &amp; OPEN SOURCE</text>
+  <text x="44" y="136" class="sub">LLM Gateway • Real-Time YOLO Tracking • IFSI Phishing Guard • Exercism &amp; Face-X PRs</text>
+
+  <g transform="translate(816 54)">
+    <rect width="340" height="72" rx="16" fill="#070B1A" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="170" y="32" text-anchor="middle" class="chip">3 CORE SYSTEMS • 260+ TESTS</text>
+    <text x="170" y="55" text-anchor="middle" class="cta">OPEN PROJECT INDEX →</text>
   </g>
-
-  <!-- lines -->
-  <line x1="40" y1="260" x2="180" y2="260" stroke="#1e293b" stroke-width="2"/>
-  <line x1="320" y1="260" x2="460" y2="260" stroke="#1e293b" stroke-width="2"/>
-
-  <!-- text -->
-  <text x="250" y="430" text-anchor="middle" class="title">
-    PROJECTS
-  </text>
-
-  <text x="250" y="470" text-anchor="middle" class="subtitle">
-    systems • experiments • research
-  </text>
-
-  <text x="250" y="520" text-anchor="middle" class="cta">
-    ENTER →
-  </text>
-
 </svg>

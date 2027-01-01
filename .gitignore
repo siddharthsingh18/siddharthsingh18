@@ -1,0 +1,7 @@
+.DS_Store
+**/.DS_Store
+.idea/
+.local/
+node_modules/
+*/playwright/*
+output/

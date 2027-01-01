@@ -61,7 +61,7 @@ I like collaborations where the idea can survive contact with implementation, be
 
 ### AI/ML &amp; Software Engineering Internships
 
-Third-year B.Tech Computer Science student at Bennett University (CGPA 8.32, graduating May 2028) with prior paid ML &amp; AI internship experience at Lois Consultancy building end-to-end RAG pipelines and shipping full-stack LLM product integrations.
+Third-year B.Tech Computer Science student at Bennett University (graduating May 2028) with prior paid ML &amp; AI internship experience at Lois Consultancy building end-to-end RAG pipelines and shipping full-stack LLM product integrations.
 
 ### LLM Infrastructure, Caching &amp; RAG Pipelines
 

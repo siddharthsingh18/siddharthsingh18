@@ -1,191 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="100%" height="430">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="100%" height="430" role="img" aria-labelledby="title desc">
+  <title id="title">Siddharth Core System Panel</title>
+  <desc id="desc">Core engineering capabilities, domains, DSA stats, and internship goal for Siddharth Singh.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#020617"/>
-      <stop offset="100%" stop-color="#0b1220"/>
+    <linearGradient id="panelStroke" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#5EEAD4"/>
     </linearGradient>
-
-    <linearGradient id="panelStroke" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#334155"/>
-      <stop offset="48%" stop-color="#22d3ee"/>
-      <stop offset="72%" stop-color="#8b5cf6"/>
-      <stop offset="100%" stop-color="#334155"/>
-    </linearGradient>
-
-    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="50%" stop-color="#8b5cf6"/>
-      <stop offset="100%" stop-color="#ec4899"/>
-    </linearGradient>
-
-    <linearGradient id="lineFlow" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#22d3ee" stop-opacity="0.85"/>
-      <stop offset="52%" stop-color="#8b5cf6" stop-opacity="0.9"/>
-      <stop offset="82%" stop-color="#22d3ee" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-120 0;120 0;-120 0" dur="8s" repeatCount="indefinite"/>
-    </linearGradient>
-
-    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.24"/>
-      <stop offset="52%" stop-color="#8b5cf6" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    <radialGradient id="coreGlow" cx="50%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070B1A" stop-opacity="0"/>
     </radialGradient>
-
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#38bdf8" stroke-opacity="0.045" stroke-width="1">
-        <animateTransform attributeName="transform" type="translate" values="0 0;34 34;0 0" dur="26s" repeatCount="indefinite"/>
-      </path>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#25304F" stroke-opacity="0.35" stroke-width="1"/>
     </pattern>
-
-    <filter id="glowCyan" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="4" result="b">
-        <animate attributeName="stdDeviation" values="3.5;5;3.5" dur="4s" repeatCount="indefinite"/>
-      </feGaussianBlur>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <filter id="panelShadow" x="-15%" y="-20%" width="130%" height="145%">
-      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#020617" flood-opacity="0.55"/>
-    </filter>
-
     <style>
-      .title {
-        font: 700 22px 'Segoe UI', Arial, sans-serif;
-        fill: #e2e8f0;
-        letter-spacing: 1px;
-      }
-      .subtitle {
-        font: 500 12px 'Segoe UI', Arial, sans-serif;
-        fill: #94a3b8;
-        letter-spacing: 1px;
-      }
-      .section {
-        font: 700 26px 'Segoe UI', Arial, sans-serif;
-        fill: #f8fafc;
-        letter-spacing: 1px;
-      }
-      .sectionSub {
-        font: 500 14px 'Segoe UI', Arial, sans-serif;
-        fill: #94a3b8;
-      }
-      .item {
-        font: 500 15px 'Segoe UI', Arial, sans-serif;
-        fill: #dbeafe;
-      }
-      .bullet {
-        fill: #22d3ee;
-      }
-      .frame {
-        fill: rgba(2,6,23,0.68);
-        stroke: url(#panelStroke);
-        stroke-width: 2;
-        rx: 18;
-      }
-      .innerLine {
-        stroke: url(#lineFlow);
-        stroke-width: 1.8;
-      }
-      .accent {
-        stroke: url(#titleGrad);
-        stroke-width: 3;
-        fill: none;
-        stroke-linecap: round;
+      .title { font: 700 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; letter-spacing: 1px; }
+      .subtitle { font: 500 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; letter-spacing: 1px; }
+      .section { font: 700 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
+      .sectionSub { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #5EEAD4; }
+      .item { font: 500 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
+      .bullet { fill: #38BDF8; }
+      .frame { fill: #0D1328; stroke: #25304F; stroke-width: 1.5; }
+      .accent { stroke: url(#panelStroke); stroke-width: 2; fill: none; stroke-linecap: round; }
+      .core-ring { animation: slowSpin 10s linear infinite; transform-origin: 600px 52px; }
+      .status-pulse { animation: pulseDot 4s ease-in-out infinite; }
+      @keyframes slowSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes pulseDot { 0%, 100% { opacity: 0.65; r: 3.5px; } 50% { opacity: 1; r: 5px; } }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; transition: none !important; }
       }
     </style>
   </defs>
 
-  <rect x="0" y="0" width="1200" height="430" fill="url(#bg)"/>
-  <rect x="0" y="0" width="1200" height="430" fill="url(#grid)"/>
-  <circle cx="600" cy="74" r="140" fill="url(#coreGlow)">
-    <animate attributeName="r" values="120;155;120" dur="7s" repeatCount="indefinite"/>
-  </circle>
+  <rect width="1200" height="430" rx="16" fill="#070B1A"/>
+  <rect width="1200" height="430" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="430" rx="16" fill="url(#coreGlow)"/>
+  <rect x="1" y="1" width="1198" height="428" rx="16" fill="none" stroke="#25304F" stroke-width="1.5"/>
 
-  <line x1="70" y1="52" x2="455" y2="52" class="innerLine"/>
-  <line x1="745" y1="52" x2="1130" y2="52" class="innerLine"/>
+  <line x1="60" y1="52" x2="540" y2="52" stroke="#25304F" stroke-width="1.5"/>
+  <line x1="660" y1="52" x2="1140" y2="52" stroke="#25304F" stroke-width="1.5"/>
 
-  <g transform="translate(600,52)" filter="url(#glowCyan)">
-    <circle r="25" fill="none" stroke="#1e293b" stroke-width="2"/>
-    <circle r="18" fill="none" stroke="#22d3ee" stroke-width="3" stroke-dasharray="22 10">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="9" fill="#22d3ee">
-      <animate attributeName="r" values="8;10;8" dur="3s" repeatCount="indefinite"/>
-    </circle>
-    <line x1="-32" y1="0" x2="-22" y2="0" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
-    <line x1="22" y1="0" x2="32" y2="0" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
-    <line x1="0" y1="-32" x2="0" y2="-22" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
-    <line x1="0" y1="22" x2="0" y2="32" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+  <g>
+    <circle cx="600" cy="52" r="22" fill="#0D1328" stroke="#25304F" stroke-width="1.5"/>
+    <circle cx="600" cy="52" r="16" fill="none" stroke="#5EEAD4" stroke-width="2" stroke-dasharray="18 10" class="core-ring"/>
+    <circle cx="600" cy="52" r="6" fill="#38BDF8"/>
   </g>
 
-  <text x="600" y="103" text-anchor="middle" class="title">SIDDHARTH CORE</text>
-  <text x="600" y="126" text-anchor="middle" class="subtitle">ai/ml engineering • algorithmic problem solving • full-stack systems</text>
+  <text x="600" y="102" text-anchor="middle" class="title">SIDDHARTH CORE</text>
+  <text x="600" y="124" text-anchor="middle" class="subtitle">ai/ml engineering • algorithmic problem solving • full-stack systems</text>
 
-  <g filter="url(#panelShadow)">
-    <rect x="60" y="160" width="340" height="220" class="frame"/>
-    <rect x="430" y="160" width="340" height="220" class="frame"/>
-    <rect x="800" y="160" width="340" height="220" class="frame"/>
-  </g>
+  <!-- 3 equal panels -->
+  <rect x="48" y="156" width="352" height="232" rx="16" class="frame"/>
+  <rect x="424" y="156" width="352" height="232" rx="16" class="frame"/>
+  <rect x="800" y="156" width="352" height="232" rx="16" class="frame"/>
 
-  <path d="M85 178 H180" class="accent" stroke-dasharray="95 24">
-    <animate attributeName="stroke-dashoffset" from="0" to="-119" dur="7s" repeatCount="indefinite"/>
-  </path>
-  <path d="M455 178 H550" class="accent" stroke-dasharray="95 24">
-    <animate attributeName="stroke-dashoffset" from="0" to="-119" dur="7.5s" repeatCount="indefinite"/>
-  </path>
-  <path d="M825 178 H920" class="accent" stroke-dasharray="95 24">
-    <animate attributeName="stroke-dashoffset" from="0" to="-119" dur="8s" repeatCount="indefinite"/>
-  </path>
+  <path d="M72 174 H172" class="accent"/>
+  <path d="M448 174 H548" class="accent"/>
+  <path d="M824 174 H924" class="accent"/>
 
-  <!-- panel 1 -->
-  <text x="95" y="210" class="section">BUILD SYSTEMS</text>
-  <text x="95" y="233" class="sectionSub">FastAPI • RAG • Full-Stack</text>
+  <!-- Panel 1 -->
+  <text x="72" y="206" class="section">BUILD SYSTEMS</text>
+  <text x="72" y="230" class="sectionSub">FastAPI • RAG • Full-Stack</text>
+  <circle cx="80" cy="266" r="3.5" class="bullet"/>
+  <text x="96" y="271" class="item">OpenAI-compatible LLM gateways</text>
+  <circle cx="80" cy="298" r="3.5" class="bullet"/>
+  <text x="96" y="303" class="item">End-to-end RAG &amp; FAISS pipelines</text>
+  <circle cx="80" cy="330" r="3.5" class="bullet"/>
+  <text x="96" y="335" class="item">Real-time YOLO + WebSocket apps</text>
+  <circle cx="80" cy="362" r="3.5" class="bullet"/>
+  <text x="96" y="367" class="item">React, TypeScript &amp; Redis systems</text>
 
-  <circle cx="102" cy="267" r="3.5" class="bullet"/>
-  <text x="118" y="272" class="item">OpenAI-compatible LLM gateways</text>
+  <!-- Panel 2 -->
+  <text x="448" y="206" class="section">DOMAINS &amp; DSA</text>
+  <text x="448" y="230" class="sectionSub">LLMs • Vision • Competitive CP</text>
+  <circle cx="456" cy="266" r="3.5" class="bullet"/>
+  <text x="472" y="271" class="item">Semantic caching &amp; prompt evals</text>
+  <circle cx="456" cy="298" r="3.5" class="bullet"/>
+  <text x="472" y="303" class="item">Computer vision &amp; ONNX tracking</text>
+  <circle cx="456" cy="330" r="3.5" class="bullet"/>
+  <text x="472" y="335" class="item">700+ LeetCode &amp; 160+ CodeChef</text>
+  <circle cx="456" cy="362" r="3.5" class="bullet"/>
+  <text x="472" y="367" class="item">2000+ GitHub contributions</text>
 
-  <circle cx="102" cy="297" r="3.5" class="bullet"/>
-  <text x="118" y="302" class="item">End-to-end RAG &amp; FAISS pipelines</text>
-
-  <circle cx="102" cy="327" r="3.5" class="bullet"/>
-  <text x="118" y="332" class="item">Real-time YOLO + WebSocket apps</text>
-
-  <circle cx="102" cy="357" r="3.5" class="bullet"/>
-  <text x="118" y="362" class="item">React, TypeScript &amp; Redis systems</text>
-
-  <!-- panel 2 -->
-  <text x="465" y="210" class="section">DOMAINS &amp; DSA</text>
-  <text x="465" y="233" class="sectionSub">LLMs • Vision • Competitive CP</text>
-
-  <circle cx="472" cy="267" r="3.5" class="bullet"/>
-  <text x="488" y="272" class="item">Semantic caching &amp; prompt evals</text>
-
-  <circle cx="472" cy="297" r="3.5" class="bullet"/>
-  <text x="488" y="302" class="item">Computer vision &amp; ONNX tracking</text>
-
-  <circle cx="472" cy="327" r="3.5" class="bullet"/>
-  <text x="488" y="332" class="item">700+ LeetCode &amp; 160+ CodeChef</text>
-
-  <circle cx="472" cy="357" r="3.5" class="bullet"/>
-  <text x="488" y="362" class="item">2000+ GitHub contributions</text>
-
-  <!-- panel 3 -->
-  <text x="835" y="210" class="section">PROFILE &amp; GOALS</text>
-  <text x="835" y="233" class="sectionSub">Bennett Univ • Open to Internships</text>
-
-  <circle cx="842" cy="267" r="3.5" class="bullet"/>
-  <text x="858" y="272" class="item">B.Tech CS (2024–2028) • CGPA 8.32</text>
-
-  <circle cx="842" cy="297" r="3.5" class="bullet"/>
-  <text x="858" y="302" class="item">Former ML &amp; AI Intern @ Lois</text>
-
-  <circle cx="842" cy="327" r="3.5" class="bullet"/>
-  <text x="858" y="332" class="item">260+ tests across core projects</text>
-
-  <circle cx="842" cy="357" r="3.5" class="bullet"/>
-  <text x="858" y="362" class="item">Seeking AI/ML or SWE internship</text>
+  <!-- Panel 3 -->
+  <text x="824" y="206" class="section">PROFILE &amp; GOALS</text>
+  <text x="824" y="230" class="sectionSub">Bennett Univ • Open to Internships</text>
+  <circle cx="832" cy="266" r="3.5" class="bullet"/>
+  <text x="848" y="271" class="item">B.Tech CS (2024–2028)</text>
+  <circle cx="832" cy="298" r="3.5" class="bullet"/>
+  <text x="848" y="303" class="item">Former ML &amp; AI Intern @ Lois</text>
+  <circle cx="832" cy="330" r="3.5" class="bullet"/>
+  <text x="848" y="335" class="item">260+ tests across core projects</text>
+  <circle cx="832" cy="362" r="4" fill="#5EEAD4" class="status-pulse"/>
+  <text x="848" y="367" class="item">Seeking AI/ML or SWE internship</text>
 </svg>
