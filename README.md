@@ -256,38 +256,3 @@ I’m open to collaborating on:
 
 </tr>
 </table>
-
-[![divider_twin_serpant](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/siddharthsingh18)
-
-<p align="center">
-⚡ Building RAG pipelines, real-time vision systems, and resilient software
-</p>
-<p align="center">
-Star ⭐ the repos if they helped you!
-</p>
-
-<p align="center">
-  <a href="./docs/pages/PROJECTS.md">Projects</a> ·
-  <a href="./docs/pages/LABS.md">Algorithm Lab</a> ·
-  <a href="./docs/pages/AI_DOMAIN.md">AI Domains</a> ·
-  <a href="./docs/README.md">Docs</a> ·
-  <a href="./docs/pages/COLLAB.md">Collaboration</a> ·
-  <a href="./docs/meta/ROADMAP.md">Roadmap</a> ·
-  <a href="./docs/meta/STYLE_GUIDE.md">Style Guide</a> ·
-  <a href="./docs/meta/VISUAL_AUDIT.md">Visual Audit</a> ·
-  <a href="./docs/meta/SHOWCASE_STRATEGY.md">Showcase Strategy</a> ·
-  <a href="./docs/meta/ASSET_INDEX.md">Asset Index</a>
-</p>
-
-
-
-<p align="center">
-    <a href="docs/easter-eggs/easter_egg.md">
-        <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/icons/devops/icon_heartbeat_node.svg" width="20px" alt="Hidden easter egg link">
-    </a>
-</p>
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&width=100" alt="Profile footer wave"/>
-</p>
