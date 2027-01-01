@@ -1,16 +1,16 @@
 # Roadmap
 
-This profile repo is evolving into a public control surface for my projects, labs, AI domains, and collaboration direction.
+This profile repo serves as a public engineering control surface for Siddharth Singh's projects, internships, algorithmic practice, AI focus areas, and open-source work.
 
 ## Near Term
 
 | Area | Direction |
 | --- | --- |
-| Neural Lab | Improve the live neural visualization experience, add clearer examples, and connect it more directly to AI domain notes. |
-| Molecule Lab | Continue building the interactive molecule builder around atoms, bonds, structures, and direct manipulation. |
-| Model Forge | Shape the lab into a stronger learning environment for core machine learning concepts and workflows. |
-| README UX Kit | Keep refining reusable SVG patterns, README components, motion rules, and profile design assets. |
-| AI Domain Docs | Expand the connection between projects, labs, and the engineering principles behind production AI systems. |
+| LLM Gateway | Expand benchmark coverage, semantic cache adapters, and latency/cost telemetry documentation. |
+| Accident Detection | Refine multi-feed RTSP resilience, homography TTC calibration, and low-render React console performance. |
+| IFSI Phishing Guard | Lower false-positive rate on two-stage injection-robust RAG while preserving 96%+ phishing recall. |
+| Algorithm Lab | Continue daily LeetCode (`motavirus`) and CodeChef practice across DP, graphs, and advanced trees. |
+| AI & SWE Internships | Target AI/ML and Software Engineering internships where RAG, vision, FastAPI, and DSA skills translate directly into production impact. |
 
 ## Maintenance Direction
 
@@ -18,14 +18,14 @@ This profile repo is evolving into a public control surface for my projects, lab
 - Keep visual assets documented in [Asset Index](./ASSET_INDEX.md).
 - Keep animation consistent with [Motion System](./MOTION_SYSTEM.md).
 - Keep design choices aligned with [Style Guide](./STYLE_GUIDE.md).
-- Prefer fewer, stronger visuals over adding new decoration.
+- Prefer concrete benchmarks and test counts over generic claims.
 
 ## Current Priority
 
-The next useful step is tightening the connection between the live labs and the documentation:
+Keep the main README and deeper docs pages tightly aligned:
 
-- README gives the first impression.
-- Labs provide interactive exploration.
-- Projects show implementation history.
-- AI Domains explain technical direction.
-- Collaboration gives a clear contact path.
+- README gives the complete first impression: hero, experience, tech stack, top 3 projects, analytics, and contact.
+- Projects dives into architecture metrics, test coverage, and open-source PRs.
+- Algorithm Lab highlights LeetCode, CodeChef, DSA roadmap, certifications, and leadership.
+- AI Domains maps technical areas and engineering principles.
+- Collaboration provides a clear path for internship and engineering outreach.

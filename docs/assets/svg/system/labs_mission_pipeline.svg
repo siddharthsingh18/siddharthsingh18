@@ -45,9 +45,9 @@
     <animate attributeName="stroke-dashoffset" from="0" to="-670" dur="24s" repeatCount="indefinite"/>
   </rect>
 
-  <text x="750" y="72" text-anchor="middle" class="kicker">LAB OPERATING MODEL</text>
-  <text x="750" y="126" text-anchor="middle" class="title">FROM CONCEPT TO INTERACTIVE SYSTEM</text>
-  <text x="750" y="160" text-anchor="middle" class="subtitle">The labs should make hard ideas visible, testable, and easier to reason about.</text>
+  <text x="750" y="72" text-anchor="middle" class="kicker">EXECUTION PIPELINE</text>
+  <text x="750" y="126" text-anchor="middle" class="title">FROM FIRST PRINCIPLES TO PRODUCTION</text>
+  <text x="750" y="160" text-anchor="middle" class="subtitle">How daily algorithmic practice translates into fast, tested, production-ready software.</text>
 
   <path d="M160 310H1340" stroke="url(#flow)" stroke-width="4" stroke-linecap="round" stroke-dasharray="28 20" filter="url(#glow)">
     <animate attributeName="stroke-dashoffset" from="0" to="-192" dur="16s" repeatCount="indefinite"/>
@@ -56,36 +56,36 @@
   <g filter="url(#shadow)">
     <g transform="translate(90 225)">
       <path d="M0 0H250L290 40V170H0Z" fill="rgba(2,6,23,.82)" stroke="url(#edge)" stroke-width="2"/>
-      <text x="24" y="38" class="meta">01 / INPUT</text>
-      <text x="24" y="76" class="stepTitle">DIRECT CONTROL</text>
-      <text x="24" y="112" class="stepText">Change atoms, neurons,</text>
-      <text x="24" y="136" class="stepText">parameters, or model choices.</text>
+      <text x="24" y="38" class="meta">01 / ANALYZE</text>
+      <text x="24" y="76" class="stepTitle">CORE INVARIANTS</text>
+      <text x="24" y="112" class="stepText">Break down constraints,</text>
+      <text x="24" y="136" class="stepText">complexity, and tradeoffs.</text>
     </g>
     <g transform="translate(410 225)">
       <path d="M0 0H250L290 40V170H0Z" fill="rgba(2,6,23,.82)" stroke="url(#edge)" stroke-width="2"/>
-      <text x="24" y="38" class="meta">02 / FEEDBACK</text>
-      <text x="24" y="76" class="stepTitle">VISIBLE RESPONSE</text>
-      <text x="24" y="112" class="stepText">Show behavior, structure,</text>
-      <text x="24" y="136" class="stepText">state, and consequences.</text>
+      <text x="24" y="38" class="meta">02 / BUILD</text>
+      <text x="24" y="76" class="stepTitle">CLEAN CODE</text>
+      <text x="24" y="112" class="stepText">Implement modular C++, Python,</text>
+      <text x="24" y="136" class="stepText">FastAPI, and React logic.</text>
     </g>
     <g transform="translate(730 225)">
       <path d="M0 0H250L290 40V170H0Z" fill="rgba(2,6,23,.82)" stroke="url(#edge)" stroke-width="2"/>
-      <text x="24" y="38" class="meta">03 / INTUITION</text>
-      <text x="24" y="76" class="stepTitle">LEARN BY SEEING</text>
-      <text x="24" y="112" class="stepText">Turn abstract concepts</text>
-      <text x="24" y="136" class="stepText">into inspectable patterns.</text>
+      <text x="24" y="38" class="meta">03 / BENCHMARK</text>
+      <text x="24" y="76" class="stepTitle">TEST &amp; MEASURE</text>
+      <text x="24" y="112" class="stepText">Verify with unit tests, FPS,</text>
+      <text x="24" y="136" class="stepText">cost cuts, and statistical CIs.</text>
     </g>
     <g transform="translate(1050 225)">
       <path d="M0 0H250L290 40V170H0Z" fill="rgba(2,6,23,.82)" stroke="url(#edge)" stroke-width="2"/>
-      <text x="24" y="38" class="meta">04 / SYSTEM</text>
-      <text x="24" y="76" class="stepTitle">BUILD THE MODEL</text>
-      <text x="24" y="112" class="stepText">Connect the lesson back</text>
-      <text x="24" y="136" class="stepText">to real engineering work.</text>
+      <text x="24" y="38" class="meta">04 / SHIP</text>
+      <text x="24" y="76" class="stepTitle">OBSERVABLE APPS</text>
+      <text x="24" y="112" class="stepText">Deliver with Redis, Prometheus,</text>
+      <text x="24" y="136" class="stepText">OpenTelemetry, and clean UX.</text>
     </g>
   </g>
 
   <g transform="translate(260 455)">
     <rect width="980" height="54" rx="27" fill="rgba(2,6,23,.82)" stroke="url(#flow)" stroke-width="1.6" stroke-opacity=".58"/>
-    <text x="34" y="34" class="terminal">&gt; roadmap: standalone labs + clearer demos + grounded concepts + connected ecosystem</text>
+    <text x="34" y="34" class="terminal">&gt; stack: 700+ LeetCode + 2000+ contributions + 16 Coursera certs + 260+ tests</text>
   </g>
 </svg>

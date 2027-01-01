@@ -1,8 +1,8 @@
 {
-  "name": "hirademami-profile",
+  "name": "siddharthsingh18-profile",
   "private": true,
   "version": "1.0.0",
-  "description": "Quality checks for the HiradEmami GitHub profile repository.",
+  "description": "Quality checks for Siddharth Singh's GitHub profile repository.",
   "scripts": {
     "check:alt": "node scripts/check-image-alt-text.mjs",
     "check:local": "node scripts/check-local-links.mjs",

@@ -441,7 +441,7 @@
             letter-spacing="5"
             fill="#22d3ee"
             opacity="0.12">
-        ENTER ML LAB
+        ENTER ALGO LAB
         <animate attributeName="y"
           values="6;8;6;4;6"
           dur="0.35s"
@@ -455,7 +455,7 @@
             letter-spacing="5"
             fill="url(#mlTextGrad)"
             filter="url(#mlGlow)">
-        ENTER ML LAB
+        ENTER ALGO LAB
 
         <animate attributeName="opacity"
           values="0.8;1;0.8"

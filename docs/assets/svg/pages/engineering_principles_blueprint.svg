@@ -100,7 +100,7 @@
 
   <text x="750" y="72" text-anchor="middle" class="kicker">ENGINEERING DOCTRINE</text>
   <text x="750" y="126" text-anchor="middle" class="title">PRINCIPLES THAT SURVIVE IMPLEMENTATION</text>
-  <text x="750" y="160" text-anchor="middle" class="subtitle">A blueprint for AI systems that can be inspected, repeated, tested, and maintained.</text>
+  <text x="750" y="160" text-anchor="middle" class="subtitle">A blueprint for AI and software systems that are measured, hardened, tested, and fast.</text>
 
   <g filter="url(#glow)">
     <path d="M900 235V650" stroke="url(#trace)" stroke-width="4" stroke-linecap="round" stroke-dasharray="26 18">
@@ -117,36 +117,36 @@
     <g transform="translate(95 205)">
       <path d="M0 0H650L695 40V80L650 120H0Z" fill="rgba(2, 6, 23, 0.82)" stroke="url(#layerEdge)" stroke-width="2"/>
       <text x="30" y="43" class="layerNum">01</text>
-      <text x="86" y="43" class="layerTitle">REPRODUCIBILITY BEFORE IMPRESSIVENESS</text>
-      <text x="86" y="76" class="layerText">A system should be repeatable before it tries to be spectacular.</text>
+      <text x="86" y="43" class="layerTitle">MEASURE BEFORE CLAIMING</text>
+      <text x="86" y="76" class="layerText">Benchmark cost, accuracy, FPS, and heap with clear baselines.</text>
     </g>
 
     <g transform="translate(95 305)">
       <path d="M0 0H650L695 40V80L650 120H0Z" fill="rgba(2, 6, 23, 0.82)" stroke="url(#layerEdge)" stroke-width="2"/>
       <text x="30" y="43" class="layerNum">02</text>
-      <text x="86" y="43" class="layerTitle">INFRASTRUCTURE IS MODEL QUALITY</text>
-      <text x="86" y="76" class="layerText">Training, serving, evaluation, and observability shape real model value.</text>
+      <text x="86" y="43" class="layerTitle">COST &amp; LATENCY ARE FIRST-CLASS</text>
+      <text x="86" y="76" class="layerText">Semantic caching, routing, and render budgets drive usability.</text>
     </g>
 
     <g transform="translate(95 405)">
       <path d="M0 0H650L695 40V80L650 120H0Z" fill="rgba(2, 6, 23, 0.82)" stroke="url(#layerEdge)" stroke-width="2"/>
       <text x="30" y="43" class="layerNum">03</text>
-      <text x="86" y="43" class="layerTitle">INTERACTION MUST CLARIFY</text>
-      <text x="86" y="76" class="layerText">Visual tools matter when they improve intuition, not just aesthetics.</text>
+      <text x="86" y="43" class="layerTitle">TEST EVERY CRITICAL PATH</text>
+      <text x="86" y="76" class="layerText">Unit tests, McNemar CIs, and breakers catch silent failures.</text>
     </g>
 
     <g transform="translate(95 505)">
       <path d="M0 0H650L695 40V80L650 120H0Z" fill="rgba(2, 6, 23, 0.82)" stroke="url(#layerEdge)" stroke-width="2"/>
       <text x="30" y="43" class="layerNum">04</text>
-      <text x="86" y="43" class="layerTitle">OBSERVABLE, TESTABLE, MAINTAINABLE</text>
-      <text x="86" y="76" class="layerText">If behavior cannot be inspected or tested, it cannot be trusted.</text>
+      <text x="86" y="43" class="layerTitle">SECURITY BY CONSTRUCTION</text>
+      <text x="86" y="76" class="layerText">PII redaction, SSRF guards, and injection evals built in.</text>
     </g>
 
     <g transform="translate(95 605)">
       <path d="M0 0H650L695 40V80L650 120H0Z" fill="rgba(2, 6, 23, 0.82)" stroke="url(#layerEdge)" stroke-width="2"/>
       <text x="30" y="43" class="layerNum">05</text>
-      <text x="86" y="43" class="layerTitle">RESEARCH DESERVES ENGINEERING DISCIPLINE</text>
-      <text x="86" y="76" class="layerText">Research workflows should be versioned, documented, automated, and reviewable.</text>
+      <text x="86" y="43" class="layerTitle">ALGORITHMIC RIGOR EVERYWHERE</text>
+      <text x="86" y="76" class="layerText">DSA discipline carries directly into backend and ML scale.</text>
     </g>
   </g>
 
@@ -172,9 +172,9 @@
       <animate attributeName="r" values="32;36;32" dur="8s" repeatCount="indefinite"/>
     </circle>
     <text x="174" y="172" text-anchor="middle" class="railText">VERIFY</text>
-    <text x="174" y="286" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="900" fill="#f8fafc">BUILD SYSTEMS</text>
-    <text x="174" y="316" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="650" fill="#94a3b8">that can be repeated,</text>
-    <text x="174" y="339" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="650" fill="#94a3b8">inspected, and improved.</text>
+    <text x="174" y="286" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="900" fill="#f8fafc">SHIP SYSTEMS</text>
+    <text x="174" y="316" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="650" fill="#94a3b8">that are benchmarked,</text>
+    <text x="174" y="339" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="650" fill="#94a3b8">tested, and observable.</text>
   </g>
 
   <g stroke="url(#trace)" stroke-width="2" stroke-dasharray="14 12" opacity="0.7" filter="url(#glow)">
@@ -187,6 +187,6 @@
 
   <g transform="translate(485 760)">
     <rect width="530" height="40" rx="20" fill="rgba(2, 6, 23, 0.82)" stroke="url(#trace)" stroke-width="1.5" stroke-opacity="0.58"/>
-    <text x="28" y="26" class="terminal">&gt; doctrine: repeatable -> observable -> maintainable</text>
+    <text x="28" y="26" class="terminal">&gt; doctrine: benchmark -&gt; harden -&gt; optimize -&gt; test</text>
   </g>
 </svg>

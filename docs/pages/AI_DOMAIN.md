@@ -2,8 +2,6 @@
   <img src="../assets/svg/pages/ai_domains_header.svg" width="100%" alt="AI domains system header" />
 </p>
 
-
-
 <p align="center">
   <a href="../../README.md">
     <img src="../assets/svg/navigation/home.svg" width="220px" alt="Home navigation" />
@@ -17,32 +15,31 @@
 </p>
 
 <p align="center">
-  <a href="https://hirademami.github.io/">
-    <img src="../assets/svg/navigation/website.svg" width="220px" alt="Personal website navigation" />
+  <a href="./LABS.md">
+    <img src="../assets/svg/navigation/labs.svg" width="220px" alt="Algorithm Lab navigation" />
   </a>
-  <a href="https://hirademami.github.io/pages/blog.html">
-    <img src="../assets/svg/navigation/blogs.svg" width="220px" alt="Blog navigation" />
+  <a href="https://github.com/siddharthsingh18?tab=repositories">
+    <img src="../assets/svg/navigation/github.svg" width="220px" alt="GitHub repositories navigation" />
   </a>
   <a href="./COLLAB.md">
     <img src="../assets/svg/navigation/collaboration.svg" width="220px" alt="Collaboration navigation" />
   </a>
 </p>
 
-
 ---
 
 <p align="center">
-  <b>The AI areas I care about most are the ones where models, infrastructure, and real-world systems meet.</b>
+  <b>The AI areas I focus on are where LLMs, computer vision, backend engineering, and rigorous evaluation meet real constraints.</b>
 </p>
 
 <p align="center">
-  This page maps the technical domains behind my projects and labs: machine learning infrastructure, reinforcement learning, robotics, distributed systems, model operations, and interactive education.
+  This page maps the technical domains behind my internships and engineering projects: RAG &amp; semantic routing, real-time YOLO pipelines, FastAPI + Redis infrastructure, AI security benchmarks, React/TypeScript consoles, and C++/DSA fundamentals.
 </p>
 
 <p align="center">
-    <a href="https://hirademami.github.io/neural-lab">
-        <img src="../assets/svg/pages/mlp_space.svg" alt="Neural lab and AI domain visualization" />
-    </a>
+  <a href="./LABS.md">
+    <img src="../assets/svg/pages/mlp_space.svg" alt="Algorithm and AI engineering lab portal" />
+  </a>
 </p>
 
 ## Core Domains
@@ -51,20 +48,21 @@
   <img src="../assets/svg/pages/ai_core_domains_radar.svg" alt="AI core domains radar map" />
 </p>
 
-## Labs
+## Applied Systems &amp; Labs
 
 <p align="center">
-  <a href="./LABS.md"><b>Open dedicated Labs page</b></a>
+  <a href="./LABS.md"><b>Open Algorithm Lab &amp; Credentials →</b></a>
 </p>
 
-| Lab | Purpose |
+| Area | Applied Work |
 | --- | --- |
-| [Neural Lab](https://hirademami.github.io/neural-lab) | Interactive neural visualization and model intuition. |
-| [Molecule Lab](https://hirademami.github.io/molecules/index.html) | Hands-on molecule building from atoms, bonds, and structures. |
-| [Model Forge](https://hirademami.github.io/model-forge/index.html) | A guided environment for learning machine learning foundations. |
+| **LLMs &amp; RAG** | End-to-end RAG at Lois Consultancy; [LLM Gateway](https://github.com/siddharthsingh18/Semantic-Cache-Multi-Model-LLM-Routers) with Redis HNSW semantic caching &amp; cost-aware routing. |
+| **Computer Vision** | [Real-Time Accident Detection](https://github.com/siddharthsingh18/realtime-accident-detection-tracking) using dual YOLO models, BoT-SORT tracking, ONNX runtime, and homography TTC. |
+| **AI Security &amp; Evals** | [IFSI Phishing Guard](https://github.com/siddharthsingh18/IFSI-for-phishing-email-detection) comparing TF-IDF, zero-shot, RAG, and two-stage RAG under prompt injection with McNemar tests. |
+| **Algorithms &amp; CP** | [Algorithm Lab](./LABS.md): 700+ LeetCode problems (`motavirus`), 160+ on CodeChef, and 16 Coursera certifications across DeepLearning.AI, AWS, IBM, Google, and Arm. |
 
 ## Engineering Principles
 
 <p align="center">
-  <img src="../assets/svg/pages/engineering_principles_blueprint.svg" alt="Engineering principles blueprint for AI systems" />
+  <img src="../assets/svg/pages/engineering_principles_blueprint.svg" alt="Engineering principles blueprint for AI and software systems" />
 </p>

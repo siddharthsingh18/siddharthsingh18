@@ -1,6 +1,6 @@
 <svg width="1100" height="320" viewBox="0 0 1100 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Start Here Control Surface</title>
-  <desc id="desc">A README control surface with primary routes to the website, labs, and collaboration page.</desc>
+  <desc id="desc">A README control surface with primary routes to projects, algorithm lab, and collaboration page for Siddharth Singh.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1100" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#020617"/>
@@ -59,13 +59,13 @@
   <g transform="translate(70 62)">
     <text x="0" y="0" class="eyebrow">START HERE</text>
     <text x="0" y="48" class="titleText">README CONTROL SURFACE</text>
-    <text x="0" y="80" class="subtitle">First route into the profile system: public website, interactive labs, and collaboration path.</text>
+    <text x="0" y="80" class="subtitle">First route into the profile system: engineering projects, algorithm lab, and internship fit.</text>
   </g>
 
   <g transform="translate(746 54)">
     <rect x="0" y="0" width="282" height="76" rx="18" fill="#020617" fill-opacity="0.62" stroke="#1e3a8a" stroke-opacity="0.72"/>
-    <text x="22" y="30" class="terminal">&gt; HIRAD SYSTEM ONLINE</text>
-    <text x="22" y="54" class="terminal">&gt; ROUTES: 03 ACTIVE</text>
+    <text x="20" y="30" font-size="11" class="terminal">&gt; SIDDHARTH SYSTEM ONLINE</text>
+    <text x="20" y="54" font-size="11" class="terminal">&gt; ROUTES: 03 ACTIVE</text>
   </g>
 
   <path d="M126 210H974" stroke="url(#route)" stroke-width="3" stroke-linecap="round" stroke-dasharray="42 24" opacity="0.68" filter="url(#glow)">
@@ -77,9 +77,9 @@
     <circle cx="34" cy="43" r="13" fill="#22d3ee" opacity="0.95" filter="url(#glow)">
       <animate attributeName="r" values="12;14;12" dur="9s" repeatCount="indefinite"/>
     </circle>
-    <text x="64" y="31" class="buttonMeta">PUBLIC PORTAL</text>
-    <text x="64" y="56" class="buttonTitle">Website</text>
-    <text x="174" y="56" class="buttonText">portfolio</text>
+    <text x="64" y="31" class="buttonMeta">ENGINEERING WORK</text>
+    <text x="64" y="56" class="buttonTitle">Projects</text>
+    <text x="156" y="56" class="buttonText">LLM &amp; vision</text>
   </g>
 
   <g transform="translate(407 178)">
@@ -87,9 +87,9 @@
     <circle cx="34" cy="43" r="13" fill="#a78bfa" opacity="0.95" filter="url(#glow)">
       <animate attributeName="r" values="12;14;12" dur="10s" begin="1s" repeatCount="indefinite"/>
     </circle>
-    <text x="64" y="31" class="buttonMeta">INTERACTIVE SYSTEMS</text>
-    <text x="64" y="56" class="buttonTitle">Labs</text>
-    <text x="130" y="56" class="buttonText">interactive systems</text>
+    <text x="64" y="31" class="buttonMeta">DSA &amp; CREDENTIALS</text>
+    <text x="64" y="56" class="buttonTitle">Algo Lab</text>
+    <text x="164" y="56" class="buttonText">700+ LeetCode</text>
   </g>
 
   <g transform="translate(728 178)">
@@ -99,6 +99,6 @@
     </circle>
     <text x="64" y="31" class="buttonMeta">CONTACT VECTOR</text>
     <text x="64" y="56" class="buttonTitle">Collaboration</text>
-    <text x="220" y="56" class="buttonText">fit</text>
+    <text x="214" y="56" class="buttonText">intern</text>
   </g>
 </svg>

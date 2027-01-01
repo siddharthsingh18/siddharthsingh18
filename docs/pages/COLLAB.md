@@ -2,8 +2,6 @@
   <img src="../assets/svg/pages/collab_system_header.svg" width="100%" alt="Collaboration system header" />
 </p>
 
-
-
 <p align="center">
   <a href="../../README.md">
     <img src="../assets/svg/navigation/home.svg" width="220px" alt="Home navigation" />
@@ -17,101 +15,95 @@
 </p>
 
 <p align="center">
-  <a href="https://hirademami.github.io/">
-    <img src="../assets/svg/navigation/website.svg" width="220px" alt="Personal website navigation" />
+  <a href="./LABS.md">
+    <img src="../assets/svg/navigation/labs.svg" width="220px" alt="Algorithm Lab navigation" />
   </a>
-  <a href="https://hirademami.github.io/pages/blog.html">
-    <img src="../assets/svg/navigation/blogs.svg" width="220px" alt="Blog navigation" />
+  <a href="https://github.com/siddharthsingh18?tab=repositories">
+    <img src="../assets/svg/navigation/github.svg" width="220px" alt="GitHub repositories navigation" />
   </a>
   <a href="./COLLAB.md">
     <img src="../assets/svg/navigation/collaboration.svg" width="220px" alt="Collaboration navigation" />
   </a>
 </p>
 
-
 ---
 
 <p align="center">
-  <img width="82%" src="../assets/svg/system/launch_console.svg" alt="Launch console showing Hirad System online, active labs, and collaboration status" />
-</p>
-
-
-<p align="center">
-  <b>Collaboration is most interesting to me when the work has a real system behind it: clear constraints, hard technical questions, and enough ambition to be worth engineering properly.</b>
+  <img width="82%" src="../assets/svg/system/launch_console.svg" alt="Launch console showing Siddharth System online, focus areas, and internship availability" />
 </p>
 
 <p align="center">
-  I am especially interested in AI infrastructure, MLOps, research automation, reinforcement learning, robotics, interactive technical education, and tools that make complex systems easier to understand.
+  <b>I’m currently seeking an AI/ML or Software Engineering internship, and I enjoy collaborating on real systems with measurable engineering goals.</b>
 </p>
 
 <p align="center">
-  <img src="../assets/svg/pages/collaboration_content.svg" alt="Collaboration matrix for AI systems, research tooling, and MLOps work" />
+  My strongest work sits across RAG &amp; LLM gateways, computer vision tracking pipelines, FastAPI &amp; Redis backends, React + TypeScript interfaces, and open-source software engineering.
+</p>
+
+<p align="center">
+  <img src="../assets/svg/pages/collaboration_content.svg" alt="Collaboration matrix for LLM/RAG systems, vision/full-stack engineering, and internship fit" />
 </p>
 
 ---
 
 ## Collaboration Protocol
 
-I like collaborations where the idea can survive contact with implementation. That usually means the project has a concrete problem, a visible technical path, and enough discipline to turn exploration into something usable.
+I like collaborations where the idea can survive contact with implementation, benchmarks, and tests.
 
 | Signal | What it means |
 | --- | --- |
-| `BUILD` | There is a real artifact to design, implement, test, or improve. |
-| `RESEARCH` | There is a question worth investigating, not just a vague topic. |
-| `SYSTEMS` | The work involves architecture, reliability, scale, reproducibility, or tooling. |
-| `LEARNING` | The output helps people understand a difficult technical concept more clearly. |
-| `OPEN SOURCE` | The project benefits from public documentation, clean interfaces, and maintainable structure. |
+| `BUILD` | There is a concrete system, API, or UI to design, implement, profile, and test. |
+| `BENCHMARK` | Latency, accuracy, memory, or cost claims are backed by repeatable measurements. |
+| `SECURITY` | Prompt injection, PII redaction, SSRF guards, and auth boundaries are handled seriously. |
+| `OPEN SOURCE` | Clean PRs, CI/CD checks, clear docs, and maintainable interfaces. |
 
-## High-Value Collaboration Zones
+## High-Value Collaboration &amp; Role Zones
 
-### ML Infrastructure & MLOps
+### AI/ML &amp; Software Engineering Internships
 
-Model serving, training workflows, evaluation pipelines, experiment tracking, observability, deployment automation, and platform design. I care about the machinery that makes ML usable beyond notebooks.
+Third-year B.Tech Computer Science student at Bennett University (graduating May 2028) with prior paid ML &amp; AI internship experience at Lois Consultancy building end-to-end RAG pipelines and shipping full-stack LLM product integrations.
 
-### Research Tooling
+### LLM Infrastructure, Caching &amp; RAG Pipelines
 
-Systems that make research workflows less fragile: PaperOps, reproducibility, benchmark automation, literature pipelines, experiment metadata, and clean handoff from idea to implementation.
+Document chunking, FAISS/Qdrant retrieval, Redis HNSW semantic caching, cost-aware model routing, singleflight coalescing, and SSE streaming with Prometheus/OpenTelemetry observability.
 
-### Reinforcement Learning & Agents
+### Real-Time Computer Vision &amp; Frontend Optimization
 
-Multi-agent coordination, simulation environments, decision systems, evaluation loops, and agent behavior. I am more interested in measurable behavior than abstract agent hype.
+Dual YOLO detection, BoT-SORT tracking, ONNX runtime, RTSP ingestion, and high-frequency WebSocket feeds paired with lean React + TypeScript UIs.
 
-### Robotics & Autonomous Systems
+### AI Security &amp; Evaluation
 
-Perception, planning, control loops, embodied AI, and systems that need to operate under real constraints. Good robotics work forces clarity because the world does not accept vague abstractions.
+Prompt-injection benchmarking, two-stage RAG guards, paired McNemar tests, and confidence-interval evaluation workflows.
 
-### Interactive Technical Labs
+### Open Source &amp; Hackathons
 
-Tools like Neural Lab, Molecule Lab, and Model Forge: visual systems that make complex ideas easier to explore directly. The goal is not decoration; the goal is intuition through interaction.
+Contributing practical features and CI/CD hardening (e.g., [Exercism #6803](https://github.com/exercism/exercism/pull/6803) upgrading GitHub Actions to `github-script` v7 with explicit permissions, [Face-X #1910](https://github.com/akshitagupta15june/Face-X/pull/1910)) and building fast in AI/ML hackathons.
 
-### Technical Communication & Developer Experience
+## Experience &amp; Education
 
-README systems, diagrams, documentation structure, onboarding flows, and visual interfaces for technical projects. Good engineering is easier to trust when it is easier to inspect.
+- **Bennett University, Greater Noida** · B.Tech in Computer Science · Aug 2024 – May 2028 (expected)
+- **Machine Learning &amp; AI Intern (Paid) · Lois Consultancy** (`Jun 2026 – Jul 2026`) — Built end-to-end RAG pipelines (document chunking, embeddings, vector database indexing/retrieval, LLM answer generation), debugged/fixed frontend &amp; backend issues, and integrated LLM-powered features into the consultancy website.
+- **Technical Team Member · Abyss Studios** (`Oct 2024 – Dec 2024`) — Contributed to technical tasks and problem-solving at a student-founded game development startup.
+- **Content Creator · Fitness, Badminton &amp; Travel** (`Jan 2026 – Present`, self-employed) — Reached 800K+ views (July 2026) and secured a brand sponsorship with Vyra (beverages).
 
 ## What Makes A Strong First Message
 
-The best collaboration message is short, specific, and grounded.
-
 ```text
-Subject: Collaboration idea: <short project name>
+Subject: Internship / Collaboration: <role or project name>
 
-I am building / exploring:
+Team / Project:
 <one or two sentences>
 
-The technical problem is:
-<what is hard, unclear, or worth solving>
+The technical challenge:
+<what needs to be built, scaled, or evaluated>
 
-What exists now:
-<repo, demo, paper, sketch, notes, or current status>
+Stack & Timeline:
+<Python, FastAPI, C++, React/TS, RAG, CV, etc. and target dates>
 
-Where I think you might fit:
-<architecture, ML infra, MLOps, RL, documentation, visual systems, review, etc.>
-
-First useful milestone:
-<something small enough to actually start>
+Best way to reach me:
+Email: s24cseu0544@bennett.edu.in / siddharthsingh23122005@gmail.com
+LinkedIn: https://www.linkedin.com/in/siddharth-singh-572b84319/
 ```
-
-If the first milestone is clear, the conversation can become technical quickly. That is usually a good sign.
 
 ## Good Fit / Poor Fit
 
@@ -127,12 +119,16 @@ If the first milestone is clear, the conversation can become technical quickly. 
 
 ## Contact Vector
 
-If the work connects to AI systems, ML infrastructure, research tooling, RL, robotics, or interactive learning labs, send the idea through one of the channels listed in the main [README](../../README.md#-contact).
+- **University Email:** [s24cseu0544@bennett.edu.in](mailto:s24cseu0544@bennett.edu.in)
+- **Personal Email:** [siddharthsingh23122005@gmail.com](mailto:siddharthsingh23122005@gmail.com)
+- **LinkedIn:** [siddharth-singh-572b84319](https://www.linkedin.com/in/siddharth-singh-572b84319/)
+- **GitHub:** [siddharthsingh18](https://github.com/siddharthsingh18)
+- **LeetCode:** [motavirus](https://leetcode.com/u/motavirus/)
+- **CodeChef:** [motavirus](https://www.codechef.com/users/motavirus)
 
 Useful links:
 
 - [Projects](./PROJECTS.md)
 - [AI Domains](./AI_DOMAIN.md)
-- [Labs](./LABS.md)
-- [Main Website](https://hirademami.github.io/)
-- [GitHub Profile](../../README.md)
+- [Algorithm Lab](./LABS.md)
+- [Main README](../../README.md)

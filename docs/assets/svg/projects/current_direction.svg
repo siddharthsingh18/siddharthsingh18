@@ -57,7 +57,7 @@
 
   <text x="700" y="68" text-anchor="middle" class="kicker">PROJECT VECTOR</text>
   <text x="700" y="118" text-anchor="middle" class="title">CURRENT DIRECTION</text>
-  <text x="700" y="150" text-anchor="middle" class="subtitle">Where the project ecosystem is moving next.</text>
+  <text x="700" y="150" text-anchor="middle" class="subtitle">Where Siddharth's engineering projects and AI/SWE focus are heading next.</text>
 
   <path d="M170 205H1230" stroke="url(#flow)" stroke-width="3" stroke-linecap="round" stroke-dasharray="24 18" filter="url(#glow)">
     <animate attributeName="stroke-dashoffset" from="0" to="-168" dur="16s" repeatCount="indefinite"/>
@@ -66,36 +66,36 @@
   <g filter="url(#shadow)">
     <g transform="translate(80 235)">
       <rect width="285" height="150" rx="20" fill="rgba(2, 6, 23, 0.8)" stroke="url(#cardEdge)" stroke-width="2"/>
-      <text x="24" y="38" class="meta">01 / DEMOS</text>
-      <text x="24" y="74" class="cardTitle">PUBLIC LABS</text>
-      <text x="24" y="105" class="cardText">Build stronger public demos</text>
-      <text x="24" y="128" class="cardText">around interactive AI systems.</text>
+      <text x="24" y="38" class="meta">01 / SYSTEMS</text>
+      <text x="24" y="74" class="cardTitle">LLM &amp; RAG INFRA</text>
+      <text x="24" y="105" class="cardText">Semantic caching, multi-model</text>
+      <text x="24" y="128" class="cardText">routing, and low-cost serving.</text>
     </g>
     <g transform="translate(395 235)">
       <rect width="285" height="150" rx="20" fill="rgba(2, 6, 23, 0.8)" stroke="url(#cardEdge)" stroke-width="2"/>
-      <text x="24" y="38" class="meta">02 / DOCS</text>
-      <text x="24" y="74" class="cardTitle">CLEAR REPOS</text>
-      <text x="24" y="105" class="cardText">Make each repository explain</text>
-      <text x="24" y="128" class="cardText">problem, approach, and next steps.</text>
+      <text x="24" y="38" class="meta">02 / VISION</text>
+      <text x="24" y="74" class="cardTitle">REAL-TIME CV</text>
+      <text x="24" y="105" class="cardText">YOLO + BoT-SORT pipelines</text>
+      <text x="24" y="128" class="cardText">with lean React UIs.</text>
     </g>
     <g transform="translate(710 235)">
       <rect width="285" height="150" rx="20" fill="rgba(2, 6, 23, 0.8)" stroke="url(#cardEdge)" stroke-width="2"/>
-      <text x="24" y="38" class="meta">03 / SYSTEM</text>
-      <text x="24" y="74" class="cardTitle">CONNECTED HUB</text>
-      <text x="24" y="105" class="cardText">Link website, labs, projects,</text>
-      <text x="24" y="128" class="cardText">and collaboration paths.</text>
+      <text x="24" y="38" class="meta">03 / SECURITY</text>
+      <text x="24" y="74" class="cardTitle">ROBUST AI EVALS</text>
+      <text x="24" y="105" class="cardText">Prompt-injection defense,</text>
+      <text x="24" y="128" class="cardText">PII guards, and benchmarks.</text>
     </g>
     <g transform="translate(1025 235)">
       <rect width="285" height="150" rx="20" fill="rgba(2, 6, 23, 0.8)" stroke="url(#cardEdge)" stroke-width="2"/>
-      <text x="24" y="38" class="meta">04 / TRUST</text>
-      <text x="24" y="74" class="cardTitle">INSPECTABLE</text>
-      <text x="24" y="105" class="cardText">Keep the visual identity strong</text>
-      <text x="24" y="128" class="cardText">while making substance easy to audit.</text>
+      <text x="24" y="38" class="meta">04 / IMPACT</text>
+      <text x="24" y="74" class="cardTitle">INTERNSHIP READY</text>
+      <text x="24" y="105" class="cardText">Applying DSA + full-stack AI</text>
+      <text x="24" y="128" class="cardText">to production engineering teams.</text>
     </g>
   </g>
 
-  <g transform="translate(415 440)">
-    <rect width="570" height="40" rx="20" fill="rgba(2, 6, 23, 0.82)" stroke="url(#flow)" stroke-width="1.5" stroke-opacity="0.58"/>
-    <text x="28" y="26" class="terminal">&gt; direction: demos -> docs -> hub -> trust</text>
+  <g transform="translate(395 440)">
+    <rect width="610" height="40" rx="20" fill="rgba(2, 6, 23, 0.82)" stroke="url(#flow)" stroke-width="1.5" stroke-opacity="0.58"/>
+    <text x="28" y="26" class="terminal">&gt; direction: llm-infra -&gt; vision -&gt; robust-ai -&gt; production</text>
   </g>
 </svg>

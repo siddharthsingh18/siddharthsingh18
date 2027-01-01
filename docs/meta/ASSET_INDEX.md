@@ -1,6 +1,6 @@
 # Asset Index
 
-This index tracks the major SVG assets used by the profile system and what each one is responsible for.
+This index tracks the major SVG assets used by Siddharth Singh's profile system and what each one is responsible for.
 
 ## System Assets
 
@@ -8,15 +8,15 @@ This index tracks the major SVG assets used by the profile system and what each 
 | --- | --- |
 | `docs/assets/svg/system/start_here_control_surface.svg` | README start-here control surface under the badge row. |
 | `docs/assets/svg/pages/system_access_title.svg` | README system access section title. |
-| `docs/assets/svg/system/portal_main.svg` | Main website portal card. |
-| `docs/assets/svg/system/neural_lab.svg` | Neural Lab card. |
-| `docs/assets/svg/system/molecule_lab.svg` | Molecule Lab card. |
-| `docs/assets/svg/system/model_forge.svg` | Model Forge card. |
-| `docs/assets/svg/system/explore_labs_button.svg` | README button linking to the Labs page. |
-| `docs/assets/svg/system/profile_architecture.svg` | README profile architecture map. |
+| `docs/assets/svg/system/portal_main.svg` | Main Siddharth System portal card. |
+| `docs/assets/svg/system/algorithm_lab.svg` | LeetCode Algorithm Lab card (`motavirus`). |
+| `docs/assets/svg/system/competitive_arena.svg` | CodeChef Competitive Arena card (`motavirus`). |
+| `docs/assets/svg/system/ai_systems_lab.svg` | AI Systems Lab card linking to engineering projects. |
+| `docs/assets/svg/system/explore_labs_button.svg` | README button linking to the Algorithm Lab & Credentials page. |
+| `docs/assets/svg/system/profile_architecture.svg` | Docs architecture map (`docs/README.md`). |
 | `docs/assets/svg/system/launch_console.svg` | Collaboration launch-console panel. |
-| `docs/assets/svg/system/labs_constellation.svg` | Main Labs page visual. |
-| `docs/assets/svg/system/labs_mission_pipeline.svg` | Labs mission/process visual. |
+| `docs/assets/svg/system/labs_constellation.svg` | Main Algorithm Lab page visual. |
+| `docs/assets/svg/system/labs_mission_pipeline.svg` | Engineering & DSA execution pipeline visual. |
 
 ## Page Headers And Navigation
 
@@ -28,23 +28,23 @@ This index tracks the major SVG assets used by the profile system and what each 
 | `docs/assets/svg/navigation/home.svg` | Home navigation button. |
 | `docs/assets/svg/navigation/projects.svg` | Projects navigation button. |
 | `docs/assets/svg/navigation/ai_domain.svg` | AI Domain navigation button. |
-| `docs/assets/svg/navigation/website.svg` | Website navigation button. |
-| `docs/assets/svg/navigation/blogs.svg` | Blog navigation button. |
+| `docs/assets/svg/navigation/labs.svg` | Algorithm Lab navigation button. |
+| `docs/assets/svg/navigation/github.svg` | GitHub repositories navigation button. |
 | `docs/assets/svg/navigation/collaboration.svg` | Collaboration navigation button. |
 
 ## Content Panels
 
 | Asset | Used for |
 | --- | --- |
-| `docs/assets/svg/pages/hirad_core.svg` | README core identity panel. |
+| `docs/assets/svg/pages/siddharth_core.svg` | README core identity and capabilities panel. |
 | `docs/assets/svg/pages/tech_projects_panel.svg` | README projects navigation card. |
 | `docs/assets/svg/pages/ai_domains.svg` | README AI domains navigation card. |
 | `docs/assets/svg/pages/collaboration_panel.svg` | README collaboration navigation card. |
 | `docs/assets/svg/pages/collaboration_content.svg` | Collaboration overview matrix. |
 | `docs/assets/svg/pages/collaboration_fit_matrix.svg` | Good fit / poor fit comparison. |
 | `docs/assets/svg/pages/collaboration_operating_style.svg` | Collaboration operating style. |
-| `docs/assets/svg/pages/ai_core_domains_radar.svg` | AI Domain core areas. |
-| `docs/assets/svg/pages/engineering_principles_blueprint.svg` | AI Domain engineering principles. |
+| `docs/assets/svg/pages/ai_core_domains_radar.svg` | AI Domain core areas radar. |
+| `docs/assets/svg/pages/engineering_principles_blueprint.svg` | AI & software engineering principles blueprint. |
 | `docs/assets/svg/projects/current_direction.svg` | Projects current direction panel. |
 | `docs/assets/svg/projects/first_look.svg` | Projects first-look guide. |
 
@@ -52,12 +52,12 @@ This index tracks the major SVG assets used by the profile system and what each 
 
 | Asset | Used for |
 | --- | --- |
-| `docs/assets/svg/projects/future_iran_ai.svg` | Future Iran AI project card. |
-| `docs/assets/svg/projects/paper_ops.svg` | PaperOps project card. |
-| `docs/assets/svg/projects/thirty_one.svg` | Thirty-One project card. |
-| `docs/assets/svg/projects/marl.svg` | Multi-agent reinforcement learning project card. |
-| `docs/assets/svg/projects/readme_ux_kit.svg` | README UX Kit project card. |
-| `docs/assets/svg/projects/space_invader.svg` | Space Invaders Model project card. |
+| `docs/assets/svg/projects/llm_gateway.svg` | LLM Gateway semantic caching & cost-aware routing card. |
+| `docs/assets/svg/projects/accident_detection.svg` | Real-Time Accident Detection & Vehicle Tracking card. |
+| `docs/assets/svg/projects/ifsi_phishing.svg` | IFSI Prompt-Injection-Robust Phishing Detection card. |
+| `docs/assets/svg/projects/algorithm_dsa.svg` | Algorithm Lab & competitive programming card. |
+| `docs/assets/svg/projects/oss_exercism.svg` | Exercism CI/CD hardening PR #6803 card. |
+| `docs/assets/svg/projects/oss_facex.svg` | Face-X mask-detection audio alert PR #1910 card. |
 
 ## Maintenance Notes
 

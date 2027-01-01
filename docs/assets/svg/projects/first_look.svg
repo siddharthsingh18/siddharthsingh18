@@ -39,7 +39,7 @@
       .kicker { font: 800 14px 'Segoe UI', Arial, sans-serif; letter-spacing: 5px; fill: #67e8f9; }
       .title { font: 900 42px 'Segoe UI', Arial, sans-serif; letter-spacing: 2px; fill: #f8fafc; }
       .subtitle { font: 600 17px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
-      .routeTitle { font: 900 24px 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .routeTitle { font: 900 22px 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
       .routeText { font: 650 15px 'Segoe UI', Arial, sans-serif; fill: #cbd5e1; }
       .meta { font: 800 11px 'Segoe UI', Arial, sans-serif; letter-spacing: 3px; fill: #67e8f9; }
       .terminal { font: 800 15px 'Cascadia Mono', Consolas, monospace; fill: #bbf7d0; }
@@ -57,7 +57,7 @@
 
   <text x="700" y="70" text-anchor="middle" class="kicker">FIRST LOOK ROUTER</text>
   <text x="700" y="120" text-anchor="middle" class="title">WHAT TO OPEN FIRST</text>
-  <text x="700" y="153" text-anchor="middle" class="subtitle">Choose the entry point based on what you care about most.</text>
+  <text x="700" y="153" text-anchor="middle" class="subtitle">Choose the entry point based on the engineering problem you care about most.</text>
 
   <path d="M220 280H1180" stroke="url(#flow)" stroke-width="3" stroke-linecap="round" stroke-dasharray="26 18" filter="url(#glow)">
     <animate attributeName="stroke-dashoffset" from="0" to="-176" dur="16s" repeatCount="indefinite"/>
@@ -66,35 +66,35 @@
   <g filter="url(#shadow)">
     <g transform="translate(95 220)">
       <rect width="280" height="200" rx="22" fill="rgba(2, 6, 23, 0.82)" stroke="url(#routeEdge)" stroke-width="2"/>
-      <text x="24" y="38" class="meta">AI INFRA / RESEARCH OPS</text>
-      <text x="24" y="82" class="routeTitle">PaperOps</text>
-      <text x="24" y="120" class="routeText">Start here for research</text>
-      <text x="24" y="143" class="routeText">automation, reproducibility,</text>
-      <text x="24" y="166" class="routeText">and ML infrastructure.</text>
+      <text x="24" y="38" class="meta">LLM INFRA / ROUTING</text>
+      <text x="24" y="82" class="routeTitle">LLM Gateway</text>
+      <text x="24" y="120" class="routeText">Start here for Redis HNSW</text>
+      <text x="24" y="143" class="routeText">semantic caching, 90% cost cut,</text>
+      <text x="24" y="166" class="routeText">and OTel observability.</text>
     </g>
     <g transform="translate(410 220)">
       <rect width="280" height="200" rx="22" fill="rgba(2, 6, 23, 0.82)" stroke="url(#routeEdge)" stroke-width="2"/>
-      <text x="24" y="38" class="meta">STRATEGIC AI SYSTEMS</text>
-      <text x="24" y="82" class="routeTitle">Future Iran AI</text>
-      <text x="24" y="120" class="routeText">Start here for geopolitical</text>
-      <text x="24" y="143" class="routeText">AI, intelligence workflows,</text>
-      <text x="24" y="166" class="routeText">and long-term research direction.</text>
+      <text x="24" y="38" class="meta">COMPUTER VISION / FULL-STACK</text>
+      <text x="24" y="82" class="routeTitle">Accident Detection</text>
+      <text x="24" y="120" class="routeText">Start here for dual YOLO,</text>
+      <text x="24" y="143" class="routeText">26 FPS MPS tracking, and</text>
+      <text x="24" y="166" class="routeText">React heap optimization.</text>
     </g>
     <g transform="translate(725 220)">
       <rect width="280" height="200" rx="22" fill="rgba(2, 6, 23, 0.82)" stroke="url(#routeEdge)" stroke-width="2"/>
-      <text x="24" y="38" class="meta">AGENTS / REASONING</text>
-      <text x="24" y="82" class="routeTitle">MARL + Thirty-One</text>
-      <text x="24" y="120" class="routeText">Start here for RL, agent</text>
-      <text x="24" y="143" class="routeText">behavior, coordination,</text>
-      <text x="24" y="166" class="routeText">and decision systems.</text>
+      <text x="24" y="38" class="meta">AI SECURITY / RAG EVALS</text>
+      <text x="24" y="82" class="routeTitle">IFSI Phishing</text>
+      <text x="24" y="120" class="routeText">Start here for prompt-injection</text>
+      <text x="24" y="143" class="routeText">benchmarks, FAISS + Ollama,</text>
+      <text x="24" y="166" class="routeText">and McNemar statistical tests.</text>
     </g>
     <g transform="translate(1040 220)">
       <rect width="280" height="200" rx="22" fill="rgba(2, 6, 23, 0.82)" stroke="url(#routeEdge)" stroke-width="2"/>
-      <text x="24" y="38" class="meta">PROFILE / DOC SYSTEMS</text>
-      <text x="24" y="82" class="routeTitle">README UX Kit</text>
-      <text x="24" y="120" class="routeText">Start here for visual</text>
-      <text x="24" y="143" class="routeText">documentation, SVG systems,</text>
-      <text x="24" y="166" class="routeText">and GitHub profile design.</text>
+      <text x="24" y="38" class="meta">DSA &amp; COMPETITIVE CP</text>
+      <text x="24" y="82" class="routeTitle">Algorithm Lab</text>
+      <text x="24" y="120" class="routeText">Start here for 700+ LeetCode,</text>
+      <text x="24" y="143" class="routeText">160+ CodeChef, and 16 Coursera</text>
+      <text x="24" y="166" class="routeText">AI/CS certifications.</text>
     </g>
   </g>
 

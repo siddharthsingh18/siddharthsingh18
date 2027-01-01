@@ -61,7 +61,7 @@
         fill: #94a3b8;
       }
       .coreTitle {
-        font: 900 28px 'Segoe UI', Arial, sans-serif;
+        font: 900 26px 'Segoe UI', Arial, sans-serif;
         fill: #f8fafc;
       }
       .coreSub {
@@ -101,7 +101,7 @@
 
   <text x="750" y="72" text-anchor="middle" class="kicker">AI DOMAIN MAP</text>
   <text x="750" y="128" text-anchor="middle" class="title">CORE TECHNICAL ORBITS</text>
-  <text x="750" y="162" text-anchor="middle" class="subtitle">A systems map of the areas where my AI work, projects, and labs converge.</text>
+  <text x="750" y="162" text-anchor="middle" class="subtitle">A systems map of the domains powering Siddharth's RAG, computer vision, backend, and algorithmic engineering.</text>
 
   <g transform="translate(750 470)" opacity="0.72" filter="url(#glow)">
     <ellipse rx="360" ry="210" fill="none" stroke="url(#orbitFlow)" stroke-width="2" stroke-dasharray="16 18">
@@ -129,63 +129,63 @@
       <animateTransform attributeName="transform" type="rotate" from="0 125 100" to="360 125 100" dur="24s" repeatCount="indefinite"/>
     </circle>
     <text x="125" y="82" text-anchor="middle" class="coreSub">SYSTEMS CORE</text>
-    <text x="125" y="118" text-anchor="middle" class="coreTitle">AI ENGINEERING</text>
+    <text x="125" y="118" text-anchor="middle" class="coreTitle">AI &amp; SWE</text>
   </g>
 
   <g filter="url(#softShadow)">
     <g transform="translate(70 215)">
       <path d="M20 0H310L350 42V132L326 158H0V20Z" fill="rgba(2, 6, 23, 0.82)" stroke="url(#domainEdge)" stroke-width="2"/>
       <text x="26" y="36" class="domainMeta">ORBIT 01</text>
-      <text x="26" y="72" class="domainTitle">ML INFRASTRUCTURE</text>
-      <text x="26" y="104" class="domainText">Training pipelines, model serving,</text>
-      <text x="26" y="127" class="domainText">reproducibility, experiment systems.</text>
+      <text x="26" y="72" class="domainTitle">LLMS &amp; RAG</text>
+      <text x="26" y="104" class="domainText">Chunking, FAISS/Qdrant retrieval,</text>
+      <text x="26" y="127" class="domainText">semantic caching, model routing.</text>
     </g>
 
     <g transform="translate(1080 215)">
       <path d="M48 0H350V134L326 158H0V44Z" fill="rgba(2, 6, 23, 0.82)" stroke="url(#domainEdge)" stroke-width="2"/>
       <text x="32" y="36" class="domainMeta">ORBIT 02</text>
-      <text x="32" y="72" class="domainTitle">MLOPS</text>
-      <text x="32" y="104" class="domainText">Deployment workflows, monitoring,</text>
-      <text x="32" y="127" class="domainText">versioning, evaluation, automation.</text>
+      <text x="32" y="72" class="domainTitle">COMPUTER VISION</text>
+      <text x="32" y="104" class="domainText">Dual YOLO pipelines, BoT-SORT,</text>
+      <text x="32" y="127" class="domainText">ONNX runtime, homography TTC.</text>
     </g>
 
     <g transform="translate(45 405)">
       <path d="M0 0H350V158H26L0 132Z" fill="rgba(2, 6, 23, 0.82)" stroke="url(#domainEdge)" stroke-width="2"/>
       <text x="26" y="36" class="domainMeta">ORBIT 03</text>
-      <text x="26" y="70" class="domainTitle">REINFORCEMENT</text>
-      <text x="26" y="96" class="domainTitle">LEARNING</text>
-      <text x="26" y="124" class="domainText">Multi-agent coordination,</text>
-      <text x="26" y="146" class="domainText">decision-making, simulation.</text>
+      <text x="26" y="70" class="domainTitle">BACKEND &amp;</text>
+      <text x="26" y="96" class="domainTitle">OBSERVABILITY</text>
+      <text x="26" y="124" class="domainText">FastAPI, WebSockets, Redis HNSW,</text>
+      <text x="26" y="146" class="domainText">Prometheus &amp; OpenTelemetry.</text>
     </g>
 
     <g transform="translate(1110 405)">
       <path d="M0 0H326L350 24V158H0Z" fill="rgba(2, 6, 23, 0.82)" stroke="url(#domainEdge)" stroke-width="2"/>
       <text x="30" y="36" class="domainMeta">ORBIT 04</text>
-      <text x="30" y="70" class="domainTitle">ROBOTICS &amp;</text>
-      <text x="30" y="96" class="domainTitle">AUTONOMY</text>
-      <text x="30" y="124" class="domainText">Perception, planning, interaction</text>
-      <text x="30" y="146" class="domainText">loops, embodied AI.</text>
+      <text x="30" y="70" class="domainTitle">AI EVALS &amp;</text>
+      <text x="30" y="96" class="domainTitle">SECURITY</text>
+      <text x="30" y="124" class="domainText">McNemar tests, prompt-injection</text>
+      <text x="30" y="146" class="domainText">defense, PII &amp; SSRF hardening.</text>
     </g>
 
     <g transform="translate(95 628)">
       <path d="M0 0H350V134L326 158H30L0 128Z" fill="rgba(2, 6, 23, 0.82)" stroke="url(#domainEdge)" stroke-width="2"/>
       <text x="26" y="36" class="domainMeta">ORBIT 05</text>
-      <text x="26" y="72" class="domainTitle">DISTRIBUTED SYSTEMS</text>
-      <text x="26" y="104" class="domainText">Scalable compute, data movement,</text>
-      <text x="26" y="127" class="domainText">orchestration, observability.</text>
+      <text x="26" y="72" class="domainTitle">FULL-STACK UI</text>
+      <text x="26" y="104" class="domainText">React, TypeScript, Vite, Tailwind,</text>
+      <text x="26" y="127" class="domainText">render &amp; JS heap optimization.</text>
     </g>
 
     <g transform="translate(1010 628)">
       <path d="M28 0H350V130L322 158H0V20Z" fill="rgba(2, 6, 23, 0.82)" stroke="url(#domainEdge)" stroke-width="2"/>
       <text x="30" y="36" class="domainMeta">ORBIT 06</text>
-      <text x="30" y="72" class="domainTitle">INTERACTIVE LABS</text>
-      <text x="30" y="104" class="domainText">Visual tools for AI and science:</text>
-      <text x="30" y="127" class="domainText">Neural, Molecule, and Model Forge.</text>
+      <text x="30" y="72" class="domainTitle">DSA &amp; C++ CORE</text>
+      <text x="30" y="104" class="domainText">700+ LeetCode, 160+ CodeChef,</text>
+      <text x="30" y="127" class="domainText">DP, graphs, trees, binary search.</text>
     </g>
   </g>
 
-  <g transform="translate(480 815)">
-    <rect width="540" height="40" rx="20" fill="rgba(2, 6, 23, 0.82)" stroke="url(#orbitFlow)" stroke-width="1.5" stroke-opacity="0.58"/>
-    <text x="28" y="26" class="terminal">&gt; domain focus: models + infrastructure + interaction</text>
+  <g transform="translate(460 815)">
+    <rect width="580" height="40" rx="20" fill="rgba(2, 6, 23, 0.82)" stroke="url(#orbitFlow)" stroke-width="1.5" stroke-opacity="0.58"/>
+    <text x="28" y="26" class="terminal">&gt; domain focus: llm-systems + vision + backend + algorithms</text>
   </g>
 </svg>
