@@ -177,30 +177,29 @@
 
 ### 📊 Vital Statistics
 
-
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=siddharthsingh18&theme=radical" alt="Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=siddharthsingh18&theme=radical" alt="GitHub summary statistics" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=siddharthsingh18&theme=radical" alt="Top GitHub languages by repository" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=siddharthsingh18&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square" alt="Views" />
+  <a href="https://github.com/siddharthsingh18"><img src="./docs/assets/svg/system/vital_statistics.svg" width="92%" alt="Vital Statistics showing 2,164 GitHub contributions in the last year, 11-day current streak, 30-day longest streak, 700+ LeetCode solved, 160+ CodeChef solved, 260+ unit tests, and 16 Coursera certifications" /></a>
 </p>
 
 <p align="center">
   <a href="https://leetcode.com/u/motavirus/">
-    <img src="https://img.shields.io/badge/LeetCode-700%2B%20Solved-blue?style=flat" alt="LeetCode 700+ solved" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/leetcode-grid-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/leetcode-grid-light.svg" />
+      <img src="./assets/leetcode-grid-dark.svg" width="92%" alt="motavirus LeetCode activity heatmap, solved difficulty breakdown, and streak stats" />
+    </picture>
   </a>
-  <a href="https://www.codechef.com/users/motavirus">
-    <img src="https://img.shields.io/badge/CodeChef-160%2B%20Solved%20%7C%201316-blue?style=flat" alt="CodeChef 160+ solved" />
-  </a>
-  <a href="./docs/pages/LABS.md">
-    <img src="https://img.shields.io/badge/Coursera-16%20Certifications-blue?style=flat" alt="16 Coursera certifications" />
-  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=siddharthsingh18&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square" alt="Profile views" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/siddharthsingh18"><img src="https://img.shields.io/badge/GitHub-2%2C164%20Contributions%20(Last%20Year)-22c55e?style=flat-square&logo=github" alt="2,164 GitHub contributions in the last year" /></a>
+  <a href="https://leetcode.com/u/motavirus/"><img src="https://img.shields.io/badge/LeetCode-700%2B%20Solved-0ea5e9?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 700+ solved" /></a>
+  <a href="https://www.codechef.com/users/motavirus"><img src="https://img.shields.io/badge/CodeChef-160%2B%20Solved%20%7C%201316-8b5cf6?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef 160+ solved and 1316 rating" /></a>
+  <a href="./docs/pages/LABS.md"><img src="https://img.shields.io/badge/Coursera-16%20Certifications-3b82f6?style=flat-square&logo=coursera&logoColor=white" alt="16 Coursera certifications" /></a>
 </p>
 
 [![divider_twin_serpant](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/siddharthsingh18)

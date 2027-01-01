@@ -113,10 +113,5 @@
 <h2 align="center">📊 Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=siddharthsingh18&theme=tokyonight" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=siddharthsingh18&theme=tokyonight" width="48%" alt="GitHub summary statistics" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=siddharthsingh18&theme=tokyonight&utcOffset=5.5" width="48%" alt="GitHub productive time summary" />
+  <a href="https://github.com/siddharthsingh18"><img src="../assets/svg/system/vital_statistics.svg" width="92%" alt="GitHub Vital Statistics showing 2,164 contributions in the last year, 11-day current streak, 30-day longest streak, 700+ LeetCode solved, 160+ CodeChef solved, 260+ unit tests, and core stack" /></a>
 </p>

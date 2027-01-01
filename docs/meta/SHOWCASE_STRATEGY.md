@@ -4,7 +4,7 @@ This page keeps public pitch and sharing copy aligned with Siddharth Singh's pro
 
 ## Short GitHub Profile Pitch
 
-Siddharth Singh is a third-year B.Tech Computer Science student at Bennett University and former AI/ML intern at Lois Consultancy. He builds production-minded RAG/LLM gateways, real-time YOLO computer vision pipelines, and FastAPI + React systems, backed by 700+ LeetCode problems solved (`motavirus`) and 2000+ GitHub contributions.
+Siddharth Singh is a third-year B.Tech Computer Science student at Bennett University and former AI/ML intern at Lois Consultancy. He builds production-minded RAG/LLM gateways, real-time YOLO computer vision pipelines, and FastAPI + React systems, backed by 700+ LeetCode problems solved (`motavirus`) and 2,164+ GitHub contributions (`2,164` in the last year).
 
 This profile repository acts as a structured navigation hub: projects, AI domain map, algorithm lab & certifications, internship fit, and visual SVG architecture.
 

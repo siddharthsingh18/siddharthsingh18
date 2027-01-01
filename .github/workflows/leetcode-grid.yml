@@ -1,0 +1,57 @@
+name: Update LeetCode Activity Grid
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate-leetcode-grid.js"
+      - ".github/workflows/leetcode-grid.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: leetcode-grid-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  update-leetcode-grid:
+    name: Generate and Commit LeetCode Grid SVGs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate LeetCode grid SVGs
+        env:
+          LEETCODE_USERNAME: motavirus
+        run: node scripts/generate-leetcode-grid.js
+
+      - name: Commit updated SVGs if changed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet -- assets/leetcode-grid-dark.svg assets/leetcode-grid-light.svg && \
+             [ -z "$(git ls-files --others --exclude-standard -- assets/leetcode-grid-dark.svg assets/leetcode-grid-light.svg)" ]; then
+            echo "No changes to LeetCode SVG files."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/leetcode-grid-dark.svg assets/leetcode-grid-light.svg
+          git commit -m "chore: update LeetCode activity grid SVGs [skip ci]"
+          git push

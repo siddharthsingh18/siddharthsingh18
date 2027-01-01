@@ -44,7 +44,7 @@
 | --- | --- | --- |
 | [Algorithm Lab (LeetCode)](https://leetcode.com/u/motavirus/) | 700+ solved · 100-day streak | Data structures, dynamic programming, graphs, trees, binary search, greedy, sliding window. |
 | [Competitive Arena (CodeChef)](https://www.codechef.com/users/motavirus) | 160+ solved · 1316 DSA rating | Timed contest execution and C++ algorithmic problem solving. |
-| [AI Systems Lab (GitHub)](./PROJECTS.md) | 2000+ contributions · 260+ tests | LLM gateways, RAG pipelines, dual YOLO vision tracking, and statistical AI evaluation. |
+| [AI Systems Lab (GitHub)](./PROJECTS.md) | 2,164+ contributions · 260+ tests | LLM gateways, RAG pipelines, dual YOLO vision tracking, and statistical AI evaluation. |
 
 ## LeetCode Live Activity
 
@@ -86,7 +86,7 @@
 ## Achievements &amp; Leadership
 
 - **Open source:** opened multiple pull requests, including [CI/CD hardening for Exercism](https://github.com/exercism/exercism/pull/6803) (upgraded GitHub Actions workflows to `github-script` v7 with explicit permissions) and a [mask-detection audio alert for Face-X](https://github.com/akshitagupta15june/Face-X/pull/1910).
-- **Problem solving:** 2000+ GitHub contributions; 700+ LeetCode problems (100-day streak badge), 160+ on CodeChef, DSA rating 1316.
+- **Problem solving:** 2,164+ GitHub contributions (`2,164` in the last year); 700+ LeetCode problems (100-day streak badge), 160+ on CodeChef, DSA rating 1316.
 - **Hackathons:** participated in multiple AI/ML-focused and college-level hackathons.
 - **Sports:** university-level badminton medalist and competitive marathon runner with multiple marathon medals.
 - **Leadership:** managed end-to-end technical operations for college club events as a technical team member at Solace Studios, ensuring smooth, well-coordinated execution.

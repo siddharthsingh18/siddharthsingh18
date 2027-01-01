@@ -220,7 +220,7 @@
     <circle cx="38" cy="125" r="5" fill="#22d3ee"/>
     <text x="58" y="131" class="item">Former ML &amp; AI Intern @ Lois</text>
     <circle cx="38" cy="160" r="5" fill="#8b5cf6"/>
-    <text x="58" y="166" class="item">700+ LeetCode &amp; 2000+ commits</text>
+    <text x="58" y="166" class="item">700+ LeetCode &amp; 2,164+ contribs</text>
     <circle cx="38" cy="195" r="5" fill="#f472b6"/>
     <text x="58" y="201" class="item">260+ tests across core projects</text>
   </g>

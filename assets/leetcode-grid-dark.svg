@@ -1,0 +1,670 @@
+<svg width="960" height="424" viewBox="0 0 960 424" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="lc-title lc-desc">
+  <title id="lc-title">motavirus LeetCode Activity Grid</title>
+  <desc id="lc-desc">736 problems solved · 226 active days · 68 day streak. Easy 428, Medium 263, Hard 45.</desc>
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="960" y2="424" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="100%" stop-color="#0B1020"/>
+    </linearGradient>
+    <linearGradient id="borderFlow-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00C2FF"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#00F5D4"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="18s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shimmerGrad-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="gridClip-dark">
+      <rect x="72" y="232" width="856" height="120" rx="6"/>
+    </clipPath>
+    <clipPath id="clipAll-dark">
+      <rect x="42" y="136" width="92" height="40"/>
+    </clipPath>
+    <clipPath id="clipEasy-dark">
+      <rect x="318" y="136" width="92" height="32"/>
+    </clipPath>
+    <clipPath id="clipMed-dark">
+      <rect x="550" y="136" width="92" height="32"/>
+    </clipPath>
+    <clipPath id="clipHard-dark">
+      <rect x="782" y="136" width="92" height="32"/>
+    </clipPath>
+    <style>
+      .handle { font: 800 20px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #F8FAFC; }
+      .summary { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; }
+      .meta-label { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.4px; fill: #94A3B8; }
+      .stat-val { font: 800 30px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #F8FAFC; }
+      .stat-sub-val { font: 800 24px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #F8FAFC; }
+      .stat-note { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; }
+      .ring-pct { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #F8FAFC; }
+      .contest-val { font: 800 19px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #00C2FF; }
+      .streak-val { font: 800 19px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #FFA116; }
+      .muted-sm { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; }
+      .axis-label { font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; }
+      .sample-pill { font: 800 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.1px; fill: #FDE68A; }
+
+      .cell {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: cellIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+      .shimmer-sweep {
+        animation: shimmer 10s ease-in-out 2s infinite;
+      }
+      .hot-halo {
+        animation: hotPulse 7s ease-in-out infinite;
+      }
+      .today-ring {
+        animation: todayPulse 6s ease-in-out infinite;
+      }
+      .status-dot {
+        animation: dotPulse 6s ease-in-out infinite;
+      }
+      .flame {
+        transform-box: fill-box;
+        transform-origin: bottom center;
+        animation: flameFlicker 6s ease-in-out infinite;
+      }
+      .ring-track { fill: none; stroke: #1E293B; stroke-width: 5.5; }
+      .ring-easy { fill: none; stroke: #00F5D4; stroke-width: 5.5; stroke-linecap: round; stroke-dasharray: 150.8; animation: drawEasy 1.8s ease-out 0.35s both; }
+      .ring-med { fill: none; stroke: #00C2FF; stroke-width: 5.5; stroke-linecap: round; stroke-dasharray: 150.8; animation: drawMed 1.8s ease-out 0.45s both; }
+      .ring-hard { fill: none; stroke: #8B5CF6; stroke-width: 5.5; stroke-linecap: round; stroke-dasharray: 150.8; animation: drawHard 1.8s ease-out 0.55s both; }
+
+      .count-reel-a { animation: countRise 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.35s both; }
+      .count-reel-b { animation: countRise 1.5s cubic-bezier(0.22, 1, 0.36, 1) 0.45s both; }
+      .count-reel-c { animation: countRise 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.55s both; }
+      .count-reel-d { animation: countRise 1.7s cubic-bezier(0.22, 1, 0.36, 1) 0.65s both; }
+      .spark-line { stroke-dasharray: 220; animation: drawSpark 2s ease-out 0.35s both; }
+
+      /* Start visible at 0% so static previews render cleanly, then dip into diagonal wave */
+      @keyframes cellIn {
+        0% { opacity: 1; transform: scale(1); }
+        12% { opacity: 0.15; transform: scale(0.55); }
+        100% { opacity: 1; transform: scale(1); }
+      }
+      @keyframes shimmer {
+        0%, 15% { transform: translateX(-240px); }
+        48%, 100% { transform: translateX(980px); }
+      }
+      @keyframes hotPulse {
+        0%, 100% { opacity: 0.28; }
+        50% { opacity: 0.92; }
+      }
+      @keyframes todayPulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+      @keyframes flameFlicker {
+        0%, 100% { transform: scaleY(1) scaleX(1); opacity: 0.9; }
+        35% { transform: scaleY(1.09) scaleX(0.96); opacity: 1; }
+        70% { transform: scaleY(0.95) scaleX(1.04); opacity: 0.85; }
+      }
+      @keyframes drawEasy {
+        0% { stroke-dashoffset: 63.1; }
+        8% { stroke-dashoffset: 150.8; }
+        100% { stroke-dashoffset: 63.1; }
+      }
+      @keyframes drawMed {
+        0% { stroke-dashoffset: 96.9; }
+        8% { stroke-dashoffset: 150.8; }
+        100% { stroke-dashoffset: 96.9; }
+      }
+      @keyframes drawHard {
+        0% { stroke-dashoffset: 141.6; }
+        8% { stroke-dashoffset: 150.8; }
+        100% { stroke-dashoffset: 141.6; }
+      }
+      @keyframes countRise {
+        0% { transform: translateY(0px); }
+        8% { transform: translateY(-88px); }
+        100% { transform: translateY(0px); }
+      }
+      @keyframes drawSpark {
+        0% { stroke-dashoffset: 0; }
+        8% { stroke-dashoffset: 220; }
+        100% { stroke-dashoffset: 0; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .cell, .shimmer-sweep, .hot-halo, .today-ring, .status-dot,
+        .flame, .ring-easy, .ring-med, .ring-hard,
+        .count-reel-a, .count-reel-b, .count-reel-c, .count-reel-d, .spark-line {
+          animation: none !important;
+        }
+        .cell { opacity: 1 !important; transform: scale(1) !important; }
+        .count-reel-a, .count-reel-b, .count-reel-c, .count-reel-d { transform: translateY(0px) !important; }
+        .shimmer-sweep { opacity: 0 !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Card Shell & Rotating Gradient Border -->
+  <rect width="960" height="424" rx="20" fill="url(#bg-dark)"/>
+  <rect x="2" y="2" width="956" height="420" rx="19" fill="none" stroke="url(#borderFlow-dark)" stroke-width="2" stroke-opacity="0.72"/>
+
+  <!-- Header -->
+  <circle cx="36" cy="42" r="5" fill="#00F5D4" class="status-dot"/>
+  <text x="52" y="49" class="handle">leetcode.com/u/motavirus</text>
+  <text x="52" y="74" class="summary">736 problems solved · 226 active days · 68 day streak</text>
+
+  <!-- Streak Flame + Current Streak -->
+  <g transform="translate(780 26)">
+    <rect width="156" height="58" rx="12" fill="#0B1020" stroke="#1E293B" stroke-width="1.2"/>
+    <g transform="translate(16 19)">
+      <g class="flame">
+        <path d="M10 1C12.5 5 16 7.5 16 12C16 15.5 13.3 18 10 18C6.7 18 4 15.5 4 12C4 9.6 5.2 7.5 7 6C7.2 8.2 8.5 9.2 9.5 9.2C8.5 6.8 9 3.5 10 1Z" fill="#FFA116"/>
+        <path d="M10 9.5C11.4 11 12.2 12.2 12.2 13.7C12.2 15.1 11.2 16.1 10 16.1C8.8 16.1 7.8 15.1 7.8 13.7C7.8 12.2 8.7 11 10 9.5Z" fill="#FDE68A"/>
+      </g>
+    </g>
+    <text x="42" y="30" class="streak-val">68 days</text>
+    <text x="42" y="47" class="stat-note">current streak</text>
+  </g>
+  
+  
+
+  <!-- Stat Cards Row (8px rhythm) -->
+  <g>
+    <!-- Total Solved -->
+    <rect x="24" y="104" width="216" height="84" rx="14" fill="#0B1020" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="44" y="128" class="meta-label">TOTAL SOLVED</text>
+    <g clip-path="url(#clipAll-dark)">
+      <g class="count-reel-a">
+        <text x="44" y="168" class="stat-val">736</text>
+        <text x="44" y="212" class="stat-val">530</text>
+        <text x="44" y="256" class="stat-val">258</text>
+      </g>
+    </g>
+    <text x="222" y="166" text-anchor="end" class="stat-note">226 active</text>
+
+    <!-- Easy Ring -->
+    <rect x="256" y="104" width="216" height="84" rx="14" fill="#0B1020" stroke="#1E293B" stroke-width="1.2"/>
+    <g transform="translate(288 146) rotate(-90)">
+      <circle r="24" class="ring-track"/>
+      <circle r="24" stroke-dashoffset="63.1" class="ring-easy"/>
+    </g>
+    <text x="288" y="150" text-anchor="middle" class="ring-pct">58%</text>
+    <text x="320" y="128" class="meta-label">EASY</text>
+    <g clip-path="url(#clipEasy-dark)">
+      <g class="count-reel-b">
+        <text x="320" y="162" class="stat-sub-val">428</text>
+        <text x="320" y="206" class="stat-sub-val">308</text>
+        <text x="320" y="250" class="stat-sub-val">150</text>
+      </g>
+    </g>
+    <text x="454" y="162" text-anchor="end" class="stat-note">solved</text>
+
+    <!-- Medium Ring -->
+    <rect x="488" y="104" width="216" height="84" rx="14" fill="#0B1020" stroke="#1E293B" stroke-width="1.2"/>
+    <g transform="translate(520 146) rotate(-90)">
+      <circle r="24" class="ring-track"/>
+      <circle r="24" stroke-dashoffset="96.9" class="ring-med"/>
+    </g>
+    <text x="520" y="150" text-anchor="middle" class="ring-pct">36%</text>
+    <text x="552" y="128" class="meta-label">MEDIUM</text>
+    <g clip-path="url(#clipMed-dark)">
+      <g class="count-reel-c">
+        <text x="552" y="162" class="stat-sub-val">263</text>
+        <text x="552" y="206" class="stat-sub-val">189</text>
+        <text x="552" y="250" class="stat-sub-val">92</text>
+      </g>
+    </g>
+    <text x="686" y="162" text-anchor="end" class="stat-note">solved</text>
+
+    <!-- Hard Ring -->
+    <rect x="720" y="104" width="216" height="84" rx="14" fill="#0B1020" stroke="#1E293B" stroke-width="1.2"/>
+    <g transform="translate(752 146) rotate(-90)">
+      <circle r="24" class="ring-track"/>
+      <circle r="24" stroke-dashoffset="141.6" class="ring-hard"/>
+    </g>
+    <text x="752" y="150" text-anchor="middle" class="ring-pct">6%</text>
+    <text x="784" y="128" class="meta-label">HARD</text>
+    <g clip-path="url(#clipHard-dark)">
+      <g class="count-reel-d">
+        <text x="784" y="162" class="stat-sub-val">45</text>
+        <text x="784" y="206" class="stat-sub-val">32</text>
+        <text x="784" y="250" class="stat-sub-val">16</text>
+      </g>
+    </g>
+    <text x="918" y="162" text-anchor="end" class="stat-note">solved</text>
+  </g>
+
+  <!-- Activity Grid Container -->
+  <rect x="24" y="204" width="912" height="196" rx="16" fill="#0B1020" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Month & Weekday Labels -->
+  <text x="92" y="224" class="axis-label">Jan</text><text x="156" y="224" class="axis-label">Feb</text><text x="220" y="224" class="axis-label">Mar</text><text x="300" y="224" class="axis-label">Apr</text><text x="364" y="224" class="axis-label">May</text><text x="444" y="224" class="axis-label">Jun</text><text x="508" y="224" class="axis-label">Jul</text><text x="572" y="224" class="axis-label">Aug</text><text x="652" y="224" class="axis-label">Sep</text><text x="716" y="224" class="axis-label">Oct</text><text x="780" y="224" class="axis-label">Nov</text><text x="860" y="224" class="axis-label">Dec</text>
+  <text x="38" y="262" class="axis-label">Mon</text>
+  <text x="38" y="294" class="axis-label">Wed</text>
+  <text x="38" y="326" class="axis-label">Fri</text>
+
+  <!-- Heatmap Cells -->
+  <g>
+    <rect x="76" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:350ms"><title>2025-12-28: No submissions</title></rect>
+    <rect x="76" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:360ms"><title>2025-12-29: No submissions</title></rect>
+    <rect x="76" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:370ms"><title>2025-12-30: No submissions</title></rect>
+    <rect x="76" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:380ms"><title>2025-12-31: No submissions</title></rect>
+    <rect x="76" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:390ms"><title>2026-01-01: No submissions</title></rect>
+    <rect x="76" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:400ms"><title>2026-01-02: No submissions</title></rect>
+    <rect x="76" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:410ms"><title>2026-01-03: No submissions</title></rect>
+    <rect x="92" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:372ms"><title>2026-01-04: No submissions</title></rect>
+    <rect x="92" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:382ms"><title>2026-01-05: No submissions</title></rect>
+    <rect x="92" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:392ms"><title>2026-01-06: No submissions</title></rect>
+    <rect x="92" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:402ms"><title>2026-01-07: No submissions</title></rect>
+    <rect x="92" y="300" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:412ms"><title>2026-01-08: 5 submissions</title></rect>
+    <rect x="92" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:422ms"><title>2026-01-09: No submissions</title></rect>
+    <rect x="92" y="332" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:432ms"><title>2026-01-10: 9 submissions</title></rect>
+    <rect x="108" y="236" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:394ms"><title>2026-01-11: 3 submissions</title></rect>
+    <rect x="108" y="252" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:404ms"><title>2026-01-12: 8 submissions</title></rect>
+    <rect x="108" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:414ms"><title>2026-01-13: No submissions</title></rect>
+    <rect x="108" y="284" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:424ms"><title>2026-01-14: 3 submissions</title></rect>
+    <rect x="108" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:434ms"><title>2026-01-15: 1 submission</title></rect>
+    <rect x="108" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:444ms"><title>2026-01-16: No submissions</title></rect>
+    <rect x="108" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:454ms"><title>2026-01-17: No submissions</title></rect>
+    <rect x="124" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:416ms"><title>2026-01-18: No submissions</title></rect>
+    <rect x="124" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:426ms"><title>2026-01-19: No submissions</title></rect>
+    <rect x="124" y="268" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:436ms"><title>2026-01-20: 2 submissions</title></rect>
+    <rect x="124" y="284" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:446ms"><title>2026-01-21: 1 submission</title></rect>
+    <rect x="124" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:456ms"><title>2026-01-22: No submissions</title></rect>
+    <rect x="124" y="316" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:466ms"><title>2026-01-23: 8 submissions</title></rect>
+    <rect x="124" y="332" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:476ms"><title>2026-01-24: 4 submissions</title></rect>
+    <rect x="140" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:438ms"><title>2026-01-25: No submissions</title></rect>
+    <rect x="140" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:448ms"><title>2026-01-26: No submissions</title></rect>
+    <rect x="140" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:458ms"><title>2026-01-27: No submissions</title></rect>
+    <rect x="140" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:468ms"><title>2026-01-28: No submissions</title></rect>
+    <rect x="140" y="300" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:478ms"><title>2026-01-29: 10 submissions</title></rect>
+    <rect x="140" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:488ms"><title>2026-01-30: No submissions</title></rect>
+    <rect x="140" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:498ms"><title>2026-01-31: No submissions</title></rect>
+    <rect x="156" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:460ms"><title>2026-02-01: No submissions</title></rect>
+    <rect x="156" y="252" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:470ms"><title>2026-02-02: 8 submissions</title></rect>
+    <rect x="156" y="268" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:480ms"><title>2026-02-03: 12 submissions</title></rect>
+    <rect x="156" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:490ms"><title>2026-02-04: No submissions</title></rect>
+    <rect x="156" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:500ms"><title>2026-02-05: No submissions</title></rect>
+    <rect x="156" y="316" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:510ms"><title>2026-02-06: 23 submissions</title></rect>
+    <rect x="156" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:520ms"><title>2026-02-07: No submissions</title></rect>
+    <rect x="172" y="236" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:482ms"><title>2026-02-08: 1 submission</title></rect>
+    <rect x="172" y="252" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:492ms"><title>2026-02-09: 4 submissions</title></rect>
+    <rect x="172" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:502ms"><title>2026-02-10: No submissions</title></rect>
+    <rect x="172" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:512ms"><title>2026-02-11: No submissions</title></rect>
+    <rect x="172" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:522ms"><title>2026-02-12: No submissions</title></rect>
+    <rect x="172" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:532ms"><title>2026-02-13: No submissions</title></rect>
+    <rect x="172" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:542ms"><title>2026-02-14: No submissions</title></rect>
+    <rect x="188" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:504ms"><title>2026-02-15: No submissions</title></rect>
+    <rect x="188" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:514ms"><title>2026-02-16: No submissions</title></rect>
+    <rect x="188" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:524ms"><title>2026-02-17: No submissions</title></rect>
+    <rect x="188" y="284" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:534ms"><title>2026-02-18: 1 submission</title></rect>
+    <rect x="188" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:544ms"><title>2026-02-19: No submissions</title></rect>
+    <rect x="188" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:554ms"><title>2026-02-20: No submissions</title></rect>
+    <rect x="188" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:564ms"><title>2026-02-21: No submissions</title></rect>
+    <rect x="204" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:526ms"><title>2026-02-22: No submissions</title></rect>
+    <rect x="204" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:536ms"><title>2026-02-23: No submissions</title></rect>
+    <rect x="204" y="268" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:546ms"><title>2026-02-24: 4 submissions</title></rect>
+    <rect x="204" y="284" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:556ms"><title>2026-02-25: 3 submissions</title></rect>
+    <rect x="204" y="300" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:566ms"><title>2026-02-26: 7 submissions</title></rect>
+    <rect x="204" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:576ms"><title>2026-02-27: No submissions</title></rect>
+    <rect x="204" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:586ms"><title>2026-02-28: No submissions</title></rect>
+    <rect x="220" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:548ms"><title>2026-03-01: No submissions</title></rect>
+    <rect x="220" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:558ms"><title>2026-03-02: No submissions</title></rect>
+    <rect x="220" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:568ms"><title>2026-03-03: No submissions</title></rect>
+    <rect x="220" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:578ms"><title>2026-03-04: No submissions</title></rect>
+    <rect x="220" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:588ms"><title>2026-03-05: No submissions</title></rect>
+    <rect x="220" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:598ms"><title>2026-03-06: No submissions</title></rect>
+    <rect x="220" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:608ms"><title>2026-03-07: No submissions</title></rect>
+    <rect x="236" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:570ms"><title>2026-03-08: No submissions</title></rect>
+    <rect x="236" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:580ms"><title>2026-03-09: No submissions</title></rect>
+    <rect x="236" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:590ms"><title>2026-03-10: No submissions</title></rect>
+    <rect x="236" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:600ms"><title>2026-03-11: No submissions</title></rect>
+    <rect x="236" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:610ms"><title>2026-03-12: No submissions</title></rect>
+    <rect x="236" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:620ms"><title>2026-03-13: No submissions</title></rect>
+    <rect x="236" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:630ms"><title>2026-03-14: No submissions</title></rect>
+    <rect x="252" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:592ms"><title>2026-03-15: No submissions</title></rect>
+    <rect x="252" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:602ms"><title>2026-03-16: No submissions</title></rect>
+    <rect x="252" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:612ms"><title>2026-03-17: No submissions</title></rect>
+    <rect x="252" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:622ms"><title>2026-03-18: No submissions</title></rect>
+    <rect x="252" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:632ms"><title>2026-03-19: No submissions</title></rect>
+    <rect x="252" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:642ms"><title>2026-03-20: No submissions</title></rect>
+    <rect x="252" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:652ms"><title>2026-03-21: No submissions</title></rect>
+    <rect x="268" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:614ms"><title>2026-03-22: No submissions</title></rect>
+    <rect x="268" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:624ms"><title>2026-03-23: No submissions</title></rect>
+    <rect x="268" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:634ms"><title>2026-03-24: No submissions</title></rect>
+    <rect x="268" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:644ms"><title>2026-03-25: No submissions</title></rect>
+    <rect x="268" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:654ms"><title>2026-03-26: No submissions</title></rect>
+    <rect x="268" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:664ms"><title>2026-03-27: No submissions</title></rect>
+    <rect x="268" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:674ms"><title>2026-03-28: No submissions</title></rect>
+    <rect x="284" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:636ms"><title>2026-03-29: No submissions</title></rect>
+    <rect x="284" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:646ms"><title>2026-03-30: No submissions</title></rect>
+    <rect x="284" y="268" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:656ms"><title>2026-03-31: 2 submissions</title></rect>
+    <rect x="284" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:666ms"><title>2026-04-01: No submissions</title></rect>
+    <rect x="284" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:676ms"><title>2026-04-02: 1 submission</title></rect>
+    <rect x="284" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:686ms"><title>2026-04-03: No submissions</title></rect>
+    <rect x="284" y="332" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:696ms"><title>2026-04-04: 1 submission</title></rect>
+    <rect x="300" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:658ms"><title>2026-04-05: No submissions</title></rect>
+    <rect x="300" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:668ms"><title>2026-04-06: No submissions</title></rect>
+    <rect x="300" y="268" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:678ms"><title>2026-04-07: 1 submission</title></rect>
+    <rect x="300" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:688ms"><title>2026-04-08: No submissions</title></rect>
+    <rect x="300" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:698ms"><title>2026-04-09: 1 submission</title></rect>
+    <rect x="300" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:708ms"><title>2026-04-10: No submissions</title></rect>
+    <rect x="300" y="332" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:718ms"><title>2026-04-11: 1 submission</title></rect>
+    <rect x="316" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:680ms"><title>2026-04-12: No submissions</title></rect>
+    <rect x="316" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:690ms"><title>2026-04-13: No submissions</title></rect>
+    <rect x="316" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:700ms"><title>2026-04-14: No submissions</title></rect>
+    <rect x="316" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:710ms"><title>2026-04-15: No submissions</title></rect>
+    <rect x="316" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:720ms"><title>2026-04-16: No submissions</title></rect>
+    <rect x="316" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:730ms"><title>2026-04-17: No submissions</title></rect>
+    <rect x="316" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:740ms"><title>2026-04-18: No submissions</title></rect>
+    <rect x="332" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:702ms"><title>2026-04-19: No submissions</title></rect>
+    <rect x="332" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:712ms"><title>2026-04-20: No submissions</title></rect>
+    <rect x="332" y="268" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:722ms"><title>2026-04-21: 2 submissions</title></rect>
+    <rect x="332" y="284" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:732ms"><title>2026-04-22: 11 submissions</title></rect>
+    <rect x="332" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:742ms"><title>2026-04-23: No submissions</title></rect>
+    <rect x="332" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:752ms"><title>2026-04-24: No submissions</title></rect>
+    <rect x="332" y="332" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:762ms"><title>2026-04-25: 11 submissions</title></rect>
+    <rect x="348" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:724ms"><title>2026-04-26: No submissions</title></rect>
+    <rect x="348" y="252" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:734ms"><title>2026-04-27: 3 submissions</title></rect>
+    <rect x="348" y="268" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:744ms"><title>2026-04-28: 4 submissions</title></rect>
+    <rect x="348" y="284" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:754ms"><title>2026-04-29: 7 submissions</title></rect>
+    <rect x="348" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:764ms"><title>2026-04-30: No submissions</title></rect>
+    <rect x="348" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:774ms"><title>2026-05-01: No submissions</title></rect>
+    <rect x="348" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:784ms"><title>2026-05-02: No submissions</title></rect>
+    <rect x="364" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:746ms"><title>2026-05-03: No submissions</title></rect>
+    <rect x="364" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:756ms"><title>2026-05-04: No submissions</title></rect>
+    <rect x="364" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:766ms"><title>2026-05-05: No submissions</title></rect>
+    <rect x="364" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:776ms"><title>2026-05-06: No submissions</title></rect>
+    <rect x="364" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:786ms"><title>2026-05-07: No submissions</title></rect>
+    <rect x="364" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:796ms"><title>2026-05-08: No submissions</title></rect>
+    <rect x="364" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:806ms"><title>2026-05-09: No submissions</title></rect>
+    <rect x="380" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:768ms"><title>2026-05-10: No submissions</title></rect>
+    <rect x="380" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:778ms"><title>2026-05-11: No submissions</title></rect>
+    <rect x="380" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:788ms"><title>2026-05-12: No submissions</title></rect>
+    <rect x="380" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:798ms"><title>2026-05-13: No submissions</title></rect>
+    <rect x="380" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:808ms"><title>2026-05-14: No submissions</title></rect>
+    <rect x="380" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:818ms"><title>2026-05-15: No submissions</title></rect>
+    <rect x="380" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:828ms"><title>2026-05-16: No submissions</title></rect>
+    <rect x="396" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:790ms"><title>2026-05-17: No submissions</title></rect>
+    <rect x="396" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:800ms"><title>2026-05-18: No submissions</title></rect>
+    <rect x="396" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:810ms"><title>2026-05-19: No submissions</title></rect>
+    <rect x="396" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:820ms"><title>2026-05-20: No submissions</title></rect>
+    <rect x="396" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:830ms"><title>2026-05-21: No submissions</title></rect>
+    <rect x="396" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:840ms"><title>2026-05-22: No submissions</title></rect>
+    <rect x="396" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:850ms"><title>2026-05-23: No submissions</title></rect>
+    <rect x="412" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:812ms"><title>2026-05-24: No submissions</title></rect>
+    <rect x="412" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:822ms"><title>2026-05-25: No submissions</title></rect>
+    <rect x="412" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:832ms"><title>2026-05-26: No submissions</title></rect>
+    <rect x="412" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:842ms"><title>2026-05-27: No submissions</title></rect>
+    <rect x="412" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:852ms"><title>2026-05-28: No submissions</title></rect>
+    <rect x="412" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:862ms"><title>2026-05-29: No submissions</title></rect>
+    <rect x="412" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:872ms"><title>2026-05-30: No submissions</title></rect>
+    <rect x="428" y="236" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:834ms"><title>2026-05-31: 5 submissions</title></rect>
+    <rect x="428" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:844ms"><title>2026-06-01: No submissions</title></rect>
+    <rect x="428" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:854ms"><title>2026-06-02: No submissions</title></rect>
+    <rect x="428" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:864ms"><title>2026-06-03: No submissions</title></rect>
+    <rect x="428" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:874ms"><title>2026-06-04: No submissions</title></rect>
+    <rect x="428" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:884ms"><title>2026-06-05: No submissions</title></rect>
+    <rect x="428" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:894ms"><title>2026-06-06: No submissions</title></rect>
+    <rect x="444" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:856ms"><title>2026-06-07: No submissions</title></rect>
+    <rect x="444" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:866ms"><title>2026-06-08: No submissions</title></rect>
+    <rect x="444" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:876ms"><title>2026-06-09: No submissions</title></rect>
+    <rect x="444" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:886ms"><title>2026-06-10: No submissions</title></rect>
+    <rect x="444" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:896ms"><title>2026-06-11: No submissions</title></rect>
+    <rect x="444" y="316" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:906ms"><title>2026-06-12: 8 submissions</title></rect>
+    <rect x="444" y="332" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:916ms"><title>2026-06-13: 17 submissions</title></rect>
+    <rect x="460" y="236" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:878ms"><title>2026-06-14: 11 submissions</title></rect>
+    <rect x="460" y="252" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:888ms"><title>2026-06-15: 18 submissions</title></rect>
+    <rect x="460" y="268" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:898ms"><title>2026-06-16: 9 submissions</title></rect>
+    <rect x="460" y="284" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:908ms"><title>2026-06-17: 11 submissions</title></rect>
+    <rect x="460" y="300" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:918ms"><title>2026-06-18: 21 submissions</title></rect>
+    <rect x="460" y="316" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:928ms"><title>2026-06-19: 3 submissions</title></rect>
+    <rect x="460" y="332" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:938ms"><title>2026-06-20: 9 submissions</title></rect>
+    <rect x="476" y="236" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:900ms"><title>2026-06-21: 38 submissions</title></rect>
+    <rect x="476" y="252" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:910ms"><title>2026-06-22: 10 submissions</title></rect>
+    <rect x="476" y="268" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:920ms"><title>2026-06-23: 1 submission</title></rect>
+    <rect x="476" y="284" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:930ms"><title>2026-06-24: 5 submissions</title></rect>
+    <rect x="476" y="300" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:940ms"><title>2026-06-25: 19 submissions</title></rect>
+    <rect x="476" y="316" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:950ms"><title>2026-06-26: 15 submissions</title></rect>
+    <rect x="476" y="332" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:960ms"><title>2026-06-27: 7 submissions</title></rect>
+    <rect x="492" y="236" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:922ms"><title>2026-06-28: 20 submissions</title></rect>
+    <rect x="492" y="252" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:932ms"><title>2026-06-29: 12 submissions</title></rect>
+    <rect x="492" y="268" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:942ms"><title>2026-06-30: 8 submissions</title></rect>
+    <rect x="492" y="284" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:952ms"><title>2026-07-01: 32 submissions</title></rect>
+    <rect x="492" y="300" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:962ms"><title>2026-07-02: 32 submissions</title></rect>
+    <rect x="492" y="316" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:972ms"><title>2026-07-03: 20 submissions</title></rect>
+    <rect x="492" y="332" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:982ms"><title>2026-07-04: 18 submissions</title></rect>
+    <rect x="508" y="236" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:944ms"><title>2026-07-05: 10 submissions</title></rect>
+    <rect x="508" y="252" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:954ms"><title>2026-07-06: 15 submissions</title></rect>
+    <rect x="508" y="268" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:964ms"><title>2026-07-07: 1 submission</title></rect>
+    <rect x="508" y="284" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:974ms"><title>2026-07-08: 12 submissions</title></rect>
+    <rect x="508" y="300" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:984ms"><title>2026-07-09: 7 submissions</title></rect>
+    <rect x="508" y="316" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:994ms"><title>2026-07-10: 11 submissions</title></rect>
+    <rect x="508" y="332" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1004ms"><title>2026-07-11: 14 submissions</title></rect>
+    <rect x="524" y="236" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:966ms"><title>2026-07-12: 19 submissions</title></rect>
+    <rect x="524" y="252" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:976ms"><title>2026-07-13: 13 submissions</title></rect>
+    <rect x="524" y="268" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:986ms"><title>2026-07-14: 15 submissions</title></rect>
+    <rect x="524" y="284" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:996ms"><title>2026-07-15: 5 submissions</title></rect>
+    <rect x="524" y="300" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1006ms"><title>2026-07-16: 9 submissions</title></rect>
+    <rect x="524" y="316" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1016ms"><title>2026-07-17: 6 submissions</title></rect>
+    <rect x="524" y="332" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1026ms"><title>2026-07-18: 7 submissions</title></rect>
+    <rect x="540" y="236" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:988ms"><title>2026-07-19: 4 submissions</title></rect>
+    <rect x="540" y="252" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:998ms"><title>2026-07-20: 7 submissions</title></rect>
+    <rect x="540" y="268" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1008ms"><title>2026-07-21: 1 submission</title></rect>
+    <rect x="540" y="284" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1018ms"><title>2026-07-22: 1 submission</title></rect>
+    <rect x="540" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1028ms"><title>2026-07-23: 1 submission</title></rect>
+    <rect x="540" y="316" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1038ms"><title>2026-07-24: 3 submissions</title></rect>
+    <rect x="540" y="332" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1048ms"><title>2026-07-25: 1 submission</title></rect>
+    <rect x="556" y="236" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1010ms"><title>2026-07-26: 1 submission</title></rect>
+    <rect x="556" y="252" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1020ms"><title>2026-07-27: 1 submission</title></rect>
+    <rect x="556" y="268" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1030ms"><title>2026-07-28: 1 submission</title></rect>
+    <rect x="556" y="284" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1040ms"><title>2026-07-29: 1 submission</title></rect>
+    <rect x="556" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1050ms"><title>2026-07-30: 1 submission</title></rect>
+    <rect x="556" y="316" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1060ms"><title>2026-07-31: 1 submission</title></rect>
+    <rect x="556" y="332" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1070ms"><title>2026-08-01: 1 submission</title></rect>
+    <rect x="572" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:1032ms"><title>2026-08-02: No submissions</title></rect>
+    <rect x="572" y="252" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1042ms"><title>2026-08-03: 2 submissions</title></rect>
+    <rect x="572" y="268" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1052ms"><title>2026-08-04: 2 submissions</title></rect>
+    <rect x="572" y="284" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1062ms"><title>2026-08-05: 2 submissions</title></rect>
+    <rect x="572" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:1072ms"><title>2026-08-06: No submissions</title></rect>
+    <rect x="572" y="316" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1082ms"><title>2026-08-07: 1 submission</title></rect>
+    <rect x="572" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:1092ms"><title>2026-08-08: No submissions</title></rect>
+    <rect x="588" y="236" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:1054ms"><title>2026-08-09: No submissions</title></rect>
+    <rect x="588" y="252" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:1064ms"><title>2026-08-10: No submissions</title></rect>
+    <rect x="588" y="268" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:1074ms"><title>2026-08-11: No submissions</title></rect>
+    <rect x="588" y="284" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:1084ms"><title>2026-08-12: No submissions</title></rect>
+    <rect x="588" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1094ms"><title>2026-08-13: 1 submission</title></rect>
+    <rect x="588" y="316" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1104ms"><title>2026-08-14: 1 submission</title></rect>
+    <rect x="588" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:1114ms"><title>2026-08-15: No submissions</title></rect>
+    <rect x="604" y="236" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1076ms"><title>2026-08-16: 1 submission</title></rect>
+    <rect x="604" y="252" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1086ms"><title>2026-08-17: 2 submissions</title></rect>
+    <rect x="604" y="268" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1096ms"><title>2026-08-18: 1 submission</title></rect>
+    <rect x="604" y="284" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1106ms"><title>2026-08-19: 1 submission</title></rect>
+    <rect x="604" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1116ms"><title>2026-08-20: 1 submission</title></rect>
+    <rect x="604" y="316" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1126ms"><title>2026-08-21: 2 submissions</title></rect>
+    <rect x="604" y="332" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:1136ms"><title>2026-08-22: No submissions</title></rect>
+    <rect x="620" y="236" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1098ms"><title>2026-08-23: 1 submission</title></rect>
+    <rect x="620" y="252" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1108ms"><title>2026-08-24: 1 submission</title></rect>
+    <rect x="620" y="268" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1118ms"><title>2026-08-25: 1 submission</title></rect>
+    <rect x="620" y="284" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1128ms"><title>2026-08-26: 1 submission</title></rect>
+    <rect x="620" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1138ms"><title>2026-08-27: 1 submission</title></rect>
+    <rect x="620" y="316" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1148ms"><title>2026-08-28: 2 submissions</title></rect>
+    <rect x="620" y="332" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1158ms"><title>2026-08-29: 1 submission</title></rect>
+    <rect x="636" y="236" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1120ms"><title>2026-08-30: 1 submission</title></rect>
+    <rect x="636" y="252" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1130ms"><title>2026-08-31: 1 submission</title></rect>
+    <rect x="636" y="268" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1140ms"><title>2026-09-01: 1 submission</title></rect>
+    <rect x="636" y="284" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1150ms"><title>2026-09-02: 5 submissions</title></rect>
+    <rect x="636" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1160ms"><title>2026-09-03: 1 submission</title></rect>
+    <rect x="636" y="316" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:1170ms"><title>2026-09-04: No submissions</title></rect>
+    <rect x="636" y="332" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1180ms"><title>2026-09-05: 1 submission</title></rect>
+    <rect x="652" y="236" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1142ms"><title>2026-09-06: 9 submissions</title></rect>
+    <rect x="652" y="252" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1152ms"><title>2026-09-07: 12 submissions</title></rect>
+    <rect x="652" y="268" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1162ms"><title>2026-09-08: 11 submissions</title></rect>
+    <rect x="652" y="284" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1172ms"><title>2026-09-09: 5 submissions</title></rect>
+    <rect x="652" y="300" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1182ms"><title>2026-09-10: 6 submissions</title></rect>
+    <rect x="652" y="316" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1192ms"><title>2026-09-11: 9 submissions</title></rect>
+    <rect x="652" y="332" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1202ms"><title>2026-09-12: 3 submissions</title></rect>
+    <rect x="668" y="236" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1164ms"><title>2026-09-13: 5 submissions</title></rect>
+    <rect x="668" y="252" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1174ms"><title>2026-09-14: 2 submissions</title></rect>
+    <rect x="668" y="268" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1184ms"><title>2026-09-15: 6 submissions</title></rect>
+    <rect x="668" y="284" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1194ms"><title>2026-09-16: 20 submissions</title></rect>
+    <rect x="668" y="300" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1204ms"><title>2026-09-17: 13 submissions</title></rect>
+    <rect x="668" y="316" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1214ms"><title>2026-09-18: 12 submissions</title></rect>
+    <rect x="668" y="332" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1224ms"><title>2026-09-19: 4 submissions</title></rect>
+    <rect x="684" y="236" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1186ms"><title>2026-09-20: 13 submissions</title></rect>
+    <rect x="684" y="252" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1196ms"><title>2026-09-21: 11 submissions</title></rect>
+    <rect x="684" y="268" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1206ms"><title>2026-09-22: 8 submissions</title></rect>
+    <rect x="684" y="284" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1216ms"><title>2026-09-23: 12 submissions</title></rect>
+    <rect x="684" y="300" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1226ms"><title>2026-09-24: 10 submissions</title></rect>
+    <rect x="684" y="316" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1236ms"><title>2026-09-25: 7 submissions</title></rect>
+    <rect x="684" y="332" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1246ms"><title>2026-09-26: 10 submissions</title></rect>
+    <rect x="700" y="236" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1208ms"><title>2026-09-27: 10 submissions</title></rect>
+    <rect x="700" y="252" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1218ms"><title>2026-09-28: 13 submissions</title></rect>
+    <rect x="700" y="268" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1228ms"><title>2026-09-29: 7 submissions</title></rect>
+    <rect x="700" y="284" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1238ms"><title>2026-09-30: 10 submissions</title></rect>
+    <rect x="700" y="300" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1248ms"><title>2026-10-01: 4 submissions</title></rect>
+    <rect x="700" y="316" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1258ms"><title>2026-10-02: 2 submissions</title></rect>
+    <rect x="700" y="332" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1268ms"><title>2026-10-03: 11 submissions</title></rect>
+    <rect x="716" y="236" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1230ms"><title>2026-10-04: 1 submission</title></rect>
+    <rect x="716" y="252" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1240ms"><title>2026-10-05: 8 submissions</title></rect>
+    <rect x="716" y="268" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1250ms"><title>2026-10-06: 2 submissions</title></rect>
+    <rect x="716" y="284" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1260ms"><title>2026-10-07: 1 submission</title></rect>
+    <rect x="716" y="300" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1270ms"><title>2026-10-08: 16 submissions</title></rect>
+    <rect x="716" y="316" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1280ms"><title>2026-10-09: 22 submissions</title></rect>
+    <rect x="716" y="332" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1290ms"><title>2026-10-10: 5 submissions</title></rect>
+    <rect x="732" y="236" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1252ms"><title>2026-10-11: 1 submission</title></rect>
+    <rect x="732" y="252" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1262ms"><title>2026-10-12: 1 submission</title></rect>
+    <rect x="732" y="268" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1272ms"><title>2026-10-13: 2 submissions</title></rect>
+    <rect x="732" y="284" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1282ms"><title>2026-10-14: 14 submissions</title></rect>
+    <rect x="732" y="300" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1292ms"><title>2026-10-15: 10 submissions</title></rect>
+    <rect x="732" y="316" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1302ms"><title>2026-10-16: 9 submissions</title></rect>
+    <rect x="732" y="332" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1312ms"><title>2026-10-17: 15 submissions</title></rect>
+    <rect x="748" y="236" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1274ms"><title>2026-10-18: 17 submissions</title></rect>
+    <rect x="748" y="252" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1284ms"><title>2026-10-19: 11 submissions</title></rect>
+    <rect x="748" y="268" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1294ms"><title>2026-10-20: 1 submission</title></rect>
+    <rect x="748" y="284" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1304ms"><title>2026-10-21: 1 submission</title></rect>
+    <rect x="748" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1314ms"><title>2026-10-22: 1 submission</title></rect>
+    <rect x="748" y="316" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1324ms"><title>2026-10-23: 1 submission</title></rect>
+    <rect x="748" y="332" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1334ms"><title>2026-10-24: 1 submission</title></rect>
+    <rect x="764" y="236" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1296ms"><title>2026-10-25: 2 submissions</title></rect>
+    <rect x="764" y="252" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1306ms"><title>2026-10-26: 7 submissions</title></rect>
+    <rect x="764" y="268" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1316ms"><title>2026-10-27: 6 submissions</title></rect>
+    <rect x="764" y="284" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1326ms"><title>2026-10-28: 5 submissions</title></rect>
+    <rect x="764" y="300" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1336ms"><title>2026-10-29: 4 submissions</title></rect>
+    <rect x="764" y="316" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1346ms"><title>2026-10-30: 1 submission</title></rect>
+    <rect x="764" y="332" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1356ms"><title>2026-10-31: 4 submissions</title></rect>
+    <rect x="780" y="236" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1318ms"><title>2026-11-01: 12 submissions</title></rect>
+    <rect x="780" y="252" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1328ms"><title>2026-11-02: 1 submission</title></rect>
+    <rect x="780" y="268" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1338ms"><title>2026-11-03: 1 submission</title></rect>
+    <rect x="780" y="284" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1348ms"><title>2026-11-04: 1 submission</title></rect>
+    <rect x="780" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1358ms"><title>2026-11-05: 1 submission</title></rect>
+    <rect x="780" y="316" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1368ms"><title>2026-11-06: 1 submission</title></rect>
+    <rect x="780" y="332" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1378ms"><title>2026-11-07: 2 submissions</title></rect>
+    <rect x="796" y="236" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1340ms"><title>2026-11-08: 1 submission</title></rect>
+    <rect x="796" y="252" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1350ms"><title>2026-11-09: 1 submission</title></rect>
+    <rect x="796" y="268" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1360ms"><title>2026-11-10: 1 submission</title></rect>
+    <rect x="796" y="284" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1370ms"><title>2026-11-11: 1 submission</title></rect>
+    <rect x="796" y="300" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8" class="cell" style="animation-delay:1380ms"><title>2026-11-12: No submissions</title></rect>
+    <rect x="796" y="316" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1390ms"><title>2026-11-13: 1 submission</title></rect>
+    <rect x="796" y="332" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1400ms"><title>2026-11-14: 1 submission</title></rect>
+    <rect x="812" y="236" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1362ms"><title>2026-11-15: 1 submission</title></rect>
+    <rect x="812" y="252" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1372ms"><title>2026-11-16: 1 submission</title></rect>
+    <rect x="812" y="268" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1382ms"><title>2026-11-17: 4 submissions</title></rect>
+    <rect x="812" y="284" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1392ms"><title>2026-11-18: 14 submissions</title></rect>
+    <rect x="812" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1402ms"><title>2026-11-19: 1 submission</title></rect>
+    <rect x="812" y="316" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1412ms"><title>2026-11-20: 1 submission</title></rect>
+    <rect x="812" y="332" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1422ms"><title>2026-11-21: 1 submission</title></rect>
+    <rect x="828" y="236" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1384ms"><title>2026-11-22: 1 submission</title></rect>
+    <rect x="828" y="252" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1394ms"><title>2026-11-23: 1 submission</title></rect>
+    <rect x="828" y="268" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1404ms"><title>2026-11-24: 2 submissions</title></rect>
+    <rect x="828" y="284" width="12" height="12" rx="2.4" fill="#00F5D4" class="cell" style="animation-delay:1414ms"><title>2026-11-25: 13 submissions</title></rect>
+    <rect x="828" y="300" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1424ms"><title>2026-11-26: 2 submissions</title></rect>
+    <rect x="828" y="316" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1434ms"><title>2026-11-27: 7 submissions</title></rect>
+    <rect x="828" y="332" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1444ms"><title>2026-11-28: 4 submissions</title></rect>
+    <rect x="844" y="236" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1406ms"><title>2026-11-29: 3 submissions</title></rect>
+    <rect x="844" y="252" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1416ms"><title>2026-11-30: 1 submission</title></rect>
+    <rect x="844" y="268" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1426ms"><title>2026-12-01: 1 submission</title></rect>
+    <rect x="844" y="284" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1436ms"><title>2026-12-02: 1 submission</title></rect>
+    <rect x="844" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1446ms"><title>2026-12-03: 1 submission</title></rect>
+    <rect x="844" y="316" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1456ms"><title>2026-12-04: 8 submissions</title></rect>
+    <rect x="844" y="332" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1466ms"><title>2026-12-05: 1 submission</title></rect>
+    <rect x="860" y="236" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1428ms"><title>2026-12-06: 1 submission</title></rect>
+    <rect x="860" y="252" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1438ms"><title>2026-12-07: 1 submission</title></rect>
+    <rect x="860" y="268" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1448ms"><title>2026-12-08: 5 submissions</title></rect>
+    <rect x="860" y="284" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1458ms"><title>2026-12-09: 1 submission</title></rect>
+    <rect x="860" y="300" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1468ms"><title>2026-12-10: 6 submissions</title></rect>
+    <rect x="860" y="316" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1478ms"><title>2026-12-11: 2 submissions</title></rect>
+    <rect x="860" y="332" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1488ms"><title>2026-12-12: 2 submissions</title></rect>
+    <rect x="876" y="236" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1450ms"><title>2026-12-13: 2 submissions</title></rect>
+    <rect x="876" y="252" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1460ms"><title>2026-12-14: 3 submissions</title></rect>
+    <rect x="876" y="268" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1470ms"><title>2026-12-15: 2 submissions</title></rect>
+    <rect x="876" y="284" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1480ms"><title>2026-12-16: 3 submissions</title></rect>
+    <rect x="876" y="300" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1490ms"><title>2026-12-17: 2 submissions</title></rect>
+    <rect x="876" y="316" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1500ms"><title>2026-12-18: 2 submissions</title></rect>
+    <rect x="876" y="332" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1510ms"><title>2026-12-19: 2 submissions</title></rect>
+    <rect x="892" y="236" width="12" height="12" rx="2.4" fill="#00C2FF" class="cell" style="animation-delay:1472ms"><title>2026-12-20: 2 submissions</title></rect>
+    <rect x="892" y="252" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1482ms"><title>2026-12-21: 1 submission</title></rect>
+    <rect x="892" y="268" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1492ms"><title>2026-12-22: 1 submission</title></rect>
+    <rect x="892" y="284" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1502ms"><title>2026-12-23: 1 submission</title></rect>
+    <rect x="892" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1512ms"><title>2026-12-24: 1 submission</title></rect>
+    <rect x="892" y="316" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1522ms"><title>2026-12-25: 1 submission</title></rect>
+    <rect x="892" y="332" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1532ms"><title>2026-12-26: 1 submission</title></rect>
+    <rect x="908" y="236" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1494ms"><title>2026-12-27: 1 submission</title></rect>
+    <rect x="908" y="252" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1504ms"><title>2026-12-28: 1 submission</title></rect>
+    <rect x="908" y="268" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1514ms"><title>2026-12-29: 1 submission</title></rect>
+    <rect x="908" y="284" width="12" height="12" rx="2.4" fill="#8B5CF6" class="cell" style="animation-delay:1524ms"><title>2026-12-30: 8 submissions</title></rect>
+    <rect x="908" y="300" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1534ms"><title>2026-12-31: 1 submission</title></rect>
+    <rect x="908" y="316" width="12" height="12" rx="2.4" fill="#0E4D6E" class="cell" style="animation-delay:1544ms"><title>2027-01-01: 1 submission</title></rect>
+    <rect x="155" y="315" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="443" y="331" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="459" y="251" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="459" y="299" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="475" y="235" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="475" y="299" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="475" y="315" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="491" y="235" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="491" y="283" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="491" y="299" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="491" y="315" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="491" y="331" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="507" y="251" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="507" y="331" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="523" y="235" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="523" y="251" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="523" y="267" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="667" y="283" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="667" y="299" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="683" y="235" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="699" y="251" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="715" y="299" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="715" y="315" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="731" y="283" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="731" y="331" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="747" y="235" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="811" y="283" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="827" y="283" width="14" height="14" rx="3.2" fill="none" stroke="#00F5D4" stroke-width="1.3" class="hot-halo"/>
+    <rect x="906" y="314" width="16" height="16" rx="3.8" fill="none" stroke="#FFFFFF" stroke-width="1.8" class="today-ring"/>
+  </g>
+
+  <!-- Idle Shimmer Sweep -->
+  <g clip-path="url(#gridClip-dark)">
+    <rect x="0" y="228" width="180" height="128" fill="url(#shimmerGrad-dark)" transform="skewX(-18)" class="shimmer-sweep"/>
+  </g>
+
+  <!-- Footer Metadata & Legend -->
+  <text x="40" y="382" class="axis-label">Updated 2027-01-01 UTC</text>
+  <g transform="translate(564 371)">
+    <rect x="0" y="0" width="12" height="12" rx="3" fill="none" stroke="#00F5D4" stroke-width="1.4"/>
+    <text x="18" y="10" class="axis-label">Top 10%</text>
+    <rect x="82" y="0" width="12" height="12" rx="3" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+    <text x="100" y="10" class="axis-label">Today</text>
+    <text x="164" y="10" class="axis-label">Less</text>
+    <rect x="198" y="0" width="12" height="12" rx="2.4" fill="#111827" stroke="#1E293B" stroke-width="0.8"/>
+    <rect x="214" y="0" width="12" height="12" rx="2.4" fill="#0E4D6E"/>
+    <rect x="230" y="0" width="12" height="12" rx="2.4" fill="#00C2FF"/>
+    <rect x="246" y="0" width="12" height="12" rx="2.4" fill="#8B5CF6"/>
+    <rect x="262" y="0" width="12" height="12" rx="2.4" fill="#00F5D4"/>
+    <text x="282" y="10" class="axis-label">More</text>
+  </g>
+</svg>
