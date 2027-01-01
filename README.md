@@ -256,9 +256,6 @@ Star ⭐ the repos if they helped you!
 </p>
 
 <p align="center">
-  <a href="./.github/CODE_OF_CONDUCT.md">Code of Conduct</a> ·
-  <a href="./.github/CONTRIBUTING.md">Contributing</a> ·
-  <a href="./.github/SECURITY.md">Security</a> ·
   <a href="./docs/README.md">Docs</a> ·
   <a href="./docs/pages/COLLAB.md">Collaboration</a> ·
   <a href="./docs/meta/ROADMAP.md">Roadmap</a> ·

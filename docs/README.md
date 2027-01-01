@@ -52,11 +52,8 @@ GitHub Actions remains the full remote link checker for badges, external URLs, a
 | [`assets/svg/navigation/`](./assets/svg/navigation/) | Navigation buttons used across docs pages. |
 | [`easter-eggs/`](./easter-eggs/) | Hidden/easter-egg content. |
 
-## Root And GitHub Files
+## Root Files
 
-The profile README stays at the repository root. GitHub-recognized community files live under `.github/` to keep the root cleaner while preserving GitHub conventions:
+The profile README stays at the repository root:
 
 - [`../README.md`](../README.md)
-- [`../.github/CONTRIBUTING.md`](../.github/CONTRIBUTING.md)
-- [`../.github/CODE_OF_CONDUCT.md`](../.github/CODE_OF_CONDUCT.md)
-- [`../.github/SECURITY.md`](../.github/SECURITY.md)
