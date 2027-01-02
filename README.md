@@ -32,7 +32,7 @@
 
 
 <p align="center">
-  <img src="./docs/assets/svg/system/start_here_control_surface.svg" width="92%" alt="Start Here control surface linking the README to projects, algorithm lab, and collaboration path" />
+  <img src="./docs/assets/svg/system/start_here_control_surface.svg" width="92%" alt="Applied AI and Systems overview linking to Projects, Algo Lab, and Collaboration" />
 </p>
 
 <p align="center">

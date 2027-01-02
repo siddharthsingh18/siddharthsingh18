@@ -1,6 +1,6 @@
 <svg width="1100" height="320" viewBox="0 0 1100 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Start Here Control Surface</title>
-  <desc id="desc">A README control surface with primary routes to projects, algorithm lab, and collaboration page for Siddharth Singh.</desc>
+  <title id="title">Applied AI and Systems Overview</title>
+  <desc id="desc">Navigation overview for Siddharth Singh linking to engineering projects, algorithm lab, and internship collaboration.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1100" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#020617"/>
@@ -37,13 +37,14 @@
       <circle cx="6" cy="7" r="1" fill="#67e8f9" opacity="0.12"/>
     </pattern>
     <style>
-      .eyebrow{font:800 12px 'Segoe UI',Arial,sans-serif;letter-spacing:4px;fill:#67e8f9}
-      .titleText{font:900 42px 'Segoe UI',Arial,sans-serif;fill:#f8fafc;letter-spacing:0}
-      .subtitle{font:650 15px 'Segoe UI',Arial,sans-serif;fill:#94a3b8}
-      .buttonTitle{font:900 19px 'Segoe UI',Arial,sans-serif;fill:#f8fafc}
-      .buttonMeta{font:800 9px 'Segoe UI',Arial,sans-serif;letter-spacing:2.4px;fill:#67e8f9}
-      .buttonText{font:650 11px 'Segoe UI',Arial,sans-serif;fill:#cbd5e1}
-      .terminal{font:800 12px 'Cascadia Mono',Consolas,monospace;fill:#bbf7d0}
+      .eyebrow{font:800 12px 'Segoe UI',Arial,sans-serif;letter-spacing:3.6px;fill:#67e8f9}
+      .titleText{font:900 40px 'Segoe UI',Arial,sans-serif;fill:#f8fafc;letter-spacing:0.4px}
+      .subtitle{font:600 14.5px 'Segoe UI',Arial,sans-serif;fill:#94a3b8}
+      .buttonTitle{font:800 20px 'Segoe UI',Arial,sans-serif;fill:#f8fafc}
+      .buttonMeta{font:800 9.5px 'Segoe UI',Arial,sans-serif;letter-spacing:2.2px;fill:#67e8f9}
+      .buttonText{font:600 12px 'Segoe UI',Arial,sans-serif;fill:#cbd5e1}
+      .terminal{font:700 11.5px 'Cascadia Mono',Consolas,monospace;fill:#bbf7d0}
+      .terminalSub{font:650 11.5px 'Cascadia Mono',Consolas,monospace;fill:#67e8f9}
     </style>
   </defs>
 
@@ -56,49 +57,52 @@
     <animate attributeName="opacity" values="0.72;0.92;0.72" dur="12s" repeatCount="indefinite"/>
   </rect>
 
-  <g transform="translate(70 62)">
-    <text x="0" y="0" class="eyebrow">START HERE</text>
-    <text x="0" y="48" class="titleText">README CONTROL SURFACE</text>
-    <text x="0" y="80" class="subtitle">First route into the profile system: engineering projects, algorithm lab, and internship fit.</text>
+  <g transform="translate(64 60)">
+    <text x="0" y="0" class="eyebrow">ENGINEERING OVERVIEW</text>
+    <text x="0" y="46" class="titleText">APPLIED AI &amp; SYSTEMS</text>
+    <text x="0" y="78" class="subtitle">B.Tech CS (CGPA 8.32) · Ex-ML &amp; AI Intern @ Lois Consultancy · 2,164+ GitHub contribs</text>
   </g>
 
-  <g transform="translate(746 54)">
-    <rect x="0" y="0" width="282" height="76" rx="18" fill="#020617" fill-opacity="0.62" stroke="#1e3a8a" stroke-opacity="0.72"/>
-    <text x="20" y="30" font-size="11" class="terminal">&gt; SIDDHARTH SYSTEM ONLINE</text>
-    <text x="20" y="54" font-size="11" class="terminal">&gt; ROUTES: 03 ACTIVE</text>
+  <g transform="translate(734 48)">
+    <rect x="0" y="0" width="302" height="72" rx="16" fill="#020617" fill-opacity="0.68" stroke="#1e3a8a" stroke-opacity="0.72"/>
+    <circle cx="280" cy="24" r="4" fill="#22c55e" filter="url(#glow)">
+      <animate attributeName="r" values="3.5;4.5;3.5" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20" y="29" class="terminal">&gt; status: open to internships</text>
+    <text x="20" y="52" class="terminalSub">&gt; focus: AI/ML &amp; SWE roles</text>
   </g>
 
-  <path d="M126 210H974" stroke="url(#route)" stroke-width="3" stroke-linecap="round" stroke-dasharray="42 24" opacity="0.68" filter="url(#glow)">
+  <path d="M126 216H974" stroke="url(#route)" stroke-width="3" stroke-linecap="round" stroke-dasharray="42 24" opacity="0.68" filter="url(#glow)">
     <animate attributeName="stroke-dashoffset" from="0" to="-132" dur="20s" repeatCount="indefinite"/>
   </path>
 
-  <g transform="translate(86 178)">
-    <rect x="0" y="0" width="286" height="86" rx="18" fill="#020817" fill-opacity="0.86" stroke="#22d3ee" stroke-width="1.6"/>
-    <circle cx="34" cy="43" r="13" fill="#22d3ee" opacity="0.95" filter="url(#glow)">
+  <g transform="translate(86 170)">
+    <rect x="0" y="0" width="286" height="96" rx="18" fill="#020817" fill-opacity="0.88" stroke="#22d3ee" stroke-width="1.6"/>
+    <circle cx="34" cy="48" r="13" fill="#22d3ee" opacity="0.95" filter="url(#glow)">
       <animate attributeName="r" values="12;14;12" dur="9s" repeatCount="indefinite"/>
     </circle>
-    <text x="64" y="31" class="buttonMeta">ENGINEERING WORK</text>
+    <text x="64" y="29" class="buttonMeta">SYSTEMS &amp; EVALS</text>
     <text x="64" y="56" class="buttonTitle">Projects</text>
-    <text x="156" y="56" class="buttonText">LLM &amp; vision</text>
+    <text x="64" y="78" class="buttonText">LLM Gateways · YOLO · RAG</text>
   </g>
 
-  <g transform="translate(407 178)">
-    <rect x="0" y="0" width="286" height="86" rx="18" fill="#020817" fill-opacity="0.86" stroke="#a78bfa" stroke-width="1.6"/>
-    <circle cx="34" cy="43" r="13" fill="#a78bfa" opacity="0.95" filter="url(#glow)">
+  <g transform="translate(407 170)">
+    <rect x="0" y="0" width="286" height="96" rx="18" fill="#020817" fill-opacity="0.88" stroke="#a78bfa" stroke-width="1.6"/>
+    <circle cx="34" cy="48" r="13" fill="#a78bfa" opacity="0.95" filter="url(#glow)">
       <animate attributeName="r" values="12;14;12" dur="10s" begin="1s" repeatCount="indefinite"/>
     </circle>
-    <text x="64" y="31" class="buttonMeta">DSA &amp; CREDENTIALS</text>
+    <text x="64" y="29" class="buttonMeta">DSA &amp; CREDENTIALS</text>
     <text x="64" y="56" class="buttonTitle">Algo Lab</text>
-    <text x="164" y="56" class="buttonText">700+ LeetCode</text>
+    <text x="64" y="78" class="buttonText">700+ LeetCode · 16 Coursera</text>
   </g>
 
-  <g transform="translate(728 178)">
-    <rect x="0" y="0" width="286" height="86" rx="18" fill="#020817" fill-opacity="0.86" stroke="#22c55e" stroke-width="1.6"/>
-    <circle cx="34" cy="43" r="13" fill="#22c55e" opacity="0.95" filter="url(#glow)">
+  <g transform="translate(728 170)">
+    <rect x="0" y="0" width="286" height="96" rx="18" fill="#020817" fill-opacity="0.88" stroke="#22c55e" stroke-width="1.6"/>
+    <circle cx="34" cy="48" r="13" fill="#22c55e" opacity="0.95" filter="url(#glow)">
       <animate attributeName="r" values="12;14;12" dur="11s" begin="2s" repeatCount="indefinite"/>
     </circle>
-    <text x="64" y="31" class="buttonMeta">CONTACT VECTOR</text>
+    <text x="64" y="29" class="buttonMeta">WORK TOGETHER</text>
     <text x="64" y="56" class="buttonTitle">Collaboration</text>
-    <text x="214" y="56" class="buttonText">intern</text>
+    <text x="64" y="78" class="buttonText">Open to AI/ML &amp; SWE Roles</text>
   </g>
 </svg>
