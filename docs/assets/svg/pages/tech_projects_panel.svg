@@ -1,65 +1,217 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 650" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 650" width="500" height="650" role="img" aria-labelledby="title desc">
+  <title id="title">Projects Engineering Systems Panel</title>
+  <desc id="desc">Interactive navigation panel for Siddharth Singh's engineering projects: LLM Gateway (90% cost cut, 72 tests), Real-Time Accident Detection (26 FPS, 140 tests), and IFSI Phishing Guard (21% to 96% recall, 49 tests).</desc>
   <defs>
-    <radialGradient id="bg" cx="50%" cy="50%" r="75%">
-      <stop offset="0%" stop-color="#0b1220"/>
-      <stop offset="100%" stop-color="#020617"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="500" y2="650" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#071120"/>
+      <stop offset="100%" stop-color="#0b1024"/>
+    </linearGradient>
+
+    <linearGradient id="borderFlow" x1="0" y1="0" x2="500" y2="650" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.15"/>
+      <stop offset="30%" stop-color="#22d3ee" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#a78bfa" stop-opacity="0.9"/>
+      <stop offset="85%" stop-color="#22c55e" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="busFlow" x1="0" y1="150" x2="0" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+
+    <linearGradient id="barCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+
+    <linearGradient id="barViolet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+
+    <linearGradient id="barMint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+
+    <radialGradient id="topAura" cx="50%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="coreGrad" cx="50%" cy="45%" r="60%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="30%" stop-color="#67e8f9"/>
-      <stop offset="65%" stop-color="#8b5cf6"/>
-      <stop offset="100%" stop-color="#020617"/>
-    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#38bdf8" stroke-opacity="0.05" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#67e8f9" fill-opacity="0.16"/>
+    </pattern>
 
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
 
     <style>
-      .title {
-        font: 700 36px 'Segoe UI', Arial;
-        fill: #f8fafc;
-        letter-spacing: 2px;
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .pillTxt { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #67e8f9; letter-spacing: 1.5px; }
+      .title { font: 900 40px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #f8fafc; letter-spacing: 1.5px; }
+      .sub { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .cMeta { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.4px; }
+      .cMetric { font: 900 26px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; fill: #f8fafc; }
+      .cUnit { font: 700 13.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; fill: #cbd5e1; }
+      .cDetail { font: 600 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94a3b8; }
+      .chip { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #dbeafe; }
+      .cta { font: 800 15.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #f8fafc; letter-spacing: 1.4px; }
+
+      .frame-sweep { stroke-dasharray: 460 180; animation: borderOrbit 16s linear infinite; }
+      .status-pulse { animation: softPulse 6s ease-in-out infinite; }
+      .dot1 { animation: softPulse 6s ease-in-out infinite; }
+      .dot2 { animation: softPulse 6.5s ease-in-out 1.2s infinite; }
+      .dot3 { animation: softPulse 7s ease-in-out 2.4s infinite; }
+      .bar-a { animation: fillA 10s ease-in-out infinite; }
+      .bar-b { animation: fillB 11s ease-in-out infinite; }
+      .bar-c { animation: fillC 12s ease-in-out infinite; }
+      .cta-arrow { animation: nudge 6s ease-in-out infinite; }
+
+      @keyframes borderOrbit {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: -640; }
       }
-      .subtitle {
-        font: 500 16px 'Segoe UI', Arial;
-        fill: #94a3b8;
+      @keyframes softPulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
       }
-      .cta {
-        font: 600 14px 'Segoe UI', Arial;
-        fill: #22d3ee;
-        letter-spacing: 2px;
+      @keyframes fillA {
+        0%, 10% { width: 342px; }
+        16% { width: 48px; }
+        38%, 100% { width: 342px; }
+      }
+      @keyframes fillB {
+        0%, 10% { width: 312px; }
+        16% { width: 48px; }
+        40%, 100% { width: 312px; }
+      }
+      @keyframes fillC {
+        0%, 10% { width: 364px; }
+        16% { width: 78px; }
+        42%, 100% { width: 364px; }
+      }
+      @keyframes nudge {
+        0%, 70%, 100% { transform: translateX(0px); }
+        85% { transform: translateX(6px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .frame-sweep, .status-pulse, .dot1, .dot2, .dot3, .bar-a, .bar-b, .bar-c, .cta-arrow {
+          animation: none !important;
+        }
+        .bar-a { width: 342px !important; }
+        .bar-b { width: 312px !important; }
+        .bar-c { width: 364px !important; }
       }
     </style>
   </defs>
 
-  <!-- full background -->
-  <rect width="500" height="650" fill="url(#bg)"/>
+  <!-- Base Surface & Grid -->
+  <rect width="500" height="650" rx="26" fill="url(#bg)"/>
+  <rect width="500" height="650" rx="26" fill="url(#grid)"/>
+  <rect width="500" height="650" rx="26" fill="url(#topAura)"/>
 
-  <!-- core -->
-  <g transform="translate(250,260)">
-    <circle r="110" fill="url(#coreGrad)" filter="url(#glow)">
-      <animate attributeName="r" values="105;125;105" dur="4s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="45" fill="#ffffff" opacity="0.95"/>
+  <!-- Animated Outer Border -->
+  <rect x="4" y="4" width="492" height="642" rx="24" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="4" y="4" width="492" height="642" rx="24" fill="none" stroke="url(#borderFlow)" stroke-width="2.2" stroke-linecap="round" class="frame-sweep"/>
+
+  <!-- Top Pill & Title -->
+  <g transform="translate(36 30)">
+    <rect width="206" height="30" rx="15" fill="#081226" stroke="#22d3ee" stroke-opacity="0.4"/>
+    <circle cx="17" cy="15" r="4.5" fill="#22c55e" class="status-pulse" filter="url(#glow)"/>
+    <text x="31" y="19" class="pillTxt">03 SHIPPED SYSTEMS</text>
   </g>
 
-  <!-- lines -->
-  <line x1="40" y1="260" x2="180" y2="260" stroke="#1e293b" stroke-width="2"/>
-  <line x1="320" y1="260" x2="460" y2="260" stroke="#1e293b" stroke-width="2"/>
+  <text x="36" y="102" class="title">PROJECTS</text>
+  <text x="36" y="129" class="sub">Measured latency, cost &amp; recall benchmarks</text>
 
-  <!-- text -->
-  <text x="250" y="430" text-anchor="middle" class="title">
-    PROJECTS
-  </text>
+  <!-- Vertical Data Bus Connecting Cards 01 -> 02 -> 03 -->
+  <path d="M58 244V410" fill="none" stroke="#1e293b" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M58 244V410" fill="none" stroke="url(#busFlow)" stroke-width="2.5" stroke-opacity="0.7" stroke-dasharray="14 14">
+    <animate attributeName="stroke-dashoffset" from="0" to="-112" dur="10s" repeatCount="indefinite"/>
+  </path>
+  <circle r="4" fill="#22d3ee" filter="url(#glow)">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M58,244 L58,410"/>
+  </circle>
+  <circle r="3.5" fill="#a78bfa" filter="url(#glow)">
+    <animateMotion dur="6s" begin="3s" repeatCount="indefinite" path="M58,244 L58,410"/>
+  </circle>
 
-  <text x="250" y="470" text-anchor="middle" class="subtitle">
-    systems • experiments • research
-  </text>
+  <!-- Card 01: LLM Gateway -->
+  <g transform="translate(36 154)">
+    <rect width="428" height="102" rx="16" fill="#070e1e" fill-opacity="0.94" stroke="#22d3ee" stroke-opacity="0.48" stroke-width="1.5"/>
+    <circle cx="22" cy="24" r="5" fill="#22d3ee" class="dot1" filter="url(#glow)"/>
+    <text x="36" y="28" class="cMeta" fill="#22d3ee">01 / LLM GATEWAY</text>
+    <text x="408" y="28" text-anchor="end" class="cDetail">72 tests</text>
 
-  <text x="250" y="520" text-anchor="middle" class="cta">
-    ENTER →
-  </text>
+    <text x="22" y="61" class="cMetric" fill="#22d3ee">90%</text>
+    <text x="86" y="60" class="cUnit">cost cut</text>
+    <text x="408" y="60" text-anchor="end" class="cDetail">95.1% acc · Redis HNSW</text>
 
+    <rect x="22" y="76" width="384" height="8" rx="4" fill="#1e293b"/>
+    <rect x="22" y="76" width="342" height="8" rx="4" fill="url(#barCyan)" class="bar-a"/>
+  </g>
+
+  <!-- Card 02: Accident Detection -->
+  <g transform="translate(36 270)">
+    <rect width="428" height="102" rx="16" fill="#090c1f" fill-opacity="0.94" stroke="#a78bfa" stroke-opacity="0.48" stroke-width="1.5"/>
+    <circle cx="22" cy="24" r="5" fill="#a78bfa" class="dot2" filter="url(#glow)"/>
+    <text x="36" y="28" class="cMeta" fill="#a78bfa">02 / ACCIDENT VISION</text>
+    <text x="408" y="28" text-anchor="end" class="cDetail">140 tests</text>
+
+    <text x="22" y="61" class="cMetric" fill="#c4b5fd">26 FPS</text>
+    <text x="118" y="60" class="cUnit">Apple MPS</text>
+    <text x="408" y="60" text-anchor="end" class="cDetail">76.5→2.5/s UI · 29 MB</text>
+
+    <rect x="22" y="76" width="384" height="8" rx="4" fill="#1e293b"/>
+    <rect x="22" y="76" width="312" height="8" rx="4" fill="url(#barViolet)" class="bar-b"/>
+  </g>
+
+  <!-- Card 03: IFSI Phishing -->
+  <g transform="translate(36 386)">
+    <rect width="428" height="102" rx="16" fill="#06141d" fill-opacity="0.94" stroke="#22c55e" stroke-opacity="0.48" stroke-width="1.5"/>
+    <circle cx="22" cy="24" r="5" fill="#22c55e" class="dot3" filter="url(#glow)"/>
+    <text x="36" y="28" class="cMeta" fill="#34d399">03 / IFSI PHISHING GUARD</text>
+    <text x="408" y="28" text-anchor="end" class="cDetail">49 tests</text>
+
+    <text x="22" y="61" class="cMetric" fill="#34d399">21% → 96%</text>
+    <text x="408" y="60" text-anchor="end" class="cDetail">recall · FAISS + Ollama</text>
+
+    <rect x="22" y="76" width="384" height="8" rx="4" fill="#1e293b"/>
+    <rect x="22" y="76" width="364" height="8" rx="4" fill="url(#barMint)" class="bar-c"/>
+  </g>
+
+  <!-- Summary Stack Strip -->
+  <g transform="translate(36 506)">
+    <rect width="98" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.4"/>
+    <text x="49" y="18" text-anchor="middle" class="chip">261 TESTS</text>
+
+    <rect x="110" width="94" height="28" rx="14" fill="#0f172a" stroke="#8b5cf6" stroke-opacity="0.4"/>
+    <text x="157" y="18" text-anchor="middle" class="chip">FASTAPI</text>
+
+    <rect x="216" width="98" height="28" rx="14" fill="#0f172a" stroke="#22c55e" stroke-opacity="0.4"/>
+    <text x="265" y="18" text-anchor="middle" class="chip">DUAL YOLO</text>
+
+    <rect x="326" width="102" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.4"/>
+    <text x="377" y="18" text-anchor="middle" class="chip">RAG EVALS</text>
+  </g>
+
+  <!-- Bottom CTA Button -->
+  <g transform="translate(36 556)">
+    <rect width="428" height="58" rx="18" fill="#091529" stroke="url(#borderFlow)" stroke-width="1.8"/>
+    <circle cx="30" cy="29" r="5" fill="#22d3ee" class="status-pulse" filter="url(#glow)"/>
+    <text x="50" y="34.5" class="cta">OPEN PROJECTS &amp; METRICS</text>
+    <text x="394" y="35" text-anchor="middle" class="cta cta-arrow" fill="#22d3ee">→</text>
+  </g>
 </svg>

@@ -1,130 +1,228 @@
-<svg viewBox="0 0 500 650" xmlns="http://www.w3.org/2000/svg">
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 650" width="500" height="650" role="img" aria-labelledby="title desc">
+  <title id="title">AI Domains Neural Architecture Panel</title>
+  <desc id="desc">Animated hexagonal radar and neural constellation mapping Siddharth Singh's 6 technical domains: LLMs and RAG, Computer Vision, FastAPI Backends, C++ and DSA, Full-Stack UI, and AI Security Evals.</desc>
   <defs>
-    <radialGradient id="bg">
-      <stop offset="0%" stop-color="#0b1220"/>
-      <stop offset="100%" stop-color="#000000"/>
-    </radialGradient>
-
-    <radialGradient id="core">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="30%" stop-color="#67e8f9"/>
-      <stop offset="65%" stop-color="#8b5cf6"/>
-      <stop offset="100%" stop-color="#020617"/>
-    </radialGradient>
-
-    <linearGradient id="link">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.1"/>
-      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.1"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="500" y2="650" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#080d22"/>
+      <stop offset="100%" stop-color="#0d102a"/>
     </linearGradient>
 
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="6"/>
-    </filter>
+    <linearGradient id="borderFlow" x1="0" y1="0" x2="500" y2="650" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.18"/>
+      <stop offset="32%" stop-color="#8b5cf6" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#22d3ee" stop-opacity="0.92"/>
+      <stop offset="88%" stop-color="#34d399" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.18"/>
+    </linearGradient>
 
-    <filter id="bigGlow">
-      <feGaussianBlur stdDeviation="20"/>
-    </filter>
+    <linearGradient id="radarPoly" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.24"/>
+    </linearGradient>
 
-    <filter id="warp">
-      <feTurbulence baseFrequency="0.01" numOctaves="2" seed="3">
-        <animate attributeName="baseFrequency"
-          values="0.01;0.015;0.01"
-          dur="10s"
-          repeatCount="indefinite"/>
-      </feTurbulence>
-      <feDisplacementMap in="SourceGraphic" scale="8"/>
+    <linearGradient id="sweepWedge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="coreAura" cx="50%" cy="52%" r="55%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#22d3ee" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#8b5cf6" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#a78bfa" fill-opacity="0.18"/>
+    </pattern>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
 
     <style>
-      .label { font: 600 12px 'Segoe UI'; fill:#e2e8f0; }
-      .title { font:700 26px 'Segoe UI'; fill:#e2e8f0; letter-spacing:2px;}
-    </style>
+      .pillTxt { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #c4b5fd; letter-spacing: 1.5px; }
+      .title { font: 900 40px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #f8fafc; letter-spacing: 1.5px; }
+      .sub { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .nodeLbl { font: 700 12.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #f8fafc; letter-spacing: 0.4px; }
+      .coreLbl { font: 800 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #e0f2fe; letter-spacing: 1.4px; }
+      .coreSub { font: 700 10px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #67e8f9; letter-spacing: 1px; }
+      .cta { font: 800 15.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #f8fafc; letter-spacing: 1.4px; }
 
+      .frame-sweep { stroke-dasharray: 460 180; animation: borderOrbit 19s linear infinite; }
+      .status-pulse { animation: softPulse 6.5s ease-in-out infinite; }
+      .ring-cw { animation: spinCW 28s linear infinite; }
+      .ring-ccw { animation: spinCCW 22s linear infinite; }
+      .radar-sweep { animation: spinCW 14s linear infinite; }
+      .poly-pulse { animation: polyBreath 8s ease-in-out infinite; }
+      .core-pulse { animation: coreBreath 7s ease-in-out infinite; }
+      .cta-arrow { animation: nudge 6.5s ease-in-out infinite; }
+
+      @keyframes borderOrbit {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: -640; }
+      }
+      @keyframes spinCW {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes spinCCW {
+        0% { transform: rotate(360deg); }
+        100% { transform: rotate(0deg); }
+      }
+      @keyframes softPulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @keyframes polyBreath {
+        0%, 100% { opacity: 0.78; transform: scale(0.97); }
+        50% { opacity: 1; transform: scale(1.03); }
+      }
+      @keyframes coreBreath {
+        0%, 100% { transform: scale(0.96); }
+        50% { transform: scale(1.05); }
+      }
+      @keyframes nudge {
+        0%, 70%, 100% { transform: translateX(0px); }
+        85% { transform: translateX(6px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .frame-sweep, .status-pulse, .ring-cw, .ring-ccw, .radar-sweep, .poly-pulse, .core-pulse, .cta-arrow {
+          animation: none !important;
+        }
+      }
+    </style>
   </defs>
 
-  <rect width="500" height="650" fill="url(#bg)"/>
+  <!-- Base Surface & Grid -->
+  <rect width="500" height="650" rx="26" fill="url(#bg)"/>
+  <rect width="500" height="650" rx="26" fill="url(#grid)"/>
+  <rect width="500" height="650" rx="26" fill="url(#coreAura)"/>
 
-  <g filter="url(#bigGlow)" opacity="0.5">
-    <circle cx="250" cy="320" r="200" fill="#22d3ee" opacity="0.05">
-      <animate attributeName="r" values="180;220;180" dur="8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="250" cy="320" r="150" fill="#8b5cf6" opacity="0.06">
-      <animate attributeName="r" values="130;170;130" dur="6s" repeatCount="indefinite"/>
-    </circle>
+  <!-- Animated Outer Border -->
+  <rect x="4" y="4" width="492" height="642" rx="24" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="4" y="4" width="492" height="642" rx="24" fill="none" stroke="url(#borderFlow)" stroke-width="2.2" stroke-linecap="round" class="frame-sweep"/>
+
+  <!-- Top Pill & Title -->
+  <g transform="translate(36 30)">
+    <rect width="206" height="30" rx="15" fill="#130f2c" stroke="#a78bfa" stroke-opacity="0.45"/>
+    <circle cx="17" cy="15" r="4.5" fill="#22d3ee" class="status-pulse" filter="url(#glow)"/>
+    <text x="31" y="19" class="pillTxt">06 CORE DISCIPLINES</text>
   </g>
 
-  <g transform="translate(250 320)" filter="url(#warp)">
-    <ellipse rx="200" ry="120" fill="none" stroke="#22d3ee" stroke-opacity="0.2" stroke-dasharray="6 18">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
-    </ellipse>
+  <text x="36" y="102" class="title">AI DOMAINS</text>
+  <text x="36" y="129" class="sub">Production ML, vision &amp; evaluation architecture</text>
 
-    <ellipse rx="120" ry="210" fill="none" stroke="#8b5cf6" stroke-opacity="0.2" stroke-dasharray="4 20">
-      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite"/>
-    </ellipse>
+  <!-- Radar & Constellation Stage Centered at (250, 344) -->
+  <g transform="translate(250 344)">
+    <!-- Outer Housing Circle -->
+    <circle r="176" fill="#060a18" fill-opacity="0.65" stroke="#1e293b" stroke-width="1.4"/>
 
-    <g stroke="url(#link)" stroke-width="2.2" stroke-linecap="round">
-      <line x1="-40" y1="-60" x2="0" y2="0"/>
-      <line x1="0" y1="0" x2="80" y2="-40"/>
-      <line x1="0" y1="0" x2="100" y2="90"/>
-      <line x1="0" y1="0" x2="-90" y2="110"/>
-      <line x1="0" y1="0" x2="-120" y2="-70"/>
+    <!-- Concentric Orbital Rings -->
+    <circle r="144" fill="none" stroke="#8b5cf6" stroke-opacity="0.3" stroke-width="1.4" stroke-dasharray="18 14" class="ring-cw"/>
+    <circle r="102" fill="none" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="10 12" class="ring-ccw"/>
+    <circle r="58" fill="none" stroke="#34d399" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="6 8"/>
+
+    <!-- Rotating Radar Sweep Wedge -->
+    <path d="M0,0 L0,-144 A144,144 0 0,1 102,-102 Z" fill="url(#sweepWedge)" class="radar-sweep"/>
+
+    <!-- 6 Radial Synapse Axes (0, 60, 120, 180, 240, 300 deg from top) -->
+    <!-- Top: (0, -142), Top-Right: (123, -71), Bot-Right: (123, 71), Bottom: (0, 142), Bot-Left: (-123, 71), Top-Left: (-123, -71) -->
+    <g stroke="#334155" stroke-width="1.4" stroke-dasharray="4 6">
+      <line x1="0" y1="0" x2="0" y2="-142"/>
+      <line x1="0" y1="0" x2="123" y2="-71"/>
+      <line x1="0" y1="0" x2="123" y2="71"/>
+      <line x1="0" y1="0" x2="0" y2="142"/>
+      <line x1="0" y1="0" x2="-123" y2="71"/>
+      <line x1="0" y1="0" x2="-123" y2="-71"/>
     </g>
 
-    <circle r="3" fill="#ffffff">
-      <animateMotion dur="2.4s" repeatCount="indefinite"
-        path="M0,0 C0,-80 0,-140 0,-200"/>
+    <!-- Hexagonal Capability Footprint -->
+    <polygon points="0,-128 110,-64 106,62 0,122 -106,62 -114,-66" fill="url(#radarPoly)" stroke="#22d3ee" stroke-width="2" stroke-linejoin="round" class="poly-pulse" filter="url(#glow)"/>
+
+    <!-- Flowing Neural Signal Packets Along Spokes -->
+    <circle r="3.5" fill="#22d3ee" filter="url(#glow)">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M0,0 L0,-138"/>
+    </circle>
+    <circle r="3.5" fill="#a78bfa" filter="url(#glow)">
+      <animateMotion dur="6s" begin="1s" repeatCount="indefinite" path="M0,0 L120,-68"/>
+    </circle>
+    <circle r="3.5" fill="#34d399" filter="url(#glow)">
+      <animateMotion dur="5.5s" begin="2s" repeatCount="indefinite" path="M0,0 L120,68"/>
+    </circle>
+    <circle r="3.5" fill="#22d3ee" filter="url(#glow)">
+      <animateMotion dur="6.5s" begin="0.8s" repeatCount="indefinite" path="M0,0 L0,138"/>
+    </circle>
+    <circle r="3.5" fill="#a78bfa" filter="url(#glow)">
+      <animateMotion dur="5.8s" begin="2.5s" repeatCount="indefinite" path="M0,0 L-120,68"/>
+    </circle>
+    <circle r="3.5" fill="#34d399" filter="url(#glow)">
+      <animateMotion dur="6.2s" begin="1.6s" repeatCount="indefinite" path="M0,0 L-120,-68"/>
     </circle>
 
-    <circle r="3" fill="#67e8f9">
-      <animateMotion dur="3s" repeatCount="indefinite"
-        path="M0,0 C60,-20 100,-40 140,-70"/>
-    </circle>
-
-    <circle r="3" fill="#c4b5fd">
-      <animateMotion dur="2.8s" repeatCount="indefinite"
-        path="M0,0 C80,50 120,80 160,120"/>
-    </circle>
-
-    <g filter="url(#glow)">
-      <circle r="80" fill="url(#core)">
-        <animate attributeName="r" values="70;95;70" dur="4s" repeatCount="indefinite"/>
-      </circle>
-      <circle r="30" fill="#ffffff"/>
+    <!-- Central AI Core Badge -->
+    <g class="core-pulse">
+      <circle r="44" fill="#070d1f" stroke="url(#borderFlow)" stroke-width="2.4" filter="url(#glow)"/>
+      <circle r="34" fill="#0b1530" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.2"/>
+      <text x="0" y="-2" text-anchor="middle" class="coreLbl">AI CORE</text>
+      <text x="0" y="14" text-anchor="middle" class="coreSub">6 TRACKS</text>
     </g>
 
-    <g filter="url(#glow)">
-      <circle cx="0" cy="-200" r="16" fill="#67e8f9"/>
-      <circle cx="140" cy="-70" r="14" fill="#8b5cf6"/>
-      <circle cx="160" cy="120" r="14" fill="#8b5cf6"/>
-      <circle cx="0" cy="210" r="16" fill="#67e8f9"/>
-      <circle cx="-140" cy="120" r="14" fill="#8b5cf6"/>
-      <circle cx="-120" cy="-70" r="14" fill="#8b5cf6"/>
+    <!-- 6 Crisp Domain Nodes -->
+    <!-- 1. Top: LLMs / RAG -->
+    <g transform="translate(-58 -174)">
+      <rect width="116" height="32" rx="16" fill="#071225" stroke="#22d3ee" stroke-width="1.6"/>
+      <circle cx="16" cy="16" r="4" fill="#22d3ee"/>
+      <text x="27" y="20.5" class="nodeLbl">LLMs / RAG</text>
+    </g>
+
+    <!-- 2. Top-Right: Vision -->
+    <g transform="translate(86 -94)">
+      <rect width="104" height="32" rx="16" fill="#0c1028" stroke="#a78bfa" stroke-width="1.6"/>
+      <circle cx="16" cy="16" r="4" fill="#a78bfa"/>
+      <text x="28" y="20.5" class="nodeLbl">Vision</text>
+    </g>
+
+    <!-- 3. Bottom-Right: FastAPI -->
+    <g transform="translate(82 62)">
+      <rect width="112" height="32" rx="16" fill="#06181f" stroke="#22c55e" stroke-width="1.6"/>
+      <circle cx="16" cy="16" r="4" fill="#22c55e"/>
+      <text x="28" y="20.5" class="nodeLbl">FastAPI</text>
+    </g>
+
+    <!-- 4. Bottom: C++ / DSA -->
+    <g transform="translate(-58 142)">
+      <rect width="116" height="32" rx="16" fill="#071225" stroke="#22d3ee" stroke-width="1.6"/>
+      <circle cx="16" cy="16" r="4" fill="#22d3ee"/>
+      <text x="27" y="20.5" class="nodeLbl">C++ / DSA</text>
+    </g>
+
+    <!-- 5. Bottom-Left: Full-Stack -->
+    <g transform="translate(-198 62)">
+      <rect width="122" height="32" rx="16" fill="#0c1028" stroke="#a78bfa" stroke-width="1.6"/>
+      <circle cx="16" cy="16" r="4" fill="#a78bfa"/>
+      <text x="27" y="20.5" class="nodeLbl">Full-Stack</text>
+    </g>
+
+    <!-- 6. Top-Left: AI Evals -->
+    <g transform="translate(-194 -94)">
+      <rect width="112" height="32" rx="16" fill="#06181f" stroke="#22c55e" stroke-width="1.6"/>
+      <circle cx="16" cy="16" r="4" fill="#22c55e"/>
+      <text x="27" y="20.5" class="nodeLbl">AI Evals</text>
     </g>
   </g>
 
-  <g opacity="0.6" filter="url(#glow)">
-    <circle cx="80" cy="200" r="2">
-      <animate attributeName="opacity" values="0.1;1;0.1" dur="5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="420" cy="240" r="2.5" fill="#67e8f9">
-      <animate attributeName="opacity" values="0.1;1;0.1" dur="6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="400" cy="580" r="2" fill="#c4b5fd">
-      <animate attributeName="opacity" values="0.1;1;0.1" dur="4s" repeatCount="indefinite"/>
-    </circle>
+  <!-- Bottom CTA Button -->
+  <g transform="translate(36 556)">
+    <rect width="428" height="58" rx="18" fill="#110f28" stroke="url(#borderFlow)" stroke-width="1.8"/>
+    <circle cx="30" cy="29" r="5" fill="#a78bfa" class="status-pulse" filter="url(#glow)"/>
+    <text x="50" y="34.5" class="cta">EXPLORE AI DOMAINS</text>
+    <text x="394" y="35" text-anchor="middle" class="cta cta-arrow" fill="#a78bfa">→</text>
   </g>
-
-  <text x="250" y="80" text-anchor="middle" class="label">LLMs / RAG</text>
-  <text x="430" y="245" text-anchor="middle" class="label">Vision</text>
-  <text x="425" y="505" text-anchor="middle" class="label">FastAPI</text>
-  <text x="250" y="620" text-anchor="middle" class="label">C++ / DSA</text>
-  <text x="72" y="505" text-anchor="middle" class="label">Full-Stack</text>
-  <text x="72" y="245" text-anchor="middle" class="label">AI Eval</text>
-
-  <text x="250" y="45" text-anchor="middle" class="title">
-    AI DOMAINS
-  </text>
-
 </svg>
