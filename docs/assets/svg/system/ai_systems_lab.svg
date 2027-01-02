@@ -11,13 +11,15 @@
     <path d="M26 120H168M48 94H146M72 68H122M92 42H104" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
     <rect x="18" y="126" width="158" height="20" rx="10" fill="#f59e0b"/>
     <path d="M44 30H150L126 126H68Z" fill="none" stroke="#a78bfa" stroke-width="3"/>
-    <circle cx="97" cy="82" r="22" fill="none" stroke="#22d3ee" stroke-width="3" stroke-dasharray="12 8">
-      <animateTransform attributeName="transform" type="rotate" from="0 97 82" to="360 97 82" dur="18s" repeatCount="indefinite"/>
-    </circle>
+    <g transform="translate(97 82)">
+      <circle r="22" fill="none" stroke="#22d3ee" stroke-width="3" stroke-dasharray="12 8">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+      </circle>
+    </g>
   </g>
-  <text x="275" y="74" class="meta">PYTHON • FASTAPI • AI</text>
+  <text x="275" y="74" class="meta">PROJECTS • 260+ TESTS</text>
   <text x="275" y="124" class="title">AI SYSTEMS LAB</text>
-  <text x="275" y="160" class="desc">RAG routing, YOLO tracking &amp; robust evals.</text>
-  <g transform="translate(275 190)"><rect width="114" height="26" rx="13" fill="#1e1b4b" stroke="#f59e0b" stroke-opacity=".55"/><text x="57" y="18" text-anchor="middle" class="tag">LLM / RAG</text></g>
-  <g transform="translate(402 190)"><rect width="104" height="26" rx="13" fill="#1e1b4b" stroke="#22d3ee" stroke-opacity=".55"/><text x="52" y="18" text-anchor="middle" class="tag">VISION</text></g>
+  <text x="275" y="160" class="desc">90% LLM cost cut • 26 FPS CV • 96% recall.</text>
+  <g transform="translate(275 190)"><rect width="144" height="26" rx="13" fill="#1e1b4b" stroke="#f59e0b" stroke-opacity=".55"/><text x="72" y="18" text-anchor="middle" class="tag">FASTAPI / RAG</text></g>
+  <g transform="translate(432 190)"><rect width="136" height="26" rx="13" fill="#1e1b4b" stroke="#22d3ee" stroke-opacity=".55"/><text x="68" y="18" text-anchor="middle" class="tag">YOLO / EVALS</text></g>
 </svg>

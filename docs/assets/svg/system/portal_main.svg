@@ -1,4 +1,6 @@
-<svg width="1200" height="330" viewBox="0 0 1200 330" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="330" viewBox="0 0 1200 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Open Source &amp; AI Systems Portfolio</title>
+  <desc id="desc">Portal card linking to Siddharth Singh's GitHub repositories featuring LLM Gateway, Accident Tracking, and IFSI Phishing Guard.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#020617"/>
@@ -13,12 +15,12 @@
       <animateTransform attributeName="gradientTransform" type="translate" values="-180 0;180 0;-180 0" dur="14s" repeatCount="indefinite"/>
     </linearGradient>
     <radialGradient id="core" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.32"/>
       <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#38bdf8" stroke-opacity="0.07">
+      <path d="M36 0H0V36" fill="none" stroke="#38bdf8" stroke-opacity="0.06">
         <animateTransform attributeName="transform" type="translate" values="0 0;36 36;0 0" dur="22s" repeatCount="indefinite"/>
       </path>
     </pattern>
@@ -30,10 +32,10 @@
       </feMerge>
     </filter>
     <style>
-      .kicker { font: 800 15px 'Segoe UI', Arial, sans-serif; letter-spacing: 5px; fill: #67e8f9; }
-      .title { font: 900 54px 'Segoe UI', Arial, sans-serif; letter-spacing: 2px; fill: #f8fafc; }
-      .desc { font: 600 21px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
-      .chip { font: 800 15px 'Segoe UI', Arial, sans-serif; letter-spacing: 2px; fill: #dbeafe; }
+      .kicker { font: 800 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 4px; fill: #67e8f9; }
+      .title { font: 900 48px 'Segoe UI', Arial, sans-serif; letter-spacing: 1.5px; fill: #f8fafc; }
+      .desc { font: 600 19px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+      .chip { font: 800 13.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.4px; fill: #dbeafe; }
     </style>
   </defs>
 
@@ -47,37 +49,40 @@
   </rect>
 
   <g filter="url(#glow)">
-    <path d="M110 72H390" stroke="url(#flow)" stroke-width="3" stroke-linecap="round"/>
-    <path d="M810 72H1090" stroke="url(#flow)" stroke-width="3" stroke-linecap="round"/>
-    <path d="M120 258H468" stroke="url(#flow)" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
-    <path d="M732 258H1080" stroke="url(#flow)" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+    <path d="M96 54H480" stroke="url(#flow)" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M720 54H1104" stroke="url(#flow)" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M120 278H236" stroke="url(#flow)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    <path d="M964 278H1080" stroke="url(#flow)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
   </g>
 
-  <g transform="translate(600 84)" filter="url(#glow)">
-    <circle r="27" fill="none" stroke="#22d3ee" stroke-width="3"/>
-    <circle r="12" fill="#22d3ee"/>
-    <path d="M-46 0H-28M28 0H46M0 -46V-28M0 28V46" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
-    <animateTransform attributeName="transform" type="rotate" from="0 600 84" to="360 600 84" dur="18s" repeatCount="indefinite"/>
+  <!-- Centered Reticle (nested <g> so rotation stays at 600,54) -->
+  <g transform="translate(600 54)" filter="url(#glow)">
+    <g>
+      <circle r="21" fill="none" stroke="#22d3ee" stroke-width="2.5"/>
+      <circle r="9" fill="#22d3ee"/>
+      <path d="M-36 0H-22M22 0H36M0 -36V-22M0 22V36" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+    </g>
   </g>
 
-  <text x="600" y="90" text-anchor="middle" class="kicker">PRIMARY SYSTEM PORTAL</text>
-  <text x="600" y="170" text-anchor="middle" class="title">SIDDHARTH MAIN SYSTEM</text>
-  <text x="600" y="220" text-anchor="middle" class="desc">Projects | Algorithm Lab | AI Domains | Experience | Collaboration</text>
+  <text x="600" y="114" text-anchor="middle" class="kicker">GITHUB.COM / SIDDHARTHSINGH18</text>
+  <text x="600" y="176" text-anchor="middle" class="title">OPEN SOURCE &amp; AI SYSTEMS</text>
+  <text x="600" y="216" text-anchor="middle" class="desc">LLM Gateway (90% cost cut)  •  Accident Tracking (26 FPS)  •  IFSI Eval (96% recall)</text>
 
-  <g transform="translate(295 282)">
-    <rect width="130" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.45"/>
-    <text x="65" y="19" text-anchor="middle" class="chip">PROJECTS</text>
+  <g transform="translate(262 262)">
+    <rect width="152" height="32" rx="16" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <text x="76" y="21" text-anchor="middle" class="chip">LLM ROUTING</text>
   </g>
-  <g transform="translate(445 282)">
-    <rect width="135" height="28" rx="14" fill="#0f172a" stroke="#8b5cf6" stroke-opacity="0.45"/>
-    <text x="67" y="19" text-anchor="middle" class="chip">ALGO LAB</text>
+  <g transform="translate(432 262)">
+    <rect width="156" height="32" rx="16" fill="#0f172a" stroke="#8b5cf6" stroke-opacity="0.5"/>
+    <text x="78" y="21" text-anchor="middle" class="chip">YOLO VISION</text>
   </g>
-  <g transform="translate(600 282)">
-    <rect width="150" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.45"/>
-    <text x="75" y="19" text-anchor="middle" class="chip">AI DOMAINS</text>
+  <g transform="translate(606 262)">
+    <rect width="156" height="32" rx="16" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <text x="78" y="21" text-anchor="middle" class="chip">AI SECURITY</text>
   </g>
-  <g transform="translate(770 282)">
-    <rect width="135" height="28" rx="14" fill="#0f172a" stroke="#8b5cf6" stroke-opacity="0.45"/>
-    <text x="67" y="19" text-anchor="middle" class="chip">ABOUT ME</text>
+  <g transform="translate(780 262)">
+    <rect width="158" height="32" rx="16" fill="#0f172a" stroke="#22c55e" stroke-opacity="0.5"/>
+    <text x="79" y="21" text-anchor="middle" class="chip">260+ TESTS</text>
   </g>
 </svg>

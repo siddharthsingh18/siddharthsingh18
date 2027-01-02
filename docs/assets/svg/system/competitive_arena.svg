@@ -15,8 +15,8 @@
     <circle cx="152" cy="30" r="15" fill="#052e16" stroke="#bbf7d0" stroke-width="3"/>
   </g>
   <text x="275" y="74" class="meta">CODECHEF • MOTAVIRUS</text>
-  <text x="275" y="124" class="title">COMPETITIVE CP</text>
-  <text x="275" y="160" class="desc">160+ problems solved • 1316 DSA rating.</text>
-  <g transform="translate(275 190)"><rect width="118" height="26" rx="13" fill="#052e2b" stroke="#2dd4bf" stroke-opacity=".55"/><text x="59" y="18" text-anchor="middle" class="tag">CODECHEF</text></g>
-  <g transform="translate(408 190)"><rect width="108" height="26" rx="13" fill="#052e2b" stroke="#22c55e" stroke-opacity=".55"/><text x="54" y="18" text-anchor="middle" class="tag">GRAPHS/DP</text></g>
+  <text x="275" y="124" class="title">COMPETITIVE ARENA</text>
+  <text x="275" y="160" class="desc">160+ solved • 1316 DSA rating under time.</text>
+  <g transform="translate(275 190)"><rect width="126" height="26" rx="13" fill="#052e2b" stroke="#2dd4bf" stroke-opacity=".55"/><text x="63" y="18" text-anchor="middle" class="tag">CONTESTS</text></g>
+  <g transform="translate(414 190)"><rect width="124" height="26" rx="13" fill="#052e2b" stroke="#22c55e" stroke-opacity=".55"/><text x="62" y="18" text-anchor="middle" class="tag">GRAPHS / DP</text></g>
 </svg>

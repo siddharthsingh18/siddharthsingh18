@@ -47,35 +47,21 @@
 
 <!-- Title -->
 <p align="center">
-  <img src="./docs/assets/svg/pages/system_access_title.svg" width="100%" alt="System access section title" />
+  <img src="./docs/assets/svg/pages/system_access_title.svg" width="100%" alt="Engineering Hub section title" />
 </p>
 
 <p align="center">
-
-<a href="https://github.com/siddharthsingh18?tab=repositories">
-  <img width="82%" src="./docs/assets/svg/system/portal_main.svg" alt="Siddharth System portal" />
-</a>
-
+  <a href="https://github.com/siddharthsingh18?tab=repositories"><img width="82%" src="./docs/assets/svg/system/portal_main.svg" alt="Open Source and AI Systems GitHub repositories portal" /></a>
 </p>
 
 <p align="center">
-
-<a href="https://leetcode.com/u/motavirus/">
-  <img width="32%" src="./docs/assets/svg/system/algorithm_lab.svg" alt="Algorithm Lab" />
-</a>
-<a href="https://www.codechef.com/users/motavirus">
-  <img width="32%" src="./docs/assets/svg/system/competitive_arena.svg" alt="Competitive Arena" />
-</a>
-<a href="./docs/pages/PROJECTS.md">
-  <img width="32%" src="./docs/assets/svg/system/ai_systems_lab.svg" alt="AI Systems Lab" />
-</a>
-
+  <a href="https://leetcode.com/u/motavirus/"><img width="32%" src="./docs/assets/svg/system/algorithm_lab.svg" alt="Algorithm Lab on LeetCode" /></a>
+  <a href="https://www.codechef.com/users/motavirus"><img width="32%" src="./docs/assets/svg/system/competitive_arena.svg" alt="Competitive Arena on CodeChef" /></a>
+  <a href="./docs/pages/PROJECTS.md"><img width="32%" src="./docs/assets/svg/system/ai_systems_lab.svg" alt="AI Systems Lab" /></a>
 </p>
 
 <p align="center">
-  <a href="./docs/pages/LABS.md">
-    <img width="34%" src="./docs/assets/svg/system/explore_labs_button.svg" alt="Explore Labs" />
-  </a>
+  <a href="./docs/pages/LABS.md"><img width="34%" src="./docs/assets/svg/system/explore_labs_button.svg" alt="View Algo Lab and Certifications" /></a>
 </p>
 
 

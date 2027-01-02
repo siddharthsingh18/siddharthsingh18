@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="100%" height="120">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering Hub Section Header</title>
+  <desc id="desc">Section divider introducing Siddharth Singh's featured repositories, competitive programming labs, and project deep dives.</desc>
   <defs>
     <linearGradient id="grad" x1="0" x2="1000">
       <stop offset="0%" stop-color="#22d3ee"/>
       <stop offset="50%" stop-color="#8b5cf6"/>
-      <stop offset="100%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#22c55e"/>
     </linearGradient>
 
     <filter id="glow">
@@ -16,51 +18,44 @@
 
     <style>
       .title {
-        font: 700 26px monospace;
+        font: 800 26px 'Segoe UI', Arial, sans-serif;
         fill: #e2e8f0;
         letter-spacing: 3px;
       }
       .sub {
-        font: 400 12px monospace;
-        fill: #64748b;
+        font: 500 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        fill: #94a3b8;
         letter-spacing: 2px;
       }
     </style>
   </defs>
 
-  <!-- lines -->
-  <line x1="0" y1="60" x2="400" y2="60" stroke="#1e293b" stroke-width="2"/>
-  <line x1="600" y1="60" x2="1000" y2="60" stroke="#1e293b" stroke-width="2"/>
+  <line x1="0" y1="60" x2="360" y2="60" stroke="#1e293b" stroke-width="2"/>
+  <line x1="640" y1="60" x2="1000" y2="60" stroke="#1e293b" stroke-width="2"/>
 
-  <!-- animated energy -->
   <line x1="0" y1="60" x2="1000" y2="60"
         stroke="url(#grad)" stroke-width="2"
-        stroke-dasharray="120 1400">
+        stroke-dasharray="140 1360">
     <animate attributeName="stroke-dashoffset"
-             values="1520;0"
-             dur="3s"
+             values="1500;0"
+             dur="8s"
              repeatCount="indefinite"/>
   </line>
 
-  <!-- center node -->
   <g transform="translate(500,60)" filter="url(#glow)">
-    <circle r="14" fill="none" stroke="#22d3ee" stroke-width="2"/>
-    <circle r="6" fill="#22d3ee"/>
-    <animateTransform attributeName="transform"
-                      type="rotate"
-                      from="0 500 60"
-                      to="360 500 60"
-                      dur="6s"
-                      repeatCount="indefinite"/>
+    <g>
+      <circle r="13" fill="none" stroke="#22d3ee" stroke-width="2"/>
+      <circle r="5.5" fill="#22d3ee"/>
+      <path d="M-20 0H-14M14 0H20M0 -20V-14M0 14V20" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"/>
+      <animateTransform attributeName="transform"
+                        type="rotate"
+                        from="0 0 0"
+                        to="360 0 0"
+                        dur="12s"
+                        repeatCount="indefinite"/>
+    </g>
   </g>
 
-  <!-- text -->
-  <text x="500" y="40" text-anchor="middle" class="title">
-    SYSTEM ACCESS
-  </text>
-
-  <text x="500" y="95" text-anchor="middle" class="sub">
-    entry points • external systems • interfaces
-  </text>
-
+  <text x="500" y="34" text-anchor="middle" class="title">ENGINEERING HUB</text>
+  <text x="500" y="98" text-anchor="middle" class="sub">production repos • competitive dsa • architecture deep dives</text>
 </svg>

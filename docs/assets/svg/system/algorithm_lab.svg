@@ -15,7 +15,7 @@
   </g>
   <text x="275" y="74" class="meta">LEETCODE • MOTAVIRUS</text>
   <text x="275" y="124" class="title">ALGORITHM LAB</text>
-  <text x="275" y="160" class="desc">700+ problems solved &amp; 100-day streak.</text>
-  <g transform="translate(275 190)"><rect width="110" height="26" rx="13" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".45"/><text x="55" y="18" text-anchor="middle" class="tag">C++ / DSA</text></g>
-  <g transform="translate(398 190)"><rect width="118" height="26" rx="13" fill="#0f172a" stroke="#8b5cf6" stroke-opacity=".45"/><text x="59" y="18" text-anchor="middle" class="tag">LEETCODE</text></g>
+  <text x="275" y="160" class="desc">700+ solved • DP, graphs, trees &amp; binary search.</text>
+  <g transform="translate(275 190)"><rect width="118" height="26" rx="13" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".45"/><text x="59" y="18" text-anchor="middle" class="tag">C++ / DSA</text></g>
+  <g transform="translate(406 190)"><rect width="160" height="26" rx="13" fill="#0f172a" stroke="#8b5cf6" stroke-opacity=".45"/><text x="80" y="18" text-anchor="middle" class="tag">100-DAY STREAK</text></g>
 </svg>
